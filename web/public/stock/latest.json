@@ -1,86 +1,86 @@
 {
   "morning": {
     "type": "morning",
-    "date": "2026-11-27",
-    "generated_at": "2026-11-27T06:27:26+09:00",
+    "date": "2026-11-30",
+    "generated_at": "2026-11-30T06:22:53+09:00",
     "analysis": {
-      "kospi_prediction": "보합",
-      "kospi_change_range": "-0.5~+0.5%",
-      "kospi_confidence": "낮음",
-      "kospi_reason": "美 휴장으로 새 재료 부족, 야간선물 +0.2%대 소폭 강세. 증안펀드 기대와 외국인 매도가 맞섬",
-      "us_market_summary": "美 추수감사절 휴장, 27일 조기 폐장. 직전 나스닥 -0.6%",
-      "kospi_news_summary": "금융위 증안펀드 투자관리위 29일 긴급 소집, 30일 금융지주 회장 회의",
+      "kospi_prediction": "상승",
+      "kospi_change_range": "+0.4~1.5%",
+      "kospi_confidence": "보통",
+      "kospi_reason": "美 반도체지수 4.7% 급등·하이닉스 ADR 7%대 강세. 금요일 4% 급등분 차익매물과 美 금리 상승은 부담",
+      "us_market_summary": "블프 단축장 반등, 나스닥 +2.31%·SOX +4.69%",
+      "kospi_news_summary": "금융당국 30일 시장안정 점검회의서 증안펀드 증액·가동 논의",
       "kospi_news": [
         {
-          "summary": "금융위, 29일 증안펀드 투자관리위 긴급 소집",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202611262408i"
+          "summary": "30일 시장안정 회의, 증안펀드 20조 증액 쟁점",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20120302"
         },
         {
-          "summary": "30일 5대 금융지주 회장 불러 시장안정 점검회의",
-          "source": "MTN",
-          "url": "https://news.mtn.co.kr/article/2026112619032039358"
+          "summary": "美 반도체지수 4.69% 급등, 마이크론 7%대 상승",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3765945"
         },
         {
-          "summary": "한은 기준금리 3.25%로 인상, 점도표 매파적",
-          "source": "머니투데이",
-          "url": "https://supple.kr/news/cmwx7q7hwpa0mkwp8kqn0k4rn"
+          "summary": "이번 주 코스피 4300~5100 예상(NH투자증권)",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01184086645650640&mediaCodeNo=257"
         },
         {
-          "summary": "코스피 장중 2.5% 올랐다 0.29% 상승 마감",
-          "source": "콕스뉴스",
-          "url": "https://www.coxnews.co.kr/news/articleView.html?idxno=6981"
+          "summary": "12월 1일 11월 수출, 반도체 21개월 연속 증가 전망",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01184086645650640&mediaCodeNo=257"
         },
         {
-          "summary": "美 증시 휴장, 야간선물은 0.2%대 소폭 상승",
-          "source": "콕스뉴스",
-          "url": "https://www.coxnews.co.kr/news/articleView.html?idxno=6981"
+          "summary": "3일 젠슨 황 상원 청문회·4일 美 고용지표 대기",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20120302"
         }
       ],
       "watchlist": [
         {
           "code": "005930",
           "name": "삼성전자",
-          "prediction": "보합",
-          "reason": "30조 배당 지급일, 반발 매수와 외국인 매도 공방 예상",
+          "prediction": "상승",
+          "reason": "美 메모리·반도체주 급등 온기, 외국인 매수 연장 기대",
           "factors": [
             {
-              "summary": "27일 30조원 현금배당 지급, 재투자 기대",
+              "summary": "SOX 4.69%·마이크론 7%대 상승, 메모리주 반등",
               "impact": "호재",
-              "url": "https://segye.com/newsView/20261125514800"
+              "url": "https://www.gukjenews.com/news/articleView.html?idxno=3765945"
             },
             {
-              "summary": "외국인 몫 약 15.8조, 환전 수요로 환율 변수",
-              "impact": "중립",
-              "url": "https://segye.com/newsView/20261125514800"
+              "summary": "온양 HBM 패키징 공장 양산 2028년으로 앞당겨",
+              "impact": "호재",
+              "url": "https://www.g-enews.com/article/Global-Biz/2026/11/202611281828217905fbbec65dfb_1"
             },
             {
-              "summary": "엔비디아 등 美 AI 반도체주 약세 여진",
+              "summary": "2028년 표준 HBM 가격 20% 안팎 하락 우려",
               "impact": "악재",
-              "url": "https://www.topstarnews.net/news/articleView.html?idxno=16287337"
+              "url": "https://www.newspim.com/news/view/20261125000543"
             }
           ]
         },
         {
           "code": "000660",
           "name": "SK하이닉스",
-          "prediction": "보합",
-          "reason": "전일 2%대 반등 뒤 美 재료 공백, 방향성 약할 듯",
+          "prediction": "상승",
+          "reason": "ADR 7%대 급등에 자사주 매수 2배 확대 겹쳐",
           "factors": [
             {
-              "summary": "전일 2.23% 반등, 낙폭 과대 매수 유입",
+              "summary": "30일 자사주 70만주 매수 신고, 하루 주문 2배",
               "impact": "호재",
-              "url": "https://www.topstarnews.net/news/articleView.html?idxno=16287051"
+              "url": "https://www.hankyung.com/article/2026112861537"
             },
             {
-              "summary": "마이크론 4%대 하락 등 메모리주 약세",
+              "summary": "美 상장 ADR 7.38% 급등, 반도체 저가매수",
+              "impact": "호재",
+              "url": "https://www.gukjenews.com/news/articleView.html?idxno=3765945"
+            },
+            {
+              "summary": "2028년 D램 가격 하락 전망, 업황 고점 논란",
               "impact": "악재",
-              "url": "https://www.topstarnews.net/news/articleView.html?idxno=16287337"
-            },
-            {
-              "summary": "증안펀드 가동 준비, 대형주 수급 기대",
-              "impact": "호재",
-              "url": "https://www.hankyung.com/article/202611262408i"
+              "url": "https://www.gukjenews.com/news/articleView.html?idxno=3765945"
             }
           ]
         }
@@ -88,91 +88,93 @@
     },
     "raw_data": {
       "news_window": {
-        "from": "2026-11-26T15:30:00+09:00",
-        "to": "2026-11-27T07:00:00+09:00"
+        "from": "2026-11-27T15:30:00+09:00",
+        "to": "2026-11-30T07:00:00+09:00"
       },
       "us_market": {
         "sp500": {
-          "price": 7182.78,
-          "changePct": -0.25
+          "price": 7297.49,
+          "changePct": 1.6
         },
         "nasdaq": {
-          "price": 23585.8,
-          "changePct": -0.62
+          "price": 24129.5,
+          "changePct": 2.31
         },
         "dow": {
-          "price": 50182.95,
-          "changePct": 0.33
+          "price": 50774.94,
+          "changePct": 1.18
         },
         "sox": {
-          "price": 8774.86,
-          "changePct": -0.65
+          "price": 9186.71,
+          "changePct": 4.69
         },
         "usdkrw": {
-          "price": 1342.7,
-          "changePct": -0.04
+          "price": 1337.9,
+          "changePct": -0.36
         },
-        "kospi200_night_futures": {
-          "price": 728.44,
-          "changePct": 0.23,
-          "note": "11/26 21:29 KST 시점(정규장 선물 종가 726.76 대비)"
-        }
+        "us10y": {
+          "yield": 4.93,
+          "change_bp": 7
+        },
+        "sk_hynix_adr": {
+          "changePct": 7.38
+        },
+        "note": "美 11/26 휴장, 11/27 단축장 종가(11/25 대비). 환율은 11/27 서울 주간거래 종가"
       },
       "kospi_prev": {
-        "price": 4711.21,
-        "changePct": 0.29
+        "price": 4915.68,
+        "changePct": 4.34
       },
       "watchlist": [
         {
           "code": "005930",
           "name": "삼성전자",
-          "price": 171300,
-          "changePct": 0.35
+          "price": 179100,
+          "changePct": 4.55
         },
         {
           "code": "000660",
           "name": "SK하이닉스",
-          "price": 1053000,
-          "changePct": 2.23
+          "price": 1110000,
+          "changePct": 5.41
         }
       ],
-      "notes": "美 증시 11/25 종가 기준(11/26 추수감사절 휴장, 11/27 조기 폐장). 뉴스 범위는 직전 거래일 장 마감 이후",
       "sources": [
         {
-          "name": "톱스타뉴스(美 지수 11/25 종가·휴장)",
-          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16287337"
+          "name": "국제뉴스(美 3대 지수·SOX·종목)",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3765945"
         },
         {
-          "name": "머니투데이/서플(코스피·종목 종가, SOX, 금리 인상)",
-          "url": "https://supple.kr/news/cmwx7q7hwpa0mkwp8kqn0k4rn"
+          "name": "JBizNews(美 지수 종가)",
+          "url": "https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/"
         },
         {
-          "name": "콕스뉴스(야간선물)",
-          "url": "https://www.coxnews.co.kr/news/articleView.html?idxno=6981"
+          "name": "머니투데이(원/달러 종가)",
+          "url": "https://www.mt.co.kr/economy/2026/11/27/2026112715252571728"
         },
         {
-          "name": "뉴스1(원/달러 1342.7원 마감)",
-          "url": "https://www.news1.kr/finance/market-exr/6367344"
+          "name": "이데일리 주간증시전망(코스피 종가·일정)",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01184086645650640&mediaCodeNo=257"
         },
         {
-          "name": "한국경제(증안펀드 투자관리위 소집)",
-          "url": "https://www.hankyung.com/article/202611262408i"
+          "name": "서울경제 주간증시전망",
+          "url": "https://www.sedaily.com/article/20120302"
         },
         {
-          "name": "MTN(증안펀드·금융지주 회의)",
-          "url": "https://news.mtn.co.kr/article/2026112619032039358"
+          "name": "블록미디어 마감시황(종목 종가)",
+          "url": "https://www.blockmedia.co.kr/archives/1171445"
         },
         {
-          "name": "세계일보(삼성전자 배당)",
-          "url": "https://segye.com/newsView/20261125514800"
+          "name": "한국경제(SK하이닉스 자사주)",
+          "url": "https://www.hankyung.com/article/2026112861537"
         },
         {
-          "name": "톱스타뉴스(SK하이닉스 종가)",
-          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16287051"
+          "name": "글로벌이코노믹(삼성 온양 HBM)",
+          "url": "https://www.g-enews.com/article/Global-Biz/2026/11/202611281828217905fbbec65dfb_1"
         },
         {
-          "name": "이투데이(투자전략·증안펀드 쟁점)",
-          "url": "https://www.etoday.co.kr/news/view/2653081"
+          "name": "뉴스핌(HBM 가격 전망)",
+          "url": "https://www.newspim.com/news/view/20261125000543"
         }
       ]
     }
