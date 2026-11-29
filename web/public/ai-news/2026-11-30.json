@@ -1,0 +1,593 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T07:57:27+09:00",
+  "headline": "주말 사이 삼성의 첫 휴머노이드 CES 공개 계획과 차이나텔레콤의 어센드 기반 285B 오픈 모델이 피지컬AI·칩 자립 흐름을 보여 줬다. 블랙프라이데이에서는 AI 쇼핑 에이전트가 실매출 채널로 자리 잡았고, 12월 1일 제미나이 가격 인상·구버전 모델 종료가 겹쳐 API 점검이 필요하다.",
+  "others": [
+    {
+      "category": "피지컬AI",
+      "id": "2026-11-30-06",
+      "links": [
+        {
+          "name": "Interesting Engineering",
+          "url": "https://interestingengineering.com/ai-robotics/figure-ai-humanoids-24-hour-autonomous-run"
+        }
+      ],
+      "one_line": "피규어AI가 사람 개입 없이 하루 이상 연속 작업해 2만8천 개가 넘는 소포를 분류한 시연 결과를 공개했다.",
+      "region": "미국",
+      "score": 9,
+      "tier": "핵심",
+      "title": "피규어AI 휴머노이드, 24시간 넘게 자율 가동하며 소포 2만8천여 개 분류"
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2026-11-30-07",
+      "links": [
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/ubtech-introduces-walker-s3-as-its-new-industrial-humanoid-robot/"
+        },
+        {
+          "name": "MLQ.ai",
+          "url": "https://mlq.ai/news/ubtech-unveils-walker-s3-humanoid-with-8-hour-shifts-and-2070-tops/"
+        }
+      ],
+      "one_line": "유비테크가 공장 투입용 신형 휴머노이드 워커 S3를 내놓고 8시간 연속 근무와 2070 TOPS 연산 성능을 내세웠다.",
+      "region": "중국",
+      "score": 9,
+      "tier": "핵심",
+      "title": "유비테크, 8시간 교대·2070 TOPS 산업용 휴머노이드 '워커 S3' 공개"
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2026-11-30-08",
+      "links": [
+        {
+          "name": "MLQ.ai",
+          "url": "https://mlq.ai/news/gxo-sets-a-2027-us-robot-rollout-and-eyes-up-to-1000-apptronik-humanoids/"
+        }
+      ],
+      "one_line": "GXO가 2027년 미국 물류센터 로봇 확대 계획을 밝히며 앱트로닉 휴머노이드를 최대 1000대까지 들이는 방안을 검토 중이다.",
+      "region": "미국",
+      "score": 8,
+      "tier": "주목",
+      "title": "물류기업 GXO, 2027년 미국 로봇 도입… 앱트로닉 휴머노이드 최대 1000대 검토"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2026-11-30-09",
+      "links": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
+        },
+        {
+          "name": "IACR ePrint 2026/3020",
+          "url": "https://eprint.iacr.org/2026/3020"
+        }
+      ],
+      "one_line": "AI 연구소의 암호 분야 돌파설 속에 21명 규모 검토 그룹이 성명을 예고했고, 저장대 연구진의 결정적 준지수 이산로그 알고리즘 프리프린트도 개정됐다(미검증).",
+      "paper_year": 2026,
+      "region": "글로벌",
+      "score": 7,
+      "tier": "주목",
+      "title": "암호학자 21명 패널 성명 준비… 'AI가 이산로그 난제 돌파' 주장 검증 국면"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-11-30-10",
+      "links": [
+        {
+          "name": "The Information",
+          "url": "https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia"
+        }
+      ],
+      "one_line": "엔비디아가 GPU 배정 조건으로 네오클라우드 사업자에게 고객 명단과 용량 수요를 밝히게 하고 중국 연계 고객 비중을 제한한 것으로 전해졌다.",
+      "region": "미국",
+      "score": 7,
+      "tier": "주목",
+      "title": "엔비디아, 네오클라우드에 고객·수요 공개 요구… 중국 연계 고객 51% 상한(디인포메이션)"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-11-30-11",
+      "links": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html"
+        },
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217903"
+        }
+      ],
+      "one_line": "머스크는 월 9억2천만 달러 규모 GPU 임대 계약을 맺은 구글이 스페이스X 컴퓨팅을 더 빌리고 싶어 한다고 밝혔으나 규모·조건은 공개하지 않았다.",
+      "region": "미국",
+      "score": 7,
+      "tier": "주목",
+      "title": "머스크 \"구글, 스페이스X 컴퓨팅 추가 임대 원해\""
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-11-30-12",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217908"
+        }
+      ],
+      "one_line": "음성 AI 기업 일레븐랩스가 내년 초를 목표로 330억 달러 가치의 투자를 논의 중이며 연간 반복매출은 약 7억 달러로 늘었다(블룸버그).",
+      "region": "글로벌",
+      "score": 7,
+      "tier": "주목",
+      "title": "일레븐랩스, 기업가치 330억 달러 투자 유치 논의… 1년 새 3배"
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2026-11-30-13",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217906"
+        }
+      ],
+      "one_line": "유니트리가 지연 80~100ms, 동작 일치율 99.5% 이상이라고 밝힌 휴머노이드 원격조종 시스템을 선보였다. 기술 보고서는 없다.",
+      "region": "중국",
+      "score": 7,
+      "tier": "주목",
+      "title": "유니트리, 사람 동작 실시간 복제하는 전신 원격조종 'Embodied Avatar V3.0' 공개"
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2026-11-30-14",
+      "links": [
+        {
+          "name": "MLQ.ai",
+          "url": "https://mlq.ai/news/volvo-cars-trains-hexagon-aeon-humanoids-for-ghent-production-from-mid-2027/"
+        }
+      ],
+      "one_line": "볼보자동차가 벨기에 겐트 공장 생산라인에 헥사곤의 AEON 휴머노이드를 2027년 중반부터 투입하기 위한 훈련을 시작했다.",
+      "region": "유럽",
+      "score": 7,
+      "tier": "주목",
+      "title": "볼보, 헥사곤 휴머노이드 'AEON' 겐트 공장 투입 위해 2027년 중반까지 훈련"
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2026-11-30-15",
+      "links": [
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/11/28/tesla-files-to-buy-german-machine-maker-emags-assets-to-build-optimus-robots/"
+        }
+      ],
+      "one_line": "테슬라가 휴머노이드 옵티머스 생산 설비 확보를 위해 독일 EMAG의 자산 인수를 신청한 것으로 보도됐다.",
+      "region": "유럽",
+      "score": 7,
+      "tier": "주목",
+      "title": "테슬라, 옵티머스 생산 위해 독일 공작기계 업체 EMAG 자산 인수 신청"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-11-30-16",
+      "links": [
+        {
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/technology/news/perplexity-lets-ai-agents-search-the-web-it-was-the-past-4335826"
+        }
+      ],
+      "one_line": "퍼플렉시티가 에이전트가 특정 과거 시점의 웹 상태를 기준으로 검색할 수 있는 기능을 Search·Context API에 넣었다.",
+      "region": "미국",
+      "score": 7,
+      "tier": "주목",
+      "title": "퍼플렉시티, 과거 시점 웹을 검색하는 'Time Machine' 기능을 검색 API에 추가"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2026-11-30-17",
+      "links": [
+        {
+          "name": "arXiv 2611.34584",
+          "url": "https://arxiv.org/abs/2611.34584"
+        }
+      ],
+      "one_line": "다단계 에이전트 호출에서 KV 캐시 재사용과 요청 라우팅을 함께 최적화해 서빙 효율을 높이는 방법을 제안했다.",
+      "paper_year": 2026,
+      "region": "글로벌",
+      "score": 7,
+      "tier": "주목",
+      "title": "[논문] PARK: 에이전트 워크로드용 라우팅·KV 캐시 관리"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2026-11-30-18",
+      "links": [
+        {
+          "name": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2611.34693"
+        }
+      ],
+      "one_line": "월드모델 영상 생성에 투기적 스트리밍을 적용해 사용자 입력에 대한 응답 지연을 줄이는 기법이다.",
+      "paper_year": 2026,
+      "region": "글로벌",
+      "score": 7,
+      "tier": "주목",
+      "title": "[논문] ShowNow: 반응형 월드모델을 위한 세밀한 투기적 스트리밍"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2026-11-30-19",
+      "links": [
+        {
+          "name": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2611.34290"
+        }
+      ],
+      "one_line": "여러 에이전트가 장면별 이야기 상태를 나눠 관리해 긴 영상 생성의 일관성을 높이는 프레임워크다.",
+      "paper_year": 2026,
+      "region": "글로벌",
+      "score": 7,
+      "tier": "주목",
+      "title": "[논문] StateWeaver: 멀티에이전트로 장편 영상의 이야기 상태 전환 조율"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-11-30-20",
+      "links": [
+        {
+          "name": "Daily Caller",
+          "url": "https://dailycaller.com/2026/11/29/governors-data-center-pause-moratorium-hinojosa-bottoms-haaland-abbott/"
+        }
+      ],
+      "one_line": "새로 당선된 민주당 주지사 9명이 데이터센터 모라토리엄을 약속했으며, 대상 물량은 미국 파이프라인의 약 41%(158.6GW)로 추산된다.",
+      "region": "미국",
+      "score": 6,
+      "tier": "주목",
+      "title": "미국 민주당 신임 주지사 9명, 데이터센터 신규 건설 유예 공약"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-11-30-21",
+      "links": [
+        {
+          "name": "LAVX News",
+          "url": "https://news.lavx.hu/article/azure-ai-gateway-reaches-general-availability-as-a-standalone-service"
+        }
+      ],
+      "one_line": "여러 모델 호출을 묶어 관리하는 Azure AI Gateway가 독립 서비스로 GA됐고, 2027년 1월부터 유료 과금이 시작된다.",
+      "region": "미국",
+      "score": 6,
+      "tier": "주목",
+      "title": "마이크로소프트 'Azure AI Gateway' 정식 출시… 내년 1월부터 게이트웨이당 월 500달러"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-11-30-22",
+      "links": [
+        {
+          "name": "Futurism",
+          "url": "https://futurism.com/artificial-intelligence/us-army-military-base-ai-data-centers"
+        }
+      ],
+      "one_line": "미 육군이 9개 기지 부지를 AI 데이터센터 사업자에게 개방하는 제안요청서를 냈고 제안 마감은 2027년 1월 18일이다.",
+      "region": "미국",
+      "score": 6,
+      "tier": "주목",
+      "title": "미 육군, AI 데이터센터 개발에 기지 9곳 개방"
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2026-11-30-23",
+      "links": [
+        {
+          "name": "The Robotics Media",
+          "url": "https://theroboticsmedia.com/article/bosch-rexroth-roxi-agent-ixi-sps-2026"
+        }
+      ],
+      "one_line": "뉘른베르크 SPS 전시회에서 보쉬 렉스로스가 이동형 휴머노이드와 기계 설정 AI 에이전트를 묶어 공장 작업을 시연했다.",
+      "region": "유럽",
+      "score": 6,
+      "tier": "주목",
+      "title": "보쉬 렉스로스, SPS 2026서 휴머노이드 'RoXi'와 설정 에이전트 'iXi' 시연"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-11-30-24",
+      "links": [
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-jera-aims-to-build-anthropic-meta-data-centers-near-power-plants"
+        }
+      ],
+      "one_line": "일본 최대 발전사 JERA가 도쿄권 발전소 인근에 전력을 직접 공급하는 데이터센터를 짓고 메타·앤트로픽을 고객으로 끌어들이려 한다(닛케이).",
+      "region": "일본",
+      "score": 5,
+      "tier": "참고",
+      "title": "일본 JERA, 발전소 옆 데이터센터에 메타·앤트로픽 유치 추진"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-11-30-25",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217907"
+        }
+      ],
+      "one_line": "중국 AI주 시가총액이 크게 줄었는데도 약 300개 초기 연구소형 스타트업에는 사상 최대 자금이 몰렸다(블룸버그·IT쥐즈).",
+      "region": "중국",
+      "score": 5,
+      "tier": "참고",
+      "title": "중국 초기 AI 스타트업, 올해 260억 위안 역대 최대 투자 유치"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-11-30-26",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217913"
+        }
+      ],
+      "one_line": "요슈아 벤지오가 강화학습이 겉보기 안전성만 높일 수 있다며 위험 행동 감소를 안전의 증거로 보지 말라고 경고했다.",
+      "region": "글로벌",
+      "score": 5,
+      "tier": "참고",
+      "title": "벤지오 \"AI 위험 행동 감소는 '배신적 전환' 신호일 수도\""
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-11-30-27",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217910"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/aschenbrenner-1-trillion-ai-revenue-2027/"
+        }
+      ],
+      "one_line": "167쪽 투자자 서한에서 엔비디아 우위 약화와 AI 연구소 매출 급증을 전망했다(WSJ 보도).",
+      "region": "미국",
+      "score": 5,
+      "tier": "참고",
+      "title": "아셴브레너 펀드 서한 \"2027년 말 오픈AI·앤트로픽 합산 매출 1조 달러 돌파\""
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-11-30-28",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217909"
+        }
+      ],
+      "one_line": "AI 제작 숏드라마 비중이 15%에서 75%로 뛰었지만 플랫폼 상위권은 여전히 실사 작품이 차지했다.",
+      "region": "글로벌",
+      "score": 5,
+      "tier": "참고",
+      "title": "MPA \"글로벌 숏드라마 200억 달러… 비중국 신작 75%가 AI 제작\""
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-11-30-29",
+      "links": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row"
+        }
+      ],
+      "one_line": "왈롱 지역 인허가 갈등으로 구글이 벨기에 신규 데이터센터 공사를 멈춘 것으로 확인됐다.",
+      "region": "유럽",
+      "score": 4,
+      "tier": "참고",
+      "title": "구글, 벨기에 파르시엔 데이터센터 건설 중단… 허가 분쟁"
+    },
+    {
+      "category": "기타",
+      "id": "2026-11-30-30",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217880"
+        }
+      ],
+      "one_line": "코엑스 등에서 AI×소프트웨이브 엑스포(12월 2~3일, 약 300개사)를 포함한 행사가 열린다.",
+      "region": "한국",
+      "score": 4,
+      "tier": "참고",
+      "title": "과기정통부 '2026 소프트웨어 주간' 오늘 개막… 12월 4일까지 13개 행사"
+    }
+  ],
+  "sources_checked": [
+    "AI Weekly",
+    "AI eNews 다이제스트",
+    "Rio Rundown",
+    "Sam on AI",
+    "Mind & Machine Weekly",
+    "TechCrunch AI(11/29~30 기사 없음)",
+    "The Decoder",
+    "Hugging Face Papers",
+    "Anthropic News(기간 내 발표 없음)",
+    "OpenAI 뉴스(기간 내 발표 없음)",
+    "Google AI 블로그(날짜 확인 불가)",
+    "AI타임스",
+    "전자신문",
+    "ZDNet Korea(신규 기사 확인 불가)",
+    "WP-KR 국내 AI 뉴스 모음",
+    "量子位",
+    "ITmedia AI+",
+    "The Robotics Media",
+    "The Humanoid Report",
+    "TokenCost(API 가격 변경)"
+  ],
+  "top": [
+    {
+      "category": "피지컬AI",
+      "id": "2026-11-30-01",
+      "links": [
+        {
+          "name": "Business Recorder(로이터)",
+          "url": "https://www.brecorder.com/news/40451244/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot"
+        },
+        {
+          "name": "연합뉴스 영문",
+          "url": "https://en.yna.co.kr/view/AEN20261129001300320"
+        },
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217915"
+        }
+      ],
+      "region": "한국",
+      "score": 11,
+      "scores": {
+        "coverage": 2,
+        "impact": 3,
+        "novelty": 2,
+        "relevance": 3,
+        "trust": 1
+      },
+      "summary": [
+        "로이터는 삼성전자가 이사회 시연을 거친 첫 자체 휴머노이드 시제품을 내년 1월 CES(라스베이거스)에서 처음 공개할 계획이라고 보도했다.",
+        "현지 보도에 따르면 11월 26일 서울 R&D캠퍼스에서 약 90분간 시연이 있었고, 손 하나에 모터 20개를 넣는 등 정밀 조작에 초점을 맞췄다.",
+        "구미 생산라인 구축과 자사 공장 우선 투입 구상도 전해졌으나, 삼성은 공식 논평을 하지 않았고 이름·사양은 미공개다."
+      ],
+      "tier": "핵심",
+      "title": "삼성전자, 첫 자체 휴머노이드 CES 2027서 공개 예정(로이터)",
+      "why": "국내 최대 제조사가 휴머노이드 양산 경쟁에 직접 뛰어드는 신호로, 현대차·LG와의 국내 피지컬AI 구도가 달라진다."
+    },
+    {
+      "category": "LLM",
+      "id": "2026-11-30-02",
+      "links": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/11/513535.html"
+        },
+        {
+          "name": "SCMP",
+          "url": "https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs"
+        },
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview"
+        }
+      ],
+      "region": "중국",
+      "score": 11,
+      "scores": {
+        "coverage": 2,
+        "impact": 2,
+        "novelty": 2,
+        "relevance": 3,
+        "trust": 2
+      },
+      "summary": [
+        "차이나텔레콤 계열 연구진이 화웨이 어센드 910C 8192장만으로 학습한 2850억 매개변수 MoE 모델의 가중치를 공개했다.",
+        "32쪽 분량의 학습 매뉴얼도 함께 내놓아, 국산 칩 클러스터에서 대형 모델을 학습하는 과정을 상세히 밝혔다.",
+        "미국의 해외 컴퓨팅 수출 규제 강화 직후라, 엔비디아 없이 프런티어급 학습이 가능하다는 시연 성격이 짙다."
+      ],
+      "tier": "핵심",
+      "title": "차이나텔레콤, 화웨이 어센드 8192장으로 학습한 285B MoE 'Xing4.1-Preview' 가중치 공개",
+      "why": "수출 통제 아래 중국의 자체 칩 기반 대형 모델 학습이 실증 단계에 들어섰음을 보여 주는 오픈 모델이다."
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-11-30-03",
+      "links": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+        },
+        {
+          "name": "CMSWire",
+          "url": "https://cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/"
+        },
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217902"
+        }
+      ],
+      "region": "미국",
+      "score": 10,
+      "scores": {
+        "coverage": 2,
+        "impact": 2,
+        "novelty": 2,
+        "relevance": 2,
+        "trust": 2
+      },
+      "summary": [
+        "스트라이프·링크 집계에서 블랙프라이데이 AI 에이전트 결제 건수가 이전 최고치보다 36% 늘었고, 일부 이용자는 에이전트에 1만 달러 넘게 맡겼다.",
+        "어도비는 미국 온라인 매출이 131억 달러(전년比 11%↑)였고, AI 챗봇·브라우저 유입 고객의 구매 전환율이 일반 대비 68% 높았다고 밝혔다.",
+        "포터 집계로는 사이버위크 에이전트 주문의 53%가 메타 뮤즈, 19%가 그록, 18%가 챗GPT 경로였다."
+      ],
+      "tier": "핵심",
+      "title": "블랙프라이데이, AI 쇼핑 에이전트 거래 사상 최대… 스트라이프 거래액 36%↑·어도비 전환율 68%↑",
+      "why": "에이전트 커머스가 실험에서 실제 매출 채널로 넘어갔다는 첫 대규모 정량 지표다."
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-11-30-04",
+      "links": [
+        {
+          "name": "TokenCost",
+          "url": "https://tokencost.app/blog/llm-api-price-changes-november-2026"
+        },
+        {
+          "name": "Maximem(제미나이 가격)",
+          "url": "https://www.maximem.ai/blog/gemini-api-pricing-2026"
+        }
+      ],
+      "region": "글로벌",
+      "score": 9,
+      "scores": {
+        "coverage": 1,
+        "impact": 3,
+        "novelty": 1,
+        "relevance": 3,
+        "trust": 1
+      },
+      "summary": [
+        "구글 제미나이 4 카본·아르곤의 API 단가가 12월 1일부터 입력/출력 100만 토큰당 2/10달러에서 4/20달러로 오른다.",
+        "앤트로픽 claude-sonnet-4-5-20250929는 11월 30일 종료되고, 오픈AI는 GPT-5.6 Sol 프로모션가 종료와 gpt-image-1-mini·1.5 서비스 중단이 겹친다.",
+        "gemini-2.5-pro·flash 모델 ID는 12월 1일부터 신형 Flash 계열로 자동 전환되며, 12월 11일에는 gpt-5·o3 계열 종료가 이어진다."
+      ],
+      "tier": "핵심",
+      "title": "12월 1일 LLM API '가격 절벽': 제미나이 4 카본 2배 인상·클로드 소넷 4.5 구버전 종료",
+      "why": "운영 중인 API 호출이 하루 사이에 비용 증가나 오류로 바뀔 수 있어 오늘 안에 모델 ID·예산 점검이 필요하다."
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-11-30-05",
+      "links": [
+        {
+          "name": "Android Headlines",
+          "url": "https://www.androidheadlines.com/2026/11/using-gemini-subscriptions-in-third-party-coding-tools-can-get-your-entire-google-account-banned.html"
+        },
+        {
+          "name": "GitHub 이슈(Antigravity CLI)",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+        }
+      ],
+      "region": "미국",
+      "score": 9,
+      "scores": {
+        "coverage": 1,
+        "impact": 2,
+        "novelty": 2,
+        "relevance": 3,
+        "trust": 1
+      },
+      "summary": [
+        "제미나이 개인 구독을 서드파티 코딩 도구에 연결해 쓴 이용자들의 구글 계정 전체가 정지됐다는 사례가 잇따랐다.",
+        "구글 안티그래비티 CLI에서는 사용자 정의 에이전트가 할당량을 4배 빠르게 소진하는 문제가 '의도된 동작'으로 안내돼 반발이 커졌다.",
+        "앞서 앱의 에이전트 접근 방식 변경까지 겹치며, 구글이 구독형 모델 사용 경로를 자사 도구로 묶는 흐름이 뚜렷해졌다."
+      ],
+      "tier": "핵심",
+      "title": "구글, 제미나이 구독을 외부 코딩 CLI에서 쓴 계정 정지… 안티그래비티 할당량 논란도",
+      "why": "개인 구독으로 외부 에이전트·코딩 도구를 돌리던 팀은 계정 정지 위험이 있어 API 키 기반 전환이 필요하다."
+    }
+  ]
+}
