@@ -1,0 +1,78 @@
+{
+  "type": "afternoon",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T16:00:00+09:00",
+  "analysis": {
+    "kospi_predicted": "상승",
+    "kospi_actual": "상승",
+    "kospi_change_text": "▲6.21%",
+    "kospi_match": "적중",
+    "kospi_miss_reason": "美 반도체 급등과 외국인 매수 예상이 맞았으나 증안펀드 확대 기대까지 겹쳐 상승폭은 예상 범위(+0.4~1.5%)를 크게 넘어섬",
+    "watchlist_accuracy": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "predicted": "상승",
+        "actual": "상승",
+        "change_text": "▲7.04%",
+        "match": "적중",
+        "reason": "메모리주 반등 온기로 장중 고가에 마감"
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "predicted": "상승",
+        "actual": "상승",
+        "change_text": "▲11.44%",
+        "match": "적중",
+        "reason": "ADR 급등·자사주 매수 확대가 그대로 반영"
+      }
+    ],
+    "overall_accuracy": "3/3",
+    "accuracy": "적중",
+    "market_analysis": "외국인 매수와 증안펀드 확대 기대 속 반도체 대형주가 장을 이끌어 코스피 5220선 고가 마감. 시총 상위 15개 중 14개 상승, 코스닥도 3.89% 올라",
+    "lessons": "방향은 맞았으나 정책 기대·수급 쏠림 시 상승폭을 과소평가. 이벤트 겹치는 날은 범위를 넓게"
+  },
+  "raw_data": {
+    "kospi": {
+      "price": 5221.17,
+      "changePct": 6.21
+    },
+    "kosdaq": {
+      "price": 736.55,
+      "changePct": 3.89
+    },
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "price": 191700,
+        "changePct": 7.04
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "price": 1237000,
+        "changePct": 11.44
+      }
+    ],
+    "sources": [
+      {
+        "name": "국제뉴스 마감시황(지수·종목 종가)",
+        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3767559"
+      },
+      {
+        "name": "싱글리스트 마감시황(지수·종목 종가)",
+        "url": "https://www.slist.kr/news/articleView.html?idxno=785961"
+      },
+      {
+        "name": "뉴스핌(증안펀드 확대·외국인 매수)",
+        "url": "https://www.newspim.com/news/view/20261130000928"
+      },
+      {
+        "name": "한국경제 개장시황(장 초반 수급·환율)",
+        "url": "https://www.hankyung.com/article/2026113080176"
+      }
+    ]
+  }
+}
