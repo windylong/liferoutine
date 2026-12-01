@@ -1,0 +1,78 @@
+{
+  "type": "afternoon",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T15:53:09+09:00",
+  "analysis": {
+    "kospi_predicted": "상승",
+    "kospi_actual": "상승",
+    "kospi_change_text": "▲1.21%",
+    "kospi_match": "적중",
+    "kospi_miss_reason": "美 반도체 강세와 외국인 매수 예상대로 반도체 수출 사상 최대 소식까지 더해져 상승, 장중 3%대 급등 뒤 차익매물로 폭 축소",
+    "watchlist_accuracy": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "predicted": "상승",
+        "actual": "상승",
+        "change_text": "▲0.78%",
+        "match": "적중",
+        "reason": "반도체 강세 따라 올랐으나 급등 뒤 매물로 폭 제한"
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "predicted": "상승",
+        "actual": "상승",
+        "change_text": "▲1.86%",
+        "match": "적중",
+        "reason": "MSCI 패시브 매수 기대 반영, 장중 고점 대비 밀림"
+      }
+    ],
+    "overall_accuracy": "3/3",
+    "accuracy": "적중",
+    "market_analysis": "11월 반도체 수출 사상 최대와 美 반도체 강세에 외국인 9천억원대 순매수, 코스피 나흘째 올라 5280선. 기관·개인은 매도, 코스닥은 0.66% 하락",
+    "lessons": "방향은 맞음. 급등 다음날엔 장중 고점 뒤 차익매물로 상승폭이 줄 수 있음을 반영"
+  },
+  "raw_data": {
+    "kospi": {
+      "price": 5284.58,
+      "changePct": 1.21
+    },
+    "kosdaq": {
+      "price": 731.72,
+      "changePct": -0.66
+    },
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "price": 193200,
+        "changePct": 0.78
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "price": 1260000,
+        "changePct": 1.86
+      }
+    ],
+    "sources": [
+      {
+        "name": "위키트리 마감시황(지수·종목 종가·수급)",
+        "url": "https://www.wikitree.co.kr/articles/1179426"
+      },
+      {
+        "name": "아주경제 속보(코스피 종가)",
+        "url": "https://www.ajunews.com/view/20261201152224477"
+      },
+      {
+        "name": "한국경제(11월 반도체 수출·장중 시황)",
+        "url": "https://www.hankyung.com/article/202612011918i"
+      },
+      {
+        "name": "파이낸셜뉴스(장중 업종·수급)",
+        "url": "https://www.fnnews.com/news/202612011418574929"
+      }
+    ]
+  }
+}
