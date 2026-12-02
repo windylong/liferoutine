@@ -1,0 +1,172 @@
+{
+  "type": "morning",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T06:35:00+09:00",
+  "analysis": {
+    "kospi_prediction": "하락",
+    "kospi_change_range": "-0.3~-1.2%",
+    "kospi_confidence": "보통",
+    "kospi_reason": "美 반도체지수 2.6%↓·하이닉스 ADR 약세, 10년물 5%대와 닷새 연속 상승 뒤 차익매물 부담",
+    "us_market_summary": "다우 0.6%↑, 나스닥 0.5%↓, 반도체지수 2.6%↓ 혼조",
+    "kospi_news_summary": "젠슨 황 칩 中 유출 인정에 美 반도체주 약세, 코스피 닷새 연속 상승 뒤 숨고르기 가능성",
+    "kospi_news": [
+      {
+        "summary": "젠슨 황, 엔비디아 칩 中 우회 유입 첫 인정",
+        "source": "블록미디어",
+        "url": "https://www.blockmedia.co.kr/archives/1173431"
+      },
+      {
+        "summary": "美 반도체지수 2.6%↓, 엔비디아 3% 하락",
+        "source": "서울신문",
+        "url": "https://www.seoul.co.kr/news/economy/2026/12/03/20261203500003"
+      },
+      {
+        "summary": "美 10년물 금리 5%대, 9일 FOMC 인상 관측",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-174028639.html"
+      },
+      {
+        "summary": "코스피 닷새째 올라 5348, 외국인 9500억 순매수",
+        "source": "위키트리",
+        "url": "https://www.wikitree.co.kr/articles/1179784"
+      },
+      {
+        "summary": "홍콩 中 배터리주 급락, 국내 2차전지 동반 약세",
+        "source": "한국경제",
+        "url": "https://www.hankyung.com/article/202612024642i"
+      }
+    ],
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "prediction": "하락",
+        "reason": "美 반도체 약세에 20만원 앞 차익매물 우려",
+        "factors": [
+          {
+            "summary": "美 반도체지수 2.6% 하락, 투자심리 위축",
+            "impact": "악재",
+            "url": "https://www.seoul.co.kr/news/economy/2026/12/03/20261203500003"
+          },
+          {
+            "summary": "내년 HBM4 가격 협상 마쳐 수익성 기대",
+            "impact": "호재",
+            "url": "https://biz.heraldcorp.com/article/10956442"
+          },
+          {
+            "summary": "공매도 거래대금 전일 대비 36% 감소",
+            "impact": "중립",
+            "url": "https://www.topstarnews.net/news/articleView.html?idxno=16291623"
+          }
+        ]
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "prediction": "하락",
+        "reason": "ADR 1.9% 하락, 공매도 증가로 차익매물 부담",
+        "factors": [
+          {
+            "summary": "SK하이닉스 ADR 美서 1.9% 하락 마감",
+            "impact": "악재",
+            "url": "https://www.seoul.co.kr/news/economy/2026/12/03/20261203500003"
+          },
+          {
+            "summary": "공매도 거래대금 2975억, 코스피 1위",
+            "impact": "악재",
+            "url": "https://www.topstarnews.net/news/articleView.html?idxno=16291623"
+          },
+          {
+            "summary": "메모리 재고 사상 최저, 공급 부족 지속 전망",
+            "impact": "호재",
+            "url": "https://biz.heraldcorp.com/article/10956442"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_data": {
+    "news_window": {
+      "from": "2026-12-02T07:00:00+09:00",
+      "to": "2026-12-03T07:00:00+09:00"
+    },
+    "us_market": {
+      "sp500": {
+        "price": 7401.26,
+        "changePct": -0.04
+      },
+      "nasdaq": {
+        "price": 24689.01,
+        "changePct": -0.45
+      },
+      "dow": {
+        "price": 51257.32,
+        "changePct": 0.63
+      },
+      "sox": {
+        "price": 9626.8,
+        "changePct": -2.59
+      },
+      "usdkrw": {
+        "price": 1326.2,
+        "changePct": 0.01
+      }
+    },
+    "kospi_prev": {
+      "price": 5348.86,
+      "changePct": 1.22
+    },
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "price": 195500,
+        "changePct": 1.19
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "price": 1291000,
+        "changePct": 2.46
+      }
+    ],
+    "sources": [
+      {
+        "name": "서울신문 서울데이터랩(美 지수·SOX 종가, ADR)",
+        "url": "https://www.seoul.co.kr/news/economy/2026/12/03/20261203500003"
+      },
+      {
+        "name": "블록미디어(뉴욕증시 마감·엔비디아)",
+        "url": "https://www.blockmedia.co.kr/archives/1173431"
+      },
+      {
+        "name": "Yahoo Finance(美 금리·연준)",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-174028639.html"
+      },
+      {
+        "name": "머니투데이(원/달러 종가)",
+        "url": "https://www.mt.co.kr/economy/2026/12/02/2026120215362150011"
+      },
+      {
+        "name": "위키트리 마감시황(코스피·종목 종가)",
+        "url": "https://www.wikitree.co.kr/articles/1179784"
+      },
+      {
+        "name": "한국경제(코스피 장중 흐름)",
+        "url": "https://www.hankyung.com/article/202612024642i"
+      },
+      {
+        "name": "헤럴드경제(반도체 업황 전망)",
+        "url": "https://biz.heraldcorp.com/article/10956442"
+      },
+      {
+        "name": "톱스타뉴스(공매도 동향)",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16291623"
+      },
+      {
+        "name": "톱스타뉴스(美 장중·ADR)",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16291763"
+      }
+    ]
+  }
+}

@@ -1,86 +1,86 @@
 {
   "morning": {
     "type": "morning",
-    "date": "2026-12-02",
-    "generated_at": "2026-12-02T06:22:52+09:00",
+    "date": "2026-12-03",
+    "generated_at": "2026-12-03T06:35:00+09:00",
     "analysis": {
-      "kospi_prediction": "상승",
-      "kospi_change_range": "+0.5~1.8%",
+      "kospi_prediction": "하락",
+      "kospi_change_range": "-0.3~-1.2%",
       "kospi_confidence": "보통",
-      "kospi_reason": "美 반도체지수 4.7%·하이닉스 ADR 5%↑로 반도체 주도 상승 예상. 美 금리 5%·유가 급등은 부담",
-      "us_market_summary": "AI·반도체 반등에 나스닥 +1.31%, SOX +4.71%",
-      "kospi_news_summary": "美 반도체지수 4.7% 급등, 나스닥 1.3% 올라 사흘째 강세",
+      "kospi_reason": "美 반도체지수 2.6%↓·하이닉스 ADR 약세, 10년물 5%대와 닷새 연속 상승 뒤 차익매물 부담",
+      "us_market_summary": "다우 0.6%↑, 나스닥 0.5%↓, 반도체지수 2.6%↓ 혼조",
+      "kospi_news_summary": "젠슨 황 칩 中 유출 인정에 美 반도체주 약세, 코스피 닷새 연속 상승 뒤 숨고르기 가능성",
       "kospi_news": [
         {
-          "summary": "美 반도체지수 4.7%↑, AMD·마이크론 급등",
+          "summary": "젠슨 황, 엔비디아 칩 中 우회 유입 첫 인정",
+          "source": "블록미디어",
+          "url": "https://www.blockmedia.co.kr/archives/1173431"
+        },
+        {
+          "summary": "美 반도체지수 2.6%↓, 엔비디아 3% 하락",
           "source": "서울신문",
-          "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/02/20261202500005"
+          "url": "https://www.seoul.co.kr/news/economy/2026/12/03/20261203500003"
         },
         {
-          "summary": "美 10년물 금리 5% 재돌파, 연준 인상 기대 강화",
+          "summary": "美 10년물 금리 5%대, 9일 FOMC 인상 관측",
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-174028639.html"
         },
         {
-          "summary": "중동 긴장에 국제유가 4% 안팎 급등",
-          "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3769387"
+          "summary": "코스피 닷새째 올라 5348, 외국인 9500억 순매수",
+          "source": "위키트리",
+          "url": "https://www.wikitree.co.kr/articles/1179784"
         },
         {
-          "summary": "10일 FOMC·브로드컴 실적·네 마녀의 날 몰려",
-          "source": "헤럴드경제",
-          "url": "https://biz.heraldcorp.com/article/10955429"
-        },
-        {
-          "summary": "원/달러 1326.1원 마감, 1.3원 올라",
-          "source": "아시아경제",
-          "url": "https://view.asiae.co.kr/article/2026120115370759012"
+          "summary": "홍콩 中 배터리주 급락, 국내 2차전지 동반 약세",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612024642i"
         }
       ],
       "watchlist": [
         {
           "code": "005930",
           "name": "삼성전자",
-          "prediction": "상승",
-          "reason": "美 반도체주 급등과 메모리 공급 부족 기대 이어짐",
+          "prediction": "하락",
+          "reason": "美 반도체 약세에 20만원 앞 차익매물 우려",
           "factors": [
             {
-              "summary": "메모리 품귀 2027년까지, HBM4 가격 크게 올라",
-              "impact": "호재",
-              "url": "https://www.wikitree.co.kr/articles/1179240"
+              "summary": "美 반도체지수 2.6% 하락, 투자심리 위축",
+              "impact": "악재",
+              "url": "https://www.seoul.co.kr/news/economy/2026/12/03/20261203500003"
             },
             {
-              "summary": "美 반도체지수 4.7% 급등, 마이크론 6%↑",
+              "summary": "내년 HBM4 가격 협상 마쳐 수익성 기대",
               "impact": "호재",
-              "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/02/20261202500005"
+              "url": "https://biz.heraldcorp.com/article/10956442"
             },
             {
-              "summary": "젠슨 황 청문회 앞두고 대중 수출통제 경계",
+              "summary": "공매도 거래대금 전일 대비 36% 감소",
               "impact": "중립",
-              "url": "https://m.sedaily.com/article/20120991"
+              "url": "https://www.topstarnews.net/news/articleView.html?idxno=16291623"
             }
           ]
         },
         {
           "code": "000660",
           "name": "SK하이닉스",
-          "prediction": "상승",
-          "reason": "美 상장 ADR 5% 급등, 반도체 투자심리 개선",
+          "prediction": "하락",
+          "reason": "ADR 1.9% 하락, 공매도 증가로 차익매물 부담",
           "factors": [
             {
-              "summary": "SK하이닉스 ADR 간밤 5.12% 상승",
+              "summary": "SK하이닉스 ADR 美서 1.9% 하락 마감",
+              "impact": "악재",
+              "url": "https://www.seoul.co.kr/news/economy/2026/12/03/20261203500003"
+            },
+            {
+              "summary": "공매도 거래대금 2975억, 코스피 1위",
+              "impact": "악재",
+              "url": "https://www.topstarnews.net/news/articleView.html?idxno=16291623"
+            },
+            {
+              "summary": "메모리 재고 사상 최저, 공급 부족 지속 전망",
               "impact": "호재",
-              "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/02/20261202500005"
-            },
-            {
-              "summary": "공매도 잔고 급감했으나 30일 공매도 재증가",
-              "impact": "중립",
-              "url": "https://www.fnnews.com/news/202612011819400144"
-            },
-            {
-              "summary": "2배 레버리지 ETF 7곳 괴리율 초과 공시",
-              "impact": "중립",
-              "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733646"
+              "url": "https://biz.heraldcorp.com/article/10956442"
             }
           ]
         }
@@ -88,69 +88,85 @@
     },
     "raw_data": {
       "news_window": {
-        "from": "2026-12-01T07:00:00+09:00",
-        "to": "2026-12-02T07:00:00+09:00"
+        "from": "2026-12-02T07:00:00+09:00",
+        "to": "2026-12-03T07:00:00+09:00"
       },
       "us_market": {
         "sp500": {
-          "price": 7404.2,
-          "changePct": 0.81
+          "price": 7401.26,
+          "changePct": -0.04
         },
         "nasdaq": {
-          "price": 24800.05,
-          "changePct": 1.31
+          "price": 24689.01,
+          "changePct": -0.45
         },
         "dow": {
-          "price": 50935.33,
-          "changePct": 0.22
+          "price": 51257.32,
+          "changePct": 0.63
         },
         "sox": {
-          "price": 9883.19,
-          "changePct": 4.71
+          "price": 9626.8,
+          "changePct": -2.59
         },
         "usdkrw": {
-          "price": 1326.1,
-          "changePct": 0.1
+          "price": 1326.2,
+          "changePct": 0.01
         }
       },
       "kospi_prev": {
-        "price": 5284.58,
-        "changePct": 1.21
+        "price": 5348.86,
+        "changePct": 1.22
       },
       "watchlist": [
         {
           "code": "005930",
           "name": "삼성전자",
-          "price": 193200,
-          "changePct": 0.78
+          "price": 195500,
+          "changePct": 1.19
         },
         {
           "code": "000660",
           "name": "SK하이닉스",
-          "price": 1260000,
-          "changePct": 1.86
+          "price": 1291000,
+          "changePct": 2.46
         }
       ],
       "sources": [
         {
-          "name": "서울신문 서울데이터랩(美 지수·SOX 종가)",
-          "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/02/20261202500005"
+          "name": "서울신문 서울데이터랩(美 지수·SOX 종가, ADR)",
+          "url": "https://www.seoul.co.kr/news/economy/2026/12/03/20261203500003"
         },
         {
-          "name": "Yahoo Finance(美 마감·금리)",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
+          "name": "블록미디어(뉴욕증시 마감·엔비디아)",
+          "url": "https://www.blockmedia.co.kr/archives/1173431"
         },
         {
-          "name": "아시아경제(원/달러 종가)",
-          "url": "https://view.asiae.co.kr/article/2026120115370759012"
+          "name": "Yahoo Finance(美 금리·연준)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-174028639.html"
+        },
+        {
+          "name": "머니투데이(원/달러 종가)",
+          "url": "https://www.mt.co.kr/economy/2026/12/02/2026120215362150011"
         },
         {
           "name": "위키트리 마감시황(코스피·종목 종가)",
-          "url": "https://www.wikitree.co.kr/articles/1179426"
+          "url": "https://www.wikitree.co.kr/articles/1179784"
         },
         {
-          "name": "아주경제(코스피 종가)",
-          "url": "https://www.ajunews.com/view/20261201152224477"
+          "name": "한국경제(코스피 장중 흐름)",
+          "url": "https://www.hankyung.com/article/202612024642i"
+        },
+        {
+          "name": "헤럴드경제(반도체 업황 전망)",
+          "url": "https://biz.heraldcorp.com/article/10956442"
+        },
+        {
+          "name": "톱스타뉴스(공매도 동향)",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16291623"
+        },
+        {
+          "name": "톱스타뉴스(美 장중·ADR)",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16291763"
         }
       ]
     }
