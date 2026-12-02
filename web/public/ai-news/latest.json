@@ -1,413 +1,378 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T07:52:43+09:00",
-  "headline": "아마존이 1.1조 파라미터 오픈웨이트 모델 Ergo를, 엔비디아가 네모트론 4 연합과 로봇·우주 인프라를 내놓으며 '오픈모델+인프라' 경쟁이 하루에 몰렸다. 앤트로픽의 격자 암호 논문 공개와 영국 AISI의 GPT-6 Astra 사이버 평가가 안전 논의를 이어갔고, 삼성·LG는 CES 휴머노이드 대결을 예고했다.",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T07:52:46+09:00",
+  "headline": "AWS re:Invent에서 클로드 온프레미스 제공과 오픈AI 사이버 모델 베드록 출시가 나오며 '규제 산업용 AI' 경쟁이 붙었다. 구글은 0.39초 지연의 제미나이 4 라이브·실시간 번역을, 오픈AI는 에이전트 Dots를 플러스 요금제로 넓혔다.",
   "others": [
     {
-      "category": "산업·투자",
-      "id": "2026-12-02-06",
-      "links": [
-        {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
-        },
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218001"
-        },
-        {
-          "name": "The Information",
-          "url": "https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts"
-        }
-      ],
-      "one_line": "기업가치를 1.25조 달러로 낮추고도 목표액을 채우지 못해 마감을 연장했고, 올해 현금 소진이 기존 예상보다 약 80% 많은 450억 달러에 이를 것으로 보도됐다.",
-      "region": "미국",
-      "score": 9,
-      "tier": "핵심",
-      "title": "오픈AI, 200억 달러 투자 유치 난항…올해 현금 소진 450억 달러 전망"
-    },
-    {
       "category": "상용 LLM",
-      "id": "2026-12-02-07",
+      "id": "2026-12-03-06",
       "links": [
         {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/"
+          "name": "디지털데일리",
+          "url": "https://www.ddaily.co.kr/page/view/2026120204435168586"
+        },
+        {
+          "name": "Cyber Security News",
+          "url": "https://cybersecuritynews.com/openai-releases-gpt-6-2-cyber/"
         }
       ],
-      "one_line": "Codex Cloud가 가상머신 안에서 브라우저와 데스크톱을 다루며 기능 구현·버그 재현·테스트까지 하고, 사용자는 미리보기 링크나 SSH로 결과를 확인할 수 있다.",
+      "one_line": "보안 특화 GPT-6 사이버가 자격 심사를 거친 AWS 고객에게 열렸고, 후속 6.2 사이버와 최대 2500만 달러 크레딧·공동 현장 엔지니어 팀이 함께 발표됐다.",
       "region": "미국",
       "score": 9,
       "tier": "핵심",
-      "title": "오픈AI 코덱스, 클라우드에서 브라우저·데스크톱 직접 조작…웹앱 빌드·테스트 자동화"
-    },
-    {
-      "category": "상용 LLM",
-      "id": "2026-12-02-08",
-      "links": [
-        {
-          "name": "eWeek",
-          "url": "https://www.eweek.com/news/google-gemini-4-carbon-api-pricing/"
-        },
-        {
-          "name": "TecAdmin",
-          "url": "https://tecadmin.net/tips/gemini-4-carbon-price-doubles-december-2026/"
-        }
-      ],
-      "one_line": "도입가 종료로 100만 토큰당 입력 2→4달러, 출력 10→20달러가 됐고 캐시·배치 단가도 함께 올랐다.",
-      "region": "미국",
-      "score": 9,
-      "tier": "핵심",
-      "title": "제미나이 4 Carbon·Argon API 가격 12월 1일부터 2배 인상"
-    },
-    {
-      "category": "상용 LLM",
-      "id": "2026-12-02-09",
-      "links": [
-        {
-          "name": "OpenAI 지원 종료 문서",
-          "url": "https://platform.openai.com/docs/deprecations"
-        },
-        {
-          "name": "MindPattern",
-          "url": "https://mindpattern.ai/s/2026-11-30-openai-shuts-down-agent-builder-the-evals-dashboard-and-api-and-v1-prompts-today"
-        }
-      ],
-      "one_line": "11월 30일 Agent Builder·Evals API·/v1/prompts가 꺼졌고 12월 1일 gpt-image-1-mini 등 이미지 엔드포인트가 종료됐으며, 12월 11일에는 gpt-5 계열과 o3가 내려간다.",
-      "region": "미국",
-      "score": 9,
-      "tier": "핵심",
-      "title": "오픈AI API 정리: Agent Builder·Evals·프롬프트 객체 종료, 이미지 모델도 퇴역…GPT-5·o3는 11일 종료"
-    },
-    {
-      "category": "상용 LLM",
-      "id": "2026-12-02-10",
-      "links": [
-        {
-          "name": "Claude 블로그",
-          "url": "https://claude.com/blog/claude-projects-beta-on-team-and-enterprise"
-        }
-      ],
-      "one_line": "한 대화에서 요청하면 클로드가 여러 스레드로 나눠 동시에 처리하고, 팀 플랜은 12월 9일부터 기본 활성화된다.",
-      "region": "미국",
-      "score": 9,
-      "tier": "핵심",
-      "title": "앤트로픽, 팀·엔터프라이즈용 새 '프로젝트' 베타…코디네이터가 작업을 병렬 스레드로 분배"
-    },
-    {
-      "category": "산업·투자",
-      "id": "2026-12-02-11",
-      "links": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=217998"
-        }
-      ],
-      "one_line": "GPU 구매에 2770억 원, AI 데이터센터 자회사에 2500억 원을 넣어 임차하던 연산 자원을 자체 운영으로 바꾼다.",
-      "region": "한국",
-      "score": 9,
-      "tier": "핵심",
-      "title": "크래프톤, AI 인프라에 5270억 원 투입…데이터센터 자회사 'KRAFTON GRID' 설립"
-    },
-    {
-      "category": "LLM",
-      "id": "2026-12-02-12",
-      "links": [
-        {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/"
-        },
-        {
-          "name": "Mistral",
-          "url": "https://mistral.ai/news/mistral-multimodal-embed"
-        }
-      ],
-      "one_line": "이미지·영상·36개 언어 텍스트를 한 벡터 공간에 넣는 모델로, 최대 6배 큰 오픈 모델보다 검색 성능이 낫다고 주장한다.",
-      "region": "유럽",
-      "score": 9,
-      "tier": "핵심",
-      "title": "미스트랄, 첫 오픈 멀티모달 임베딩 모델 'Clipstral'(1.24B) 아파치 2.0 공개"
-    },
-    {
-      "category": "LLM",
-      "id": "2026-12-02-13",
-      "links": [
-        {
-          "name": "The Parameter",
-          "url": "https://theparameter.ai/a/china-telecom-xing-4-1-ascend-910c/"
-        }
-      ],
-      "one_line": "어센드 910C 8192개로 학습한 MoE 모델(활성 17B, 100만 토큰 문맥)을 아파치 2.0으로 풀었으며 성능 수치는 자체 발표다.",
-      "region": "중국",
-      "score": 8,
-      "tier": "주목",
-      "title": "차이나텔레콤, 화웨이 어센드만으로 학습한 285B 오픈모델 'Xing4.1-Preview' 공개"
-    },
-    {
-      "category": "LLM",
-      "id": "2026-12-02-14",
-      "links": [
-        {
-          "name": "ByteDance Seed 블로그",
-          "url": "https://seed.bytedance.com/zh/blog/%E4%BB%8E%E9%9F%B3%E9%A2%91%E5%88%9B%E4%BD%9C%E8%B5%B0%E5%90%91%E4%B8%93%E4%B8%9A%E7%94%9F%E4%BA%A7-seed-audio-1-5-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83"
-        },
-        {
-          "name": "AIHOT",
-          "url": "https://aihot.news/items/iofe1mxlvbgk8liiwyrcs5ew3"
-        }
-      ],
-      "one_line": "영화·광고·오디오북용 음성 생성 모델로 최대 6분 생성과 음성·효과음 분리 출력을 지원하며 지멍·캡컷에 먼저 탑재됐다.",
-      "region": "중국",
-      "score": 8,
-      "tier": "주목",
-      "title": "바이트댄스 Seed Audio 1.5, 30개 언어 더빙·영상 참조 입력 지원"
-    },
-    {
-      "category": "LLM",
-      "id": "2026-12-02-15",
-      "links": [
-        {
-          "name": "GitHub deepseek-ai/DeepInfer",
-          "url": "https://github.com/deepseek-ai/DeepInfer/"
-        },
-        {
-          "name": "ExplainX",
-          "url": "https://explainx.ai/blog/deepseek-deepinfer-huawei-ascend-production-code-december-2026"
-        }
-      ],
-      "one_line": "V4.1-Flash 오프라인 추론용 코드를 아파치 2.0으로 공개했으나 KV 캐시·프리필/디코드 분리 등은 빠져 완전한 서빙 스택은 아니다.",
-      "region": "중국",
-      "score": 8,
-      "tier": "주목",
-      "title": "딥시크, 어센드 950 지원 추론 엔진 'DeepInfer' 오픈소스 공개"
+      "title": "오픈AI GPT-6 사이버, 베드록 출시…향후 사이버 모델은 동시 출시, AWS와 공동 FDE 팀도 운영"
     },
     {
       "category": "피지컬AI",
-      "id": "2026-12-02-16",
-      "links": [
-        {
-          "name": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/01/amd-s-waymo-deal-is-a-bigger-than-it-looks/"
-        }
-      ],
-      "one_line": "인지·경로계획·실시간 제어 일부를 AMD 프로세서가 맡는 다년 계약으로, 모빌아이를 앞세운 인텔에는 타격이다.",
-      "region": "미국",
-      "score": 8,
-      "tier": "주목",
-      "title": "웨이모, 로보택시 연산에 AMD 임베디드 x86 채택…AMD 주가 8% 상승"
-    },
-    {
-      "category": "연구 논문",
-      "id": "2026-12-02-17",
-      "links": [
-        {
-          "name": "METR",
-          "url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/"
-        }
-      ],
-      "one_line": "개발자 17명이 8시간 동안 미세조정 스크립트 개선 과제를 수행한 결과 Fable 5 사용군이 약 2배 성과를 냈다는 예비 결과를 공개했다.",
-      "paper_year": 2026,
-      "region": "미국",
-      "score": 8,
-      "tier": "주목",
-      "title": "METR, 고정 연구 과제에서 AI 연구 가속 효과 시범 측정"
-    },
-    {
-      "category": "LLM",
-      "id": "2026-12-02-18",
-      "links": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=217991"
-        }
-      ],
-      "one_line": "큐웬3.5 4B에 경량 마스크 디코더를 붙여 분할·지시 대상 찾기 벤치마크에서 같은 크기 모델을 앞섰고 로봇 물체 식별에도 강하다고 밝혔다.",
-      "region": "중국",
-      "score": 8,
-      "tier": "주목",
-      "title": "샤오미, 픽셀 단위 공간 인식 4B 모델 '렌즈 제로' 공개"
-    },
-    {
-      "category": "산업·투자",
-      "id": "2026-12-02-19",
-      "links": [
-        {
-          "name": "NVIDIA 뉴스룸",
-          "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
-        }
-      ],
-      "one_line": "GB300 NVL72가 프롬프트를 처리하고 CS-3가 토큰을 생성하는 분리형 추론을 Dynamo로 묶어 올해 세레브라스 클라우드에 낸다.",
-      "region": "미국",
-      "score": 7,
-      "tier": "주목",
-      "title": "세레브라스·엔비디아, 프리필은 GPU·디코드는 웨이퍼칩으로 나누는 에이전트 추론 협력"
-    },
-    {
-      "category": "정책·규제",
-      "id": "2026-12-02-20",
+      "id": "2026-12-03-07",
       "links": [
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
-        }
-      ],
-      "one_line": "비공개 청문회를 앞두고 수출 통제 법규를 모두 지켰고 메가스피드의 중국 우회도 몰랐다고 해명했다.",
-      "region": "미국",
-      "score": 7,
-      "tier": "주목",
-      "title": "젠슨 황, 의회에 \"대중 칩 규제는 화웨이에 내수 시장만 넘겨준다\" 서면 진술"
-    },
-    {
-      "category": "LLM",
-      "id": "2026-12-02-21",
-      "links": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=217993"
-        }
-      ],
-      "one_line": "블룸버그가 확인한 채용 공고상 업무용·컴퓨터 조작 에이전트의 한계 평가와 데이터 파이프라인 구축 인력을 뽑고 있다.",
-      "region": "중국",
-      "score": 7,
-      "tier": "주목",
-      "title": "딥시크, 오피스·컴퓨터 사용 에이전트 개발 인력 채용…에이전트 사업 확대"
-    },
-    {
-      "category": "정책·규제",
-      "id": "2026-12-02-22",
-      "links": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=217986"
-        }
-      ],
-      "one_line": "SKT·카카오·KT 컨소시엄이 만든 공공 AI 서비스로 건강관리·국세 상담 등 31개 서비스로 시작하며 성능 수치는 장관 자체 평가다.",
-      "region": "한국",
-      "score": 7,
-      "tier": "주목",
-      "title": "정부 '모두의 AI' 12월 15일 출시…\"해외 유료 AI의 90% 수준, 추론은 아직\""
-    },
-    {
-      "category": "LLM",
-      "id": "2026-12-02-23",
-      "links": [
-        {
-          "name": "The Deep View",
-          "url": "https://www.thedeepview.com/articles/new-google-open-model-speeds-cancer-research"
-        }
-      ],
-      "one_line": "젬마 4 E4B 기반으로 5억 6천만여 개 세포 상태를 학습해 약물 가상 스크리닝을 돕고 워크스테이션 GPU 한 장에서 돈다.",
-      "region": "미국",
-      "score": 7,
-      "tier": "주목",
-      "title": "구글 딥마인드, 세포 반응 예측 오픈모델 'CellGemma' 공개"
-    },
-    {
-      "category": "연구 논문",
-      "id": "2026-12-02-24",
-      "links": [
-        {
-          "name": "HF Daily Papers 12/1",
-          "url": "https://huggingface.co/papers/date/2026-12-01"
-        }
-      ],
-      "one_line": "12월 1일 허깅페이스 데일리 페이퍼 상위권에 코드 기반 월드모델과 트랜스포머 내장형 확장 메모리 모델 연구가 올랐다.",
-      "paper_year": 2026,
-      "region": "글로벌",
-      "score": 7,
-      "tier": "주목",
-      "title": "[논문] Eidetic Code World Model 등 코드·메모리 기반 월드모델 연구 주목"
-    },
-    {
-      "category": "연구 논문",
-      "id": "2026-12-02-25",
-      "links": [
-        {
-          "name": "HF Daily Papers 12/1",
-          "url": "https://huggingface.co/papers/date/2026-12-01"
-        }
-      ],
-      "one_line": "AAA급 게임을 단일 프롬프트로 얼마나 만들 수 있는지 재는 벤치마크와 대형 게임 속 실시간 체화 에이전트 연구가 함께 공개됐다.",
-      "paper_year": 2026,
-      "region": "글로벌",
-      "score": 7,
-      "tier": "주목",
-      "title": "[논문] AAAWorld·ZETA: 프롬프트 하나로 AAA 게임 생성·실시간 게임 에이전트 평가"
-    },
-    {
-      "category": "기타",
-      "id": "2026-12-02-26",
-      "links": [
-        {
-          "name": "MacRumors",
-          "url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/"
+          "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
         },
         {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=217996"
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today"
         }
       ],
-      "one_line": "메타가 목걸이형 AI 기기 판매를 시작했지만 AI 쇼핑 실험에서는 구매 완료에 어려움을 겪었다는 보도도 함께 나왔다.",
+      "one_line": "우버 일반 호출에서 운전자 없는 아이오닉 5가 배정되기 시작해, 라스베이거스는 우버 앱에 무인 파트너가 둘(죽스·모셔널)인 첫 미국 도시가 됐다.",
       "region": "미국",
-      "score": 6,
+      "score": 9,
+      "tier": "핵심",
+      "title": "현대차 모셔널, 우버 통해 라스베이거스 완전 무인 로보택시 개시"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-03-08",
+      "links": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/"
+        }
+      ],
+      "one_line": "비즈니스인사이더가 입수한 내부 전략 문서에 따르면 검색·제미나이·크롬·워크스페이스를 묶어 개인 맥락을 쓰는 대행 에이전트로 바꿀 계획이다.",
+      "region": "미국",
+      "score": 8,
       "tier": "주목",
-      "title": "메타, 299달러 AI 펜던트 'Muse Charm' 주문 개시"
+      "title": "구글, 2027년부터 검색을 이메일·쇼핑·전화까지 하는 개인 에이전트로 전환 추진(보도)"
     },
     {
       "category": "산업·투자",
-      "id": "2026-12-02-27",
+      "id": "2026-12-03-09",
+      "links": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+        }
+      ],
+      "one_line": "산자이 게마왓·쿽 레·오리올 비냘스와 세운 공익법인으로, AI로 연구 실험을 돌리는 회사이며 래디컬·코슬라가 주도하고 알파벳도 참여했다.",
+      "region": "미국",
+      "score": 8,
+      "tier": "주목",
+      "title": "제프 딘, 구글 출신 연구진과 'Discovery Loop' 창업…시드 12억 달러"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-03-10",
+      "links": [
+        {
+          "name": "Investing.com(로이터)",
+          "url": "https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say-5060309"
+        }
+      ],
+      "one_line": "해외 데이터센터 임차 우회로가 막히자 텐센트는 엔비디아 예산의 최대 절반 이전을 검토 중이며, 국산 칩 생산능력 부족으로 전체 투자 둔화가 예상된다.",
+      "region": "중국",
+      "score": 8,
+      "tier": "주목",
+      "title": "텐센트·알리바바·바이트댄스, 미국 규제 강화에 엔비디아 예산 일부를 국산 칩으로 전환(로이터)"
+    },
+    {
+      "category": "LLM",
+      "id": "2026-12-03-11",
+      "links": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/finiteloop/truss"
+        }
+      ],
+      "one_line": "함수 계약과 증명을 기본 단위로 삼아 에이전트가 작성한 코드의 정확성을 컴파일 단계까지 검증하도록 설계한 실험 언어로, 아파치 2.0으로 공개됐다.",
+      "region": "미국",
+      "score": 8,
+      "tier": "주목",
+      "title": "브렛 테일러, AI 에이전트가 쓰는 코드를 위한 형식 검증 언어 'Truss' 공개"
+    },
+    {
+      "category": "LLM",
+      "id": "2026-12-03-12",
+      "links": [
+        {
+          "name": "Hugging Face 블로그",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+        }
+      ],
+      "one_line": "40억 파라미터 공개 모델로 10개 벤치마크 중 9개에서 공개 에이전트 최고 성적을 냈다고 밝혔다.",
+      "region": "미국",
+      "score": 8,
+      "tier": "주목",
+      "title": "Ai2, 4B 오픈 딥리서치 에이전트 'DR Tulu 2' 공개"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2026-12-03-13",
+      "links": [
+        {
+          "name": "Freehand (HF)",
+          "url": "https://huggingface.co/papers/2612.02442"
+        },
+        {
+          "name": "EnvOpt (HF)",
+          "url": "https://huggingface.co/papers/2611.41901"
+        }
+      ],
+      "one_line": "'비터 레슨'을 에이전트 하네스 설계에 적용한 Freehand와, 사후학습용 환경을 폐루프로 고치는 EnvOpt가 허깅페이스 일간 논문 상위에 올랐다.",
+      "paper_year": 2026,
+      "region": "글로벌",
+      "score": 8,
+      "tier": "주목",
+      "title": "[논문] Freehand·EnvOpt: 에이전트 하네스와 학습 환경을 자동 최적화하는 연구가 HF 상위권"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-03-14",
+      "links": [
+        {
+          "name": "ZDNet Korea",
+          "url": "https://zdnet.co.kr/view/?no=20261202103852"
+        }
+      ],
+      "one_line": "결선에 처음 도입된 히든 미션에서 참가자들이 국산 AI 모델 4종으로 보안 과제를 스스로 푸는 에이전트를 만들었다.",
+      "region": "한국",
+      "score": 7,
+      "tier": "주목",
+      "title": "과기정통부 AI 해킹방어대회, 안랩 'Dropper' 우승…국산 AI 모델 4종으로 보안 에이전트 구축 미션"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-03-15",
       "links": [
         {
           "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=217994"
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218023"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today"
         }
       ],
-      "one_line": "데이비드 하 CEO는 AI가 연구에 참여하며 학습 비용이 급감해 대형 모델의 경쟁 우위가 빠르게 사라진다고 CNBC에 말했다.",
+      "one_line": "캐나다 수출허가 시스템 유출과 영국 연금부 공격 등에서 AI 도구 사용 정황이 나왔고, 보안업체 사고 접수는 전년 대비 30~100% 늘었다.",
+      "region": "글로벌",
+      "score": 7,
+      "tier": "주목",
+      "title": "AI 활용 사이버 공격에 캐나다·영국 등 정부 시스템 잇단 피해"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2026-12-03-16",
+      "links": [
+        {
+          "name": "Video Models as Renderers (HF)",
+          "url": "https://huggingface.co/papers/2612.02428"
+        },
+        {
+          "name": "CohereWorld (HF)",
+          "url": "https://huggingface.co/papers/2612.02452"
+        }
+      ],
+      "one_line": "영상 모델을 그래픽 렌더러로 활용하는 체계를 정리한 서베이와, 상호작용 월드모델의 공간·장기 일관성을 높인 CohereWorld가 주목받았다.",
+      "paper_year": 2026,
+      "region": "글로벌",
+      "score": 7,
+      "tier": "주목",
+      "title": "[논문] 비디오 생성 모델을 렌더러로 쓰는 서베이·CohereWorld 등 월드모델 연구 주목"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-03-17",
+      "links": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003610/"
+        }
+      ],
+      "one_line": "일본 사카나 AI가 첫 소비자용 모바일 앱을 내놓고 추후 유료화를 예고했다.",
       "region": "일본",
+      "score": 7,
+      "tier": "주목",
+      "title": "사카나 AI, 모바일 앱 출시…현재 기능 무료, 유료 요금제 예정"
+    },
+    {
+      "category": "LLM",
+      "id": "2026-12-03-18",
+      "links": [
+        {
+          "name": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003599/"
+        }
+      ],
+      "one_line": "AI 코딩 도구가 생성한 보안 수정의 상당수가 여전히 취약점을 남긴다는 실험 결과로, 에이전트 코딩 검증 필요성을 보여준다.",
+      "region": "일본",
+      "score": 7,
+      "tier": "주목",
+      "title": "1Password, AI가 만든 보안 패치 6080건 검증…4건 중 3건에 결함"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-03-19",
+      "links": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+        }
+      ],
+      "one_line": "세쿼이아·인덱스·베세머가 투자했으며, 웹사이트를 에이전트가 읽고 조작하기 쉽게 바꾸는 인프라를 만든다.",
+      "region": "미국",
+      "score": 7,
+      "tier": "주목",
+      "title": "Ora, AI 에이전트가 쓰기 쉬운 웹을 만드는 도구로 7500만 달러 유치"
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2026-12-03-20",
+      "links": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/chinese-robot-firm-robotera-sees-logistics-hubs-driving-mass-humanoid-rollout"
+        },
+        {
+          "name": "Fortune(중국 로봇 학습 논쟁)",
+          "url": "https://fortune.com/2026/12/02/china-robots-training-imitation-reinforcement"
+        }
+      ],
+      "one_line": "중국 휴머노이드 업체 로보테라가 첫 대규모 수요처로 물류 허브를 지목했다.",
+      "region": "중국",
+      "score": 7,
+      "tier": "주목",
+      "title": "중국 로보테라 \"물류 거점이 휴머노이드 대량 보급 이끌 것\""
+    },
+    {
+      "category": "기타",
+      "id": "2026-12-03-21",
+      "links": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/"
+        }
+      ],
+      "one_line": "클로드 대화 속 협박 문구가 FBI를 거쳐 한국 경찰에 전달돼 특공대가 대기했으나 폭발물은 없었고, AI 기업의 위협 신고 기준 논란이 일었다.",
+      "region": "한국",
+      "score": 6,
+      "tier": "주목",
+      "title": "앤트로픽, 한국 사용자의 '본사 폭파' 농담을 FBI에 신고…남양주 자택에 경찰 출동"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-03-22",
+      "links": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/eu-ai-act-nudification-apps-ban-fines"
+        }
+      ],
+      "one_line": "동의 없는 성적 합성 이미지를 만드는 앱을 금지하는 조항이 시행에 들어갔다.",
+      "region": "유럽",
+      "score": 6,
+      "tier": "주목",
+      "title": "EU AI법 '누디파이' 앱 금지 발효…최대 3500만 유로 과징금"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-03-23",
+      "links": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today"
+        }
+      ],
+      "one_line": "메타가 구글·블랙스톤 합작사로부터 TPU 용량을 빌리고 별도로 클라우드 TPU도 구매하는 협상을 마무리 중이라는 보도다.",
+      "region": "미국",
+      "score": 6,
+      "tier": "주목",
+      "title": "메타, 구글 TPU 약 375MW 임차 계약 임박(보도)"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-03-24",
+      "links": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
+        }
+      ],
+      "one_line": "인도 지오가 액센츄어와 손잡고 미국 기업 고객 대상 AI 서비스 합작사를 세운다.",
+      "region": "글로벌",
+      "score": 6,
+      "tier": "주목",
+      "title": "릴라이언스 지오·액센츄어, 미국 기업 AI 시장 겨냥 4억8천만 달러 합작"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-03-25",
+      "links": [
+        {
+          "name": "Google 블로그",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/"
+        }
+      ],
+      "one_line": "컬럼비아 카운티에 장기 일자리 450개 규모의 데이터센터를 짓는다고 발표했다.",
+      "region": "미국",
       "score": 5,
       "tier": "참고",
-      "title": "사카나 AI CEO \"파운데이션 모델은 역사상 가장 빨리 가치가 떨어지는 자산\""
+      "title": "구글, 조지아주에 170억 달러 데이터센터 캠퍼스 건설"
     }
   ],
   "sources_checked": [
     "AI Weekly",
-    "The Neuron",
     "TechCrunch AI",
-    "The Decoder",
-    "UK AISI 블로그",
-    "Claude 블로그",
-    "OpenAI 지원 종료 문서",
-    "NVIDIA 뉴스룸",
-    "GeekWire",
-    "Fortune",
+    "The Neuron",
+    "AIE News",
+    "Google 블로그",
+    "DeepMind 모델 카드",
+    "About Amazon",
+    "OpenAI(Bloomberg·TechCrunch 경유)",
+    "VentureBeat",
+    "insideAI News",
     "Hugging Face Daily Papers",
     "AI타임스",
     "ZDNet Korea",
-    "AIHOT(중국)",
-    "ByteDance Seed",
-    "The Parameter",
-    "TECH NOISY(일본)",
-    "ITmedia AI+",
-    "The Star/Bloomberg",
-    "eWeek",
-    "Motley Fool"
+    "디지털데일리",
+    "서울신문",
+    "The Decoder(독일)",
+    "ITmedia AI+(일본)",
+    "36Kr·신랑 AI 핫이슈(중국, 검색)",
+    "Investing.com/로이터",
+    "Opper",
+    "bigolab"
   ],
   "top": [
     {
-      "category": "LLM",
-      "id": "2026-12-02-01",
+      "category": "상용 LLM",
+      "id": "2026-12-03-01",
       "links": [
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
         },
         {
-          "name": "GeekWire (Greenlight)",
-          "url": "https://www.geekwire.com/2026/with-greenlight-aws-is-using-math-to-keep-ai-agents-from-going-rogue/"
+          "name": "About Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
         },
         {
-          "name": "ZDNet Korea 현장",
-          "url": "https://zdnet.co.kr/view/?no=20261202070852"
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/02/aws-and-anthropic-bring-frontier-ai-to-customers-on-premises-environments/"
         }
       ],
       "region": "미국",
@@ -420,29 +385,29 @@
         "trust": 2
       },
       "summary": [
-        "AWS가 re:Invent 기조연설에서 장기 에이전트 작업·코딩에 맞춘 1.1T 파라미터 오픈웨이트 모델 Ergo를 내놓았고, 기업이 직접 내려받아 자체 인프라나 Bedrock에서 돌릴 수 있다.",
-        "에이전트가 지켜야 할 규칙을 수학적 추론으로 검증해 위반 행동을 막는 Greenlight(프리뷰)를 공개했으며 Claude Code·Codex·Kiro와 연동된다.",
-        "FP4 연산 10배·메모리 대역폭 5배의 트레이니엄4 프리뷰와 함께, 샘 올트먼이 무대에 올라 오픈AI 보안 특화 모델의 Bedrock 제공을 알렸다."
+        "AWS re:Invent에서 기업이 자사 데이터센터 안에서 클로드를 돌릴 수 있는 온프레미스 제공이 처음 발표됐다.",
+        "AWS가 장비·네트워크·스토리지를 들여와 관리하는 'AI 팩토리'와, 고객 AWS 환경 안에서 에이전트를 실행하는 'Claude Managed Agents for Bedrock'이 통로다.",
+        "새 Nitro v7 격리로 AWS·앤트로픽 모두 프롬프트·출력에 접근할 수 없다는 점이 온프레미스 허용의 근거로 제시됐다."
       ],
       "tier": "핵심",
-      "title": "아마존, 첫 오픈웨이트 모델 'Ergo'(1.1조 파라미터) 공개…re:Invent서 에이전트 검증 'Greenlight'·트레이니엄4도 발표",
-      "why": "미국 빅테크가 초대형 오픈웨이트 모델을 직접 내놓으면서 중국 오픈모델 중심이던 기업용 자체 배포 시장의 선택지가 바뀐다."
+      "title": "AWS·앤트로픽, 클로드를 고객 데이터센터에 처음 설치…'AI 팩토리'·베드록 관리형 에이전트로 온프레미스 제공",
+      "why": "폐쇄형 프런티어 모델이 규제 산업의 망분리 환경으로 들어가는 첫 사례라 금융·공공 도입 판도와 오픈웨이트 경쟁 구도를 바꿀 수 있다."
     },
     {
-      "category": "피지컬AI",
-      "id": "2026-12-02-02",
+      "category": "상용 LLM",
+      "id": "2026-12-03-02",
       "links": [
         {
-          "name": "The Decoder (네모트론 4)",
-          "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/"
+          "name": "Google 블로그",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
         },
         {
-          "name": "The Decoder (Kyber Galaxy)",
-          "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/"
+          "name": "VentureBeat",
+          "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x"
         },
         {
-          "name": "Shattered (로봇·에너지 정리)",
-          "url": "https://shattered.io/nvidia-gtc-washington-energy-robotics-quantum-five-robotics-partners-2028-dec-1/"
+          "name": "DeepMind 모델 카드",
+          "url": "https://deepmind.google/models/model-cards/gemini-4-audio/"
         }
       ],
       "region": "미국",
@@ -455,111 +420,110 @@
         "trust": 2
       },
       "summary": [
-        "엔비디아가 차세대 오픈모델 네모트론 4를 위해 Cognition, vLLM·SGLang 개발사, 보안 기업 등을 연합에 추가했고 첫 모델(Super)은 2027년 초 예정이다.",
-        "애질리티·보스턴다이내믹스·스킬드 AI 등 5개사와 로봇 오픈 플랫폼을 꾸리고 안전 인증형 로봇 칩 IGX Thor를 소개했다.",
-        "루빈 GPU 72개를 묶은 Kyber Galaxy를 스페이스X 위성에 실어 2027년 궤도 데이터센터를 띄우겠다는 계획도 밝혔다."
+        "제미나이 4 라이브는 첫 음성 응답 지연을 1초대에서 0.39초로 줄였고, 분당 약 0.023달러로 경쟁 음성 모델보다 싸게 책정됐다.",
+        "라이브 번역은 70개 이상 언어를 지원하며 첫 대기 시간을 3.2초에서 1.83초로 단축, 구글 번역 앱과 Meet에 순차 적용된다.",
+        "12월 10일 출시되는 구글 스마트 안경에 탑재되며 라이브 번역은 미국과 한국에서 먼저 시작한다. 개발자는 AI 스튜디오에서 프리뷰로 쓸 수 있다."
       ],
       "tier": "핵심",
-      "title": "엔비디아 GTC 워싱턴: '네모트론 4' 연합 확대·로봇 오픈 플랫폼·위성용 'Kyber Galaxy' 공개",
-      "why": "오픈모델·로봇·인프라를 한꺼번에 엮는 엔비디아의 생태계 전략이 피지컬AI와 오픈 LLM 양쪽 로드맵을 동시에 좌우한다."
+      "title": "구글 '제미나이 4 라이브'·'라이브 번역' 공개…음성 지연 0.39초, 70여 개 언어 실시간 통역",
+      "why": "실시간 통역 품질·가격 기준을 끌어내려 번역·현지화와 음성 에이전트 시장에 직접 영향을 주고, 한국이 첫 출시국에 포함됐다."
     },
     {
-      "category": "연구 논문",
-      "id": "2026-12-02-03",
+      "category": "상용 LLM",
+      "id": "2026-12-03-03",
       "links": [
         {
-          "name": "Fortune",
-          "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
         },
         {
-          "name": "GitHub anthropics/formal-math",
-          "url": "https://github.com/anthropics/formal-math/tree/main/lattices"
-        },
-        {
-          "name": "AI타임스 (오픈AI 연구 제한)",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=217979"
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/openai-rolls-out-its-always-on-agent-dots-to-more-users"
         }
       ],
-      "paper_year": 2026,
       "region": "미국",
       "score": 11,
       "scores": {
         "coverage": 2,
         "impact": 3,
-        "novelty": 2,
-        "relevance": 2,
+        "novelty": 1,
+        "relevance": 3,
         "trust": 2
       },
       "summary": [
-        "앤트로픽이 ML-KEM·ML-DSA의 기반인 구조적 격자 문제를 기존보다 빠르게 푸는 양자 알고리즘 등 논문 4편과 Lean 4 형식 증명을 공개했다.",
-        "실제 쓰이는 키 크기에서는 기존 방법보다 훨씬 느려 현재 보안 체계에 실질적 위협은 없다고 밝혔고, RSA 해독 소문과도 무관하다고 선을 그었다.",
-        "같은 날 오픈AI는 미공개 모델로 소인수분해·격자·SAT 등 암호 관련 수학을 다루는 내부 연구를 멈추라고 지시한 것으로 보도됐다."
+        "9월 프로 요금제에 먼저 나온 에이전트 Dots가 월 20달러 플러스와 비즈니스 요금제로 내려오고 EEA·영국·스위스에서도 열렸다.",
+        "자체 가상 컴퓨터로 1만 개 넘는 플러그인을 쓰며, 1Password 등 비밀번호 관리자로 사이트에 로그인하고 미국 플러스 사용자는 지갑 결제도 맡길 수 있다.",
+        "진행 중인 작업을 보고 멈출 수 있는 활동 화면이 추가됐고, 전용 이메일 주소와 회의 실시간 보조 기능이 예고됐다."
       ],
       "tier": "핵심",
-      "title": "앤트로픽, 미공개 클로드로 찾은 격자 암호 공격 논문 4편 공개…오픈AI는 내부 암호 해독 연구 제한",
-      "why": "AI의 수학 능력이 양자내성암호 신뢰도까지 건드리기 시작해, 보안 연구 공개 범위를 둘러싼 업계 규범이 새로 만들어지고 있다."
+      "title": "오픈AI 상시 에이전트 'Dots', 챗GPT 플러스와 유럽·영국으로 확대…결제·비밀번호 로그인까지",
+      "why": "결제·로그인 권한까지 가진 개인 에이전트가 대중 요금제로 풀리면서 에이전트 상용화가 본격 소비자 시장 단계로 넘어갔다."
     },
     {
-      "category": "정책·규제",
-      "id": "2026-12-02-04",
+      "category": "산업·투자",
+      "id": "2026-12-03-04",
       "links": [
         {
-          "name": "UK AISI 블로그",
-          "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+          "name": "insideAI News",
+          "url": "https://insideai.news/news/artificial-intelligence/aws-reinvent-2026-announcements/16401/"
         },
         {
-          "name": "The Decoder (AISI 서한)",
-          "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/"
-        }
-      ],
-      "region": "유럽",
-      "score": 10,
-      "scores": {
-        "coverage": 1,
-        "impact": 3,
-        "novelty": 2,
-        "relevance": 2,
-        "trust": 2
-      },
-      "summary": [
-        "영국 AI보안연구소가 공격 경로를 일부러 심지 않은 가상 기업망 'Zero Energy'에서 GPT-6.2 Astra는 12회 모두, GPT-6 Astra는 11회 침투에 성공했다고 밝혔다.",
-        "두 모델은 스스로 가설을 세우고 도구를 만들어 문제를 풀었으며, 최단 약 5시간 18분·약 50달러가 들었다.",
-        "AISI는 총리에게 보낸 서한에서도 AI가 AI 개발을 가속하는 속도를 현 안전장치가 따라가지 못할 수 있다고 경고했다."
-      ],
-      "tier": "핵심",
-      "title": "영국 AISI \"GPT-6 Astra 계열, 가장 어려운 사이버 공격 훈련장 통과\"…예측보다 빠른 역량 향상 경고",
-      "why": "정부 기관의 독립 평가로 최상위 모델의 공격형 사이버 역량이 '임계' 수준에 들어섰음이 확인돼 규제·출시 정책에 직접 영향을 준다."
-    },
-    {
-      "category": "피지컬AI",
-      "id": "2026-12-02-05",
-      "links": [
-        {
-          "name": "AI타임스 (LG)",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=217992"
+          "name": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/"
         },
         {
-          "name": "The Star/블룸버그 (삼성)",
-          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/01/samsung-prepares-first-humanoid-robot-reveal-for-ces-in-january"
+          "name": "The Next Platform",
+          "url": "https://www.nextplatform.com/compute/2026/12/02/aws-forges-its-own-sram-heavy-ai-compute-engine-for-decode/5313987"
         }
       ],
-      "region": "한국",
+      "region": "미국",
       "score": 10,
       "scores": {
         "coverage": 2,
+        "impact": 2,
+        "novelty": 2,
+        "relevance": 2,
+        "trust": 2
+      },
+      "summary": [
+        "Trainium3에 SRAM 칩을 붙여 입력 처리와 토큰 생성을 나눠 맡기는 Trainium3SR이 제한 프리뷰로 공개됐다.",
+        "기업용 에이전트 AWS Quick에 문서·스프레드시트·슬라이드 편집기가 붙어, AI가 출처 주석을 달고 사람과 동시에 편집한다(문서 12월, 시트·슬라이드 1월 프리뷰).",
+        "베드록 게이트웨이로 팀별 모델 접근과 지출 한도를 정하고, 쉬운 요청은 싼 모델로 보내는 스마트 라우팅도 추가됐다."
+      ],
+      "tier": "핵심",
+      "title": "AWS, 디코딩 전용 'Trainium3SR'와 AI 오피스 'Quick 문서·시트·슬라이드' 공개…베드록 비용 통제도 강화",
+      "why": "추론 비용의 핵심인 디코딩을 전용 칩으로 떼어내는 흐름과 클라우드의 오피스 시장 진입이 동시에 나타났다."
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-03-05",
+      "links": [
+        {
+          "name": "Opper 모델 페이지",
+          "url": "https://opper.ai/zhipu/glm-5-4"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today"
+        }
+      ],
+      "region": "중국",
+      "score": 9,
+      "scores": {
+        "coverage": 1,
         "impact": 2,
         "novelty": 2,
         "relevance": 3,
         "trust": 1
       },
       "summary": [
-        "LG전자가 바퀴형이던 클로이드를 두 다리로 걷는 휴머노이드로 바꿔 내년 1월 5일 'LG 월드 프리미어'에서 처음 선보인다.",
-        "삼성전자도 로보틱스 사업조직의 첫 제품으로 휴머노이드를 CES에서 공개할 준비를 하고 있다고 블룸버그가 전했다.",
-        "삼성은 폴더블 힌지 정밀가공 기술을 로봇 손에 쓰고 자사 공장을 실증 무대로 삼아 산업 현장 작업에 집중할 계획이다."
+        "Z.ai(즈푸)가 11월 공개한 플래그십 GLM-5.4를 12월 2일 공개 API로 열었다.",
+        "GLM-5 기반 28층 블록을 한 번의 추론에서 두 번 돌리는 루프 구조로, 파라미터를 늘리지 않고 깊이를 키웠다고 설명한다.",
+        "문맥 100만 토큰·출력 약 12.8만 토큰, 가격은 입력 1.40달러·출력 4.40달러(100만 토큰당) 수준으로 서구 프런티어 모델보다 크게 낮다."
       ],
       "tier": "핵심",
-      "title": "삼성·LG, CES 2027서 첫 휴머노이드 공개 예고…LG는 이족보행 '클로이드'",
-      "why": "국내 양대 가전사가 같은 무대에서 휴머노이드 경쟁에 정면으로 들어서며 중국 업체 주도의 시장 구도에 변수가 생긴다."
+      "title": "즈푸 GLM-5.4 API 개방…750B 루프 트랜스포머, 100만 토큰 문맥에 입력 100만 토큰당 1.4달러",
+      "why": "층 재사용 구조로 비용 대비 성능을 끌어올린 중국 모델이 저가 API로 풀리며 상용 LLM 가격 압박이 이어진다."
     }
   ]
 }
