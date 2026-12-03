@@ -1,0 +1,172 @@
+{
+  "type": "morning",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T06:27:49+09:00",
+  "analysis": {
+    "kospi_prediction": "상승",
+    "kospi_change_range": "+0.3~1.2%",
+    "kospi_confidence": "보통",
+    "kospi_reason": "美 반도체지수 3.9%↑·하이닉스 ADR 6.9%↑, 원화 강세와 외국인 매수 흐름 지속. 6일 연속 상승 차익매물은 부담",
+    "us_market_summary": "반도체 3.9%↑에 나스닥 0.3%↑, 다우 0.2%↓ 혼조",
+    "kospi_news_summary": "마이크론·AMD 7% 안팎 급등에 美 반도체지수 1만선 돌파, 원·달러 1321원 26개월 최저",
+    "kospi_news": [
+      {
+        "summary": "美 반도체지수 3.9%↑, 1만선 회복",
+        "source": "서울신문",
+        "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500006"
+      },
+      {
+        "summary": "마이크론·AMD 7%대 급등, 엔비디아는 약세",
+        "source": "블록미디어",
+        "url": "https://www.blockmedia.co.kr/archives/1174249"
+      },
+      {
+        "summary": "원·달러 1321원 마감, 26개월 만에 최저",
+        "source": "뉴스1",
+        "url": "https://www.news1.kr/finance/general-stock/6375275"
+      },
+      {
+        "summary": "AI 암호 해독 우려에 비트코인 9% 급락",
+        "source": "블록미디어",
+        "url": "https://www.blockmedia.co.kr/archives/1174249"
+      },
+      {
+        "summary": "다음주 FOMC 금리 인상 확률 90%대 반영",
+        "source": "Kiplinger",
+        "url": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+      }
+    ],
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "prediction": "상승",
+        "reason": "美 메모리주 급등·외국인 매수 흐름에 상승 우세",
+        "factors": [
+          {
+            "summary": "마이크론 5.8%↑ 등 美 메모리주 강세",
+            "impact": "호재",
+            "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500006"
+          },
+          {
+            "summary": "원화 강세로 외국인 매수 여건 개선",
+            "impact": "호재",
+            "url": "https://www.news1.kr/finance/general-stock/6375275"
+          },
+          {
+            "summary": "전일 2.8% 급등해 20만원선 차익매물",
+            "impact": "악재",
+            "url": "https://www.blockmedia.co.kr/archives/1173748"
+          }
+        ]
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "prediction": "상승",
+        "reason": "ADR 6.9% 급등, 자사주 매입 수급도 뒷받침",
+        "factors": [
+          {
+            "summary": "美 상장 하이닉스 ADR 6.88% 급등 마감",
+            "impact": "호재",
+            "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500006"
+          },
+          {
+            "summary": "자사주 70만주 장중 직접 매수 진행 중",
+            "impact": "호재",
+            "url": "https://www.newstnt.com/news/articleView.html?idxno=731994"
+          },
+          {
+            "summary": "美 고용지표·FOMC 앞둔 변동성 확대",
+            "impact": "악재",
+            "url": "https://www.topstarnews.net/news/articleView.html?idxno=16292791"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_data": {
+    "news_window": {
+      "from": "2026-12-03T07:00:00+09:00",
+      "to": "2026-12-04T07:00:00+09:00"
+    },
+    "us_market": {
+      "sp500": {
+        "price": 7405.98,
+        "changePct": 0.06
+      },
+      "nasdaq": {
+        "price": 24773.02,
+        "changePct": 0.34
+      },
+      "dow": {
+        "price": 51156.87,
+        "changePct": -0.2
+      },
+      "sox": {
+        "price": 10002.29,
+        "changePct": 3.9
+      },
+      "usdkrw": {
+        "price": 1321.3,
+        "changePct": -0.37
+      }
+    },
+    "kospi_prev": {
+      "price": 5518.27,
+      "changePct": 3.17
+    },
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "price": 201000,
+        "changePct": 2.81
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "price": 1337000,
+        "changePct": 3.56
+      }
+    ],
+    "sources": [
+      {
+        "name": "서울신문(美 지수·SOX·종목 종가)",
+        "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500006"
+      },
+      {
+        "name": "블록미디어(뉴욕증시 마감)",
+        "url": "https://www.blockmedia.co.kr/archives/1174249"
+      },
+      {
+        "name": "Kiplinger(미 증시 마감·FOMC 확률)",
+        "url": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+      },
+      {
+        "name": "뉴스1(원·달러 종가)",
+        "url": "https://www.news1.kr/finance/general-stock/6375275"
+      },
+      {
+        "name": "이데일리 외환브리핑(전일 환율 1326.2원)",
+        "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01807286645674912"
+      },
+      {
+        "name": "라이센스뉴스(코스피 종가)",
+        "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212524"
+      },
+      {
+        "name": "블록미디어 마감시황(관심 종목 종가)",
+        "url": "https://www.blockmedia.co.kr/archives/1173748"
+      },
+      {
+        "name": "뉴스티앤티(자사주 매수 신청)",
+        "url": "https://www.newstnt.com/news/articleView.html?idxno=731994"
+      },
+      {
+        "name": "톱스타뉴스(AI 보안 우려·금리)",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16292791"
+      }
+    ]
+  }
+}
