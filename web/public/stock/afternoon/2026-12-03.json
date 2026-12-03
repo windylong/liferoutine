@@ -1,0 +1,78 @@
+{
+  "type": "afternoon",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T15:57:51+09:00",
+  "analysis": {
+    "kospi_predicted": "하락",
+    "kospi_actual": "상승",
+    "kospi_change_text": "▲3.17%",
+    "kospi_match": "빗나감",
+    "kospi_miss_reason": "美 반도체 약세를 과대평가. 외국인·기관·기타법인(자사주) 동반 매수와 美 송전망 법안 통과에 따른 전력기기 급등을 못 봐 6일째 상승",
+    "watchlist_accuracy": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "predicted": "하락",
+        "actual": "상승",
+        "change_text": "▲2.81%",
+        "match": "빗나감",
+        "reason": "외국인 반도체 매수·자사주 매입에 20만원 회복"
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "predicted": "하락",
+        "actual": "상승",
+        "change_text": "▲3.56%",
+        "match": "빗나감",
+        "reason": "ADR 약세 무색, 외국인·자사주 매수로 반등"
+      }
+    ],
+    "overall_accuracy": "0/3",
+    "accuracy": "빗나감",
+    "market_analysis": "외국인·기관 동반 순매수에 기타법인 자사주 매수까지 더해져 코스피 3%대 급등, 한 달 만에 5500선 회복. 반도체·전력기기·AI 인프라 주도, 개인은 2.4조원 순매도",
+    "lessons": "美 반도체 약세만 보지 말고 외국인 매수 추세와 자사주 수급, 섹터 정책 뉴스 반영"
+  },
+  "raw_data": {
+    "kospi": {
+      "price": 5518.27,
+      "changePct": 3.17
+    },
+    "kosdaq": {
+      "price": 756.13,
+      "changePct": 3.27
+    },
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "price": 201000,
+        "changePct": 2.81
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "price": 1337000,
+        "changePct": 3.56
+      }
+    ],
+    "sources": [
+      {
+        "name": "블록미디어 마감시황(지수·종목 종가, 수급)",
+        "url": "https://www.blockmedia.co.kr/archives/1173748"
+      },
+      {
+        "name": "EBN(코스피 마감·전력기기 급등)",
+        "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733880"
+      },
+      {
+        "name": "스트레이트뉴스(기타법인 자사주 매수·송전망 법안)",
+        "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=316875"
+      },
+      {
+        "name": "뉴스핌(장중 외국인·기관 쌍끌이)",
+        "url": "https://www.newspim.com/news/view/20261203000940"
+      }
+    ]
+  }
+}
