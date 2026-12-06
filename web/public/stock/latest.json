@@ -1,86 +1,86 @@
 {
   "morning": {
     "type": "morning",
-    "date": "2026-12-04",
-    "generated_at": "2026-12-04T06:27:49+09:00",
+    "date": "2026-12-07",
+    "generated_at": "2026-12-07T06:21:45+09:00",
     "analysis": {
-      "kospi_prediction": "상승",
-      "kospi_change_range": "+0.3~1.2%",
+      "kospi_prediction": "하락",
+      "kospi_change_range": "-0.5~-2.0%",
       "kospi_confidence": "보통",
-      "kospi_reason": "美 반도체지수 3.9%↑·하이닉스 ADR 6.9%↑, 원화 강세와 외국인 매수 흐름 지속. 6일 연속 상승 차익매물은 부담",
-      "us_market_summary": "반도체 3.9%↑에 나스닥 0.3%↑, 다우 0.2%↓ 혼조",
-      "kospi_news_summary": "마이크론·AMD 7% 안팎 급등에 美 반도체지수 1만선 돌파, 원·달러 1321원 26개월 최저",
+      "kospi_reason": "美 반도체지수 6.4%↓·하이닉스 ADR 5.8%↓에 엔비디아 보고서 지연 악재 추가. 금요일 5% 급락 선반영은 하단 지지",
+      "us_market_summary": "엔비디아·오픈AI 악재에 나스닥 2.4%↓, SOX 6.4%↓",
+      "kospi_news_summary": "엔비디아 10-Q 제출 지연·오픈AI 매출 부진에 美 반도체 급락, 이번 주 FOMC·CPI 대기",
       "kospi_news": [
         {
-          "summary": "美 반도체지수 3.9%↑, 1만선 회복",
-          "source": "서울신문",
-          "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500006"
+          "summary": "나스닥 2.4%↓, 엔비디아·오픈AI 악재 겹쳐",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612050736001/"
         },
         {
-          "summary": "마이크론·AMD 7%대 급등, 엔비디아는 약세",
-          "source": "블록미디어",
-          "url": "https://www.blockmedia.co.kr/archives/1174249"
+          "summary": "美 반도체지수 6.4% 급락, 엔비디아 7.8%↓",
+          "source": "VLSI 데일리",
+          "url": "https://www.vlsi.kr/ko/daily-silicon-2026-12-05-ko/"
         },
         {
-          "summary": "원·달러 1321원 마감, 26개월 만에 최저",
+          "summary": "엔비디아, 분기보고서 기한 넘겨 시간외 추가 약세",
           "source": "뉴스1",
-          "url": "https://www.news1.kr/finance/general-stock/6375275"
+          "url": "https://news1.kr/world/usa-canada/6377598"
         },
         {
-          "summary": "AI 암호 해독 우려에 비트코인 9% 급락",
-          "source": "블록미디어",
-          "url": "https://www.blockmedia.co.kr/archives/1174249"
+          "summary": "코스피 5% 급락 마감, 외국인 대규모 매도",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/article/2026120416220724557"
         },
         {
-          "summary": "다음주 FOMC 금리 인상 확률 90%대 반영",
-          "source": "Kiplinger",
-          "url": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+          "summary": "이번 주 FOMC·CPI·동시만기, 변동성 경계",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/finance/general-stock/6377186"
         }
       ],
       "watchlist": [
         {
           "code": "005930",
           "name": "삼성전자",
-          "prediction": "상승",
-          "reason": "美 메모리주 급등·외국인 매수 흐름에 상승 우세",
+          "prediction": "하락",
+          "reason": "美 반도체 급락·외국인 매도 지속 부담, HBM4 단가는 지지",
           "factors": [
             {
-              "summary": "마이크론 5.8%↑ 등 美 메모리주 강세",
-              "impact": "호재",
-              "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500006"
-            },
-            {
-              "summary": "원화 강세로 외국인 매수 여건 개선",
-              "impact": "호재",
-              "url": "https://www.news1.kr/finance/general-stock/6375275"
-            },
-            {
-              "summary": "전일 2.8% 급등해 20만원선 차익매물",
+              "summary": "美 반도체지수 6.4%↓, AI 투자 회의론 확산",
               "impact": "악재",
-              "url": "https://www.blockmedia.co.kr/archives/1173748"
+              "url": "https://www.vlsi.kr/ko/daily-silicon-2026-12-05-ko/"
+            },
+            {
+              "summary": "HBM4 업계 최고 단가 계약 전해져",
+              "impact": "호재",
+              "url": "https://www.vlsi.kr/ko/daily-silicon-2026-12-05-ko/"
+            },
+            {
+              "summary": "노조, DS 성과급 합의 추인 거부 의결",
+              "impact": "중립",
+              "url": "https://www.vlsi.kr/ko/samsung-chip-bonus-union-vote-96-ko/"
             }
           ]
         },
         {
           "code": "000660",
           "name": "SK하이닉스",
-          "prediction": "상승",
-          "reason": "ADR 6.9% 급등, 자사주 매입 수급도 뒷받침",
+          "prediction": "하락",
+          "reason": "ADR 5.8%↓·엔비디아 보고서 지연에 HBM 수요 우려",
           "factors": [
             {
-              "summary": "美 상장 하이닉스 ADR 6.88% 급등 마감",
-              "impact": "호재",
-              "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500006"
-            },
-            {
-              "summary": "자사주 70만주 장중 직접 매수 진행 중",
-              "impact": "호재",
-              "url": "https://www.newstnt.com/news/articleView.html?idxno=731994"
-            },
-            {
-              "summary": "美 고용지표·FOMC 앞둔 변동성 확대",
+              "summary": "하이닉스 ADR 5.8% 하락 마감",
               "impact": "악재",
-              "url": "https://www.topstarnews.net/news/articleView.html?idxno=16292791"
+              "url": "https://www.vlsi.kr/ko/daily-silicon-2026-12-05-ko/"
+            },
+            {
+              "summary": "엔비디아 매출 비중 15%로 축소, 고객 다변화",
+              "impact": "호재",
+              "url": "https://www.g-enews.com/article/World/2026/12/2026120621080257129a1f309431_1"
+            },
+            {
+              "summary": "아마존과 HBM4 공급 협의 진행 중",
+              "impact": "호재",
+              "url": "https://www.vlsi.kr/ko/daily-silicon-2026-12-05-ko/"
             }
           ]
         }
@@ -88,85 +88,81 @@
     },
     "raw_data": {
       "news_window": {
-        "from": "2026-12-03T07:00:00+09:00",
-        "to": "2026-12-04T07:00:00+09:00"
+        "from": "2026-12-04T15:30:00+09:00",
+        "to": "2026-12-07T07:00:00+09:00"
       },
       "us_market": {
         "sp500": {
-          "price": 7405.98,
-          "changePct": 0.06
+          "price": 7297.07,
+          "changePct": -1.47
         },
         "nasdaq": {
-          "price": 24773.02,
-          "changePct": 0.34
+          "price": 24186.78,
+          "changePct": -2.37
         },
         "dow": {
-          "price": 51156.87,
-          "changePct": -0.2
+          "price": 50760.79,
+          "changePct": -0.77
         },
         "sox": {
-          "price": 10002.29,
-          "changePct": 3.9
+          "price": 9362.48,
+          "changePct": -6.4
         },
         "usdkrw": {
-          "price": 1321.3,
-          "changePct": -0.37
+          "price": 1322.7,
+          "changePct": 0.11
         }
       },
       "kospi_prev": {
-        "price": 5518.27,
-        "changePct": 3.17
+        "price": 5241.55,
+        "changePct": -5.01
       },
       "watchlist": [
         {
           "code": "005930",
           "name": "삼성전자",
-          "price": 201000,
-          "changePct": 2.81
+          "price": 188800,
+          "changePct": -6.07
         },
         {
           "code": "000660",
           "name": "SK하이닉스",
-          "price": 1337000,
-          "changePct": 3.56
+          "price": 1253000,
+          "changePct": -6.28
         }
       ],
       "sources": [
         {
-          "name": "서울신문(美 지수·SOX·종목 종가)",
-          "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500006"
+          "name": "경향신문(뉴욕증시 3대 지수 종가)",
+          "url": "https://www.khan.co.kr/article/202612050736001/"
         },
         {
-          "name": "블록미디어(뉴욕증시 마감)",
-          "url": "https://www.blockmedia.co.kr/archives/1174249"
+          "name": "VLSI 데일리(SOX·엔비디아·하이닉스 ADR)",
+          "url": "https://www.vlsi.kr/ko/daily-silicon-2026-12-05-ko/"
         },
         {
-          "name": "Kiplinger(미 증시 마감·FOMC 확률)",
-          "url": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+          "name": "머니투데이(코스피·종목 종가, 환율)",
+          "url": "https://www.mt.co.kr/article/2026120416220724557"
         },
         {
-          "name": "뉴스1(원·달러 종가)",
-          "url": "https://www.news1.kr/finance/general-stock/6375275"
+          "name": "MTN 마감시황(종목 종가·환율)",
+          "url": "https://news.mtn.co.kr/article/2026120416000154087"
         },
         {
-          "name": "이데일리 외환브리핑(전일 환율 1326.2원)",
-          "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01807286645674912"
+          "name": "뉴스1(엔비디아 보고서 지연)",
+          "url": "https://news1.kr/world/usa-canada/6377598"
         },
         {
-          "name": "라이센스뉴스(코스피 종가)",
-          "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212524"
+          "name": "뉴스1(주간 전망)",
+          "url": "https://www.news1.kr/finance/general-stock/6377186"
         },
         {
-          "name": "블록미디어 마감시황(관심 종목 종가)",
-          "url": "https://www.blockmedia.co.kr/archives/1173748"
+          "name": "글로벌이코노믹(하이닉스 고객 다변화)",
+          "url": "https://www.g-enews.com/article/World/2026/12/2026120621080257129a1f309431_1"
         },
         {
-          "name": "뉴스티앤티(자사주 매수 신청)",
-          "url": "https://www.newstnt.com/news/articleView.html?idxno=731994"
-        },
-        {
-          "name": "톱스타뉴스(AI 보안 우려·금리)",
-          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16292791"
+          "name": "VLSI(삼성 노조 성과급 투표)",
+          "url": "https://www.vlsi.kr/ko/samsung-chip-bonus-union-vote-96-ko/"
         }
       ]
     }
