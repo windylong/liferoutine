@@ -1,0 +1,74 @@
+{
+  "type": "afternoon",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T16:02:00+09:00",
+  "analysis": {
+    "kospi_predicted": "하락",
+    "kospi_actual": "하락",
+    "kospi_change_text": "▼0.34%",
+    "kospi_match": "적중",
+    "kospi_miss_reason": "美 반도체 급락·엔비디아 악재로 외국인 반도체 매도가 이어져 방향은 맞음. 다만 급락 뒤 반발 매수로 1.9% 상승 출발해 낙폭은 예상 범위보다 작았음",
+    "watchlist_accuracy": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "predicted": "하락",
+        "actual": "하락",
+        "change_text": "▼1.75%",
+        "match": "적중",
+        "reason": "상승 출발 후 외국인 반도체 매도에 약세 전환"
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "predicted": "하락",
+        "actual": "하락",
+        "change_text": "▼1.52%",
+        "match": "적중",
+        "reason": "엔비디아 보고서 지연 여파로 반등분 반납"
+      }
+    ],
+    "overall_accuracy": "3/3",
+    "accuracy": "적중",
+    "market_analysis": "금요일 급락 반발로 1.9% 상승 출발했으나 반도체 대형주가 밀리며 장중 2% 하락, 이후 낙폭 축소. 외국인 5863억·기관 3037억 순매도, 원/달러 1314원대로 하락",
+    "lessons": "급락 다음날 반발 매수 강도를 반영해 하락 범위 하단을 좁게 잡을 것"
+  },
+  "raw_data": {
+    "kospi": {
+      "price": 5223.94,
+      "changePct": -0.34
+    },
+    "kosdaq": {
+      "price": 707.27,
+      "changePct": -0.58
+    },
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "price": 185500,
+        "changePct": -1.75
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "price": 1234000,
+        "changePct": -1.52
+      }
+    ],
+    "sources": [
+      {
+        "name": "블록미디어 마감시황(코스피·코스닥·종목 종가, 수급, 환율)",
+        "url": "https://www.blockmedia.co.kr/archives/1175635"
+      },
+      {
+        "name": "미디어펜(장중 저점·반도체 약세)",
+        "url": "https://www.mediapen.com/news/view/1142803"
+      },
+      {
+        "name": "비즈워치(장중 수급·엔비디아·관세 이슈)",
+        "url": "https://news.bizwatch.co.kr/article/market/2026/12/07/0010"
+      }
+    ]
+  }
+}
