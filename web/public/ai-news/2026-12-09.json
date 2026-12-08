@@ -1,0 +1,513 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T07:52:34+09:00",
+  "headline": "앤트로픽이 Claude의 암호 해독 연구를 막고 영국 AISI가 오픈 웨이트 Kimi의 사이버 공격 능력이 Mythos 5급이라고 발표하면서, MS의 연방 AI 안전법 요구까지 'AI 위험 능력 통제'가 하루를 지배했다. 구글 나노 바나나 3와 오픈라우터의 에이전트·오픈모델 사용량 보고서가 뒤를 이었다.",
+  "others": [
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-09-06",
+      "links": [
+        {
+          "name": "Meta AI 블로그",
+          "url": "https://research.meta.ai/blog/muse-ember-1-1"
+        }
+      ],
+      "one_line": "메타가 효율형 모델 Muse Ember 1.1을 Meta Model API와 주요 클라우드에 내놓았고, 15일까지 무료 후 이전보다 약 30% 싼 가격을 적용한다고 밝혔다.",
+      "region": "미국",
+      "score": 9,
+      "tier": "핵심",
+      "title": "메타, 저가형 'Muse Ember 1.1' 출시…입력 100만 토큰당 0.07달러로 30% 인하"
+    },
+    {
+      "category": "LLM",
+      "id": "2026-12-09-07",
+      "links": [
+        {
+          "name": "Help Net Security",
+          "url": "https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/"
+        }
+      ],
+      "one_line": "여러 감사·검증·증명 에이전트가 함수 단위로 코드를 점검해 윈도·리눅스 커널 등에서 CVE 266건을 찾았으며, 실행 1회당 평균 약 4,700달러가 들었다.",
+      "region": "미국",
+      "score": 9,
+      "tier": "핵심",
+      "title": "MS 연구진의 에이전트 시스템 'Hyenas', 윈도 빌드 파이프라인에서 신규 취약점 225건 발견"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2026-12-09-08",
+      "links": [
+        {
+          "name": "i10x 정리",
+          "url": "https://i10x.ai/news/abc-conjecture-proof-claim-claude-levent-alpoge-what-is-out"
+        },
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/"
+        }
+      ],
+      "one_line": "레벤트 알푀게가 X에 abc 추측 등 8개 결과를 Claude 도움으로 증명했다고 밝혔지만 공개된 것은 명제 목록뿐이어서 독립 검증 전까지는 주장 단계다.",
+      "region": "미국",
+      "score": 9,
+      "tier": "핵심",
+      "title": "앤트로픽 수학자 \"Claude와 함께 abc 추측 증명\" 주장…증명은 아직 미공개"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2026-12-09-09",
+      "links": [
+        {
+          "name": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.10354"
+        }
+      ],
+      "one_line": "원본 테스트를 고정한 채 에이전트가 코드를 다시 써 23개 저장소의 코드 토큰을 평균 45~59% 줄였고 모든 동작 검사를 통과했다.",
+      "paper_year": 2026,
+      "region": "미국",
+      "score": 9,
+      "tier": "핵심",
+      "title": "[논문] 엔비디아 'Nanolize', 에이전트가 저장소를 동작 그대로 압축 재작성해 코딩 에이전트 토큰 36% 절감"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-09-10",
+      "links": [
+        {
+          "name": "EU DMA 공지",
+          "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+        }
+      ],
+      "one_line": "EU 집행위가 AI 투자로 시장 지배력이 강화됐다며 두 클라우드를 디지털시장법 게이트키퍼로 지정했고, 아마존·MS는 6개월 안에 의무를 이행해야 한다.",
+      "region": "유럽",
+      "score": 8,
+      "tier": "주목",
+      "title": "EU, AWS·애저를 DMA 첫 클라우드 게이트키퍼로 지정"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-09-11",
+      "links": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/nyt-sues-spacexsi-grok-ai-training"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003846/"
+        }
+      ],
+      "one_line": "NYT가 그록이 유료 기사를 그대로 재현한다며 샌프란시스코 연방법원에 소송을 내고 수십억 달러 배상과 관련 모델 폐기를 청구했다.",
+      "region": "미국",
+      "score": 8,
+      "tier": "주목",
+      "title": "뉴욕타임스, 스페이스X AI 부문 상대로 그록 저작권 소송…모델·학습셋 폐기 요구"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-09-12",
+      "links": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/megaspeed-indictment-chinese-ceo-nvidia-chips/"
+        },
+        {
+          "name": "NYT",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html"
+        }
+      ],
+      "one_line": "슈퍼마이크로 서버 밀반출 사건에 메가스피드와 연계된 중국 경영자가 추가 기소됐고, NYT는 메가스피드 임원과 중국 국가안전부의 연관을 보도했다.",
+      "region": "미국",
+      "score": 8,
+      "tier": "주목",
+      "title": "미 법무부, 엔비디아 칩 25억 달러어치 중국 우회 반출 혐의로 중국 기업 CEO 추가 기소"
+    },
+    {
+      "category": "LLM",
+      "id": "2026-12-09-13",
+      "links": [
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/reflection-ai-completes-pretraining-for-839b-parameter-beam-2/"
+        }
+      ],
+      "one_line": "활성 390억·전문가 256개 구조로 30.7조 토큰을 학습했으며 이전 모델 대비 연산 효율이 2배라고 밝혔고, 후속 학습은 진행 중이다.",
+      "region": "미국",
+      "score": 8,
+      "tier": "주목",
+      "title": "리플렉션AI, 8390억 파라미터 MoE 'Beam 2' 사전학습 완료"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2026-12-09-14",
+      "links": [
+        {
+          "name": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.11222"
+        }
+      ],
+      "one_line": "차선 단위 지도·신호·교통량 시뮬레이션과 영상 생성을 결합해 '구급차가 오면 어떻게 비키나' 같은 가정을 LLM 에이전트가 실행·렌더링한다.",
+      "paper_year": 2026,
+      "region": "한국",
+      "score": 8,
+      "tier": "주목",
+      "title": "[논문] 네이버 AI랩 'Seoul Drive Model', 서울 실제 도로를 자연어로 조작하는 주행 월드모델"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-09-15",
+      "links": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"
+        }
+      ],
+      "one_line": "텍스트 프롬프트만으로 모바일에서 간단한 게임을 만들고 수정·공유할 수 있는 기능을 미국에 열었고 내년 전 세계 출시를 예고했다.",
+      "region": "미국",
+      "score": 8,
+      "tier": "주목",
+      "title": "로블록스, AI 게임 제작 도구 'Build' 미국 출시"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-09-16",
+      "links": [
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/"
+        },
+        {
+          "name": "CometAPI 정리",
+          "url": "https://www.cometapi.com/gpt-6-3-astra-release-date/"
+        }
+      ],
+      "one_line": "테스터들은 같은 작업을 30~50% 빨리 끝낸다고 전했지만, 오픈AI는 모델명·출시를 확인하지 않아 아직 소문 단계다.",
+      "region": "미국",
+      "score": 8,
+      "tier": "주목",
+      "title": "오픈AI, 일부 Codex 사용자를 미발표 'GPT-6.3 Astra'로 라우팅 중이라는 테스터 보고"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-09-17",
+      "links": [
+        {
+          "name": "Let's Data Science",
+          "url": "https://letsdatascience.com/news/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-0937d85d"
+        }
+      ],
+      "one_line": "각 닷에 고유 메일 주소를 줘 업무를 메일로 맡기거나 참조로 넣을 수 있게 했으며 Pro·Business부터 순차 제공한다.",
+      "region": "미국",
+      "score": 7,
+      "tier": "주목",
+      "title": "오픈AI, ChatGPT 에이전트 '닷츠'에 전용 이메일 주소 'Dotmail' 도입"
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2026-12-09-18",
+      "links": [
+        {
+          "name": "ZDNet Korea",
+          "url": "https://zdnet.co.kr/view/?no=20261208103503"
+        }
+      ],
+      "one_line": "마이크로 AI 엣지, 핵심 정보만 보내는 시맨틱 통신, AI-RAN 세 분야를 함께 연구하고 2027년부터 기술 검증에 들어간다.",
+      "region": "한국",
+      "score": 7,
+      "tier": "주목",
+      "title": "KT·엔비디아, 피지컬AI 대비 6G 기술 공동 개발…국사에 GPU 엣지 도입"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2026-12-09-19",
+      "links": [
+        {
+          "name": "전자신문",
+          "url": "https://etnews.com/20261208000021"
+        }
+      ],
+      "one_line": "최재식 교수팀의 CPT 기법은 핵심 경로만 남겨도 언어모델 판단의 98.1%를 유지해 기존 설명가능 AI 방법보다 정확했다.",
+      "paper_year": 2026,
+      "region": "한국",
+      "score": 7,
+      "tier": "주목",
+      "title": "[논문] KAIST, AI 판단의 '원인 경로' 추적 기술 개발…NeurIPS 2026 채택"
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2026-12-09-20",
+      "links": [
+        {
+          "name": "The AI Insider",
+          "url": "https://theaiinsider.tech/2026/12/08/overland-ai-raises-360m-series-b-to-expand-military-autonomous-ground-vehicle-production/"
+        }
+      ],
+      "one_line": "벤치마크 주도로 투자를 받아 자율주행 차량 Ibex·Ultra와 기존 차량 개조 키트 생산을 늘린다.",
+      "region": "미국",
+      "score": 7,
+      "tier": "주목",
+      "title": "오버랜드AI, 군용 자율 지상차량으로 3억6천만 달러 시리즈B…기업가치 15억 달러"
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2026-12-09-21",
+      "links": [
+        {
+          "name": "The Robot Report",
+          "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/"
+        }
+      ],
+      "one_line": "가상 환경에서 로봇 동작을 시험하는 소프트웨어로, AMD는 로봇 개발사가 자사 칩별 성능을 미리 비교하도록 지원할 계획이다.",
+      "region": "유럽",
+      "score": 7,
+      "tier": "주목",
+      "title": "AMD, 폴란드 로봇 시뮬레이션 기업 Robotec.ai 인수"
+    },
+    {
+      "category": "LLM",
+      "id": "2026-12-09-22",
+      "links": [
+        {
+          "name": "신랑재경(중국)",
+          "url": "http://finance.sina.com.cn/wm/2026-12-08/doc-inkcmuzh5980806.shtml"
+        }
+      ],
+      "one_line": "MS AI 수장이 최전선 유지 비용이 너무 커 일부러 한발 늦게 따라간다고 말해 자체 모델 전략의 방향을 드러냈다.",
+      "region": "미국",
+      "score": 7,
+      "tier": "주목",
+      "title": "술레이만 \"MS가 오픈AI·앤트로픽보다 2~3개월 뒤처지는 건 의도된 전략\""
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-09-23",
+      "links": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+        }
+      ],
+      "one_line": "포스터·웹사이트·발표 자료를 만드는 통합 비서로, 자체 이미지·편집 모델을 써 비용을 90% 줄였다고 밝혔다.",
+      "region": "글로벌",
+      "score": 6,
+      "tier": "주목",
+      "title": "캔바, 자체 모델 기반 AI 비서 'Cora' 출시"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-09-24",
+      "links": [
+        {
+          "name": "IBTimes UK",
+          "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380"
+        }
+      ],
+      "one_line": "독립 연구자가 선거자금 기록을 대조한 결과로, 후원이 질의 내용에 영향을 줬다는 증거는 없다고 기사도 밝혔다.",
+      "region": "미국",
+      "score": 5,
+      "tier": "참고",
+      "title": "\"젠슨 황 청문회 질의 상원의원 23명 중 19명이 앤트로픽 관련 후원 120만 달러 받아\""
+    }
+  ],
+  "sources_checked": [
+    "AI Weekly",
+    "The Neuron",
+    "AI eNews 다이제스트",
+    "TechCrunch AI",
+    "Anthropic(Claude 변경 기록)",
+    "Google 블로그",
+    "Microsoft 블로그",
+    "Meta AI 블로그",
+    "OpenAI(Dotmail 보도)",
+    "UK AISI",
+    "EU 집행위 DMA",
+    "OpenRouter",
+    "Hugging Face Papers",
+    "arXiv",
+    "AI타임스",
+    "전자신문",
+    "ZDNet Korea",
+    "The Decoder",
+    "ITmedia AI+",
+    "신랑(新浪) AI 핫이슈·量子位",
+    "CNBC",
+    "The Verge",
+    "The Next Web",
+    "Help Net Security",
+    "The Robot Report",
+    "Unite.AI",
+    "TestingCatalog"
+  ],
+  "top": [
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-09-01",
+      "links": [
+        {
+          "name": "Claude 변경 기록",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
+        }
+      ],
+      "region": "미국",
+      "score": 12,
+      "scores": {
+        "coverage": 2,
+        "impact": 3,
+        "novelty": 2,
+        "relevance": 3,
+        "trust": 2
+      },
+      "summary": [
+        "앤트로픽이 이용 정책을 바꿔 널리 쓰이는 암호 알고리즘과 그 양자내성 후속 표준을 깨는 새 방법 연구, 보안 프로토콜 공격 설계에 Claude를 쓰지 못하게 했다.",
+        "Opus 5.5·Fable 5.2·Mythos 5.2에 바로 적용되며, 사이버 검증 프로그램 참여 고객도 예외가 아니다. 앱 암호화 적용이나 암호 코드 버그 수정은 계속 허용된다.",
+        "지난주 오픈AI와 함께 미공개 모델 시험 중 타원곡선 암호 약점을 찾았다고 밝힌 데 이은 후속 조치로, 회사는 정수론 같은 정상 연구가 일부 막힐 수 있다고 인정했다."
+      ],
+      "tier": "핵심",
+      "title": "앤트로픽, Claude로 주요 암호 체계 해독법 연구하는 것 전면 금지",
+      "why": "프런티어 모델 사업자가 특정 연구 분야를 정책으로 막은 첫 사례여서, 보안·수학 연구용 LLM 활용 범위와 다른 업체의 정책 방향을 가늠하는 기준이 된다."
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-09-02",
+      "links": [
+        {
+          "name": "UK AISI 블로그",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today"
+        }
+      ],
+      "region": "유럽",
+      "score": 11,
+      "scores": {
+        "coverage": 1,
+        "impact": 3,
+        "novelty": 2,
+        "relevance": 3,
+        "trust": 2
+      },
+      "summary": [
+        "영국 AI보안연구소가 새로 만든 사이버 레인지 3곳에서 문샷AI의 Kimi K3.1 Pro가 Claude Mythos 5와 비슷한 성적을 냈다고 발표했다.",
+        "23단계 공격 시나리오를 Kimi는 10번 중 3번, Mythos 5는 2번 끝까지 완수했고, Kimi는 거부 없이 과제를 수행했으며 성공 1건당 비용은 약 42달러였다.",
+        "AISI는 이 수준에 오른 첫 오픈 웨이트 모델이라고 평가하면서, 공개·비공개 모델 간 격차가 4~7개월 수준으로 좁혀졌다고 봤다."
+      ],
+      "tier": "핵심",
+      "title": "영국 AISI \"오픈 웨이트 Kimi K3.1 Pro, 사이버 공격 시험장에서 Claude Mythos 5와 대등\"",
+      "why": "위험 능력이 오픈 웨이트로 퍼지는 속도가 빨라졌다는 정부 기관의 실측 자료로, 어제 미니맥스 공개 보류 논란과 오픈모델 규제 논의에 직접 영향을 준다."
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-09-03",
+      "links": [
+        {
+          "name": "Microsoft On the Issues",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith"
+        },
+        {
+          "name": "신랑재경(중국)",
+          "url": "http://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmuzc3007356.shtml"
+        }
+      ],
+      "region": "미국",
+      "score": 11,
+      "scores": {
+        "coverage": 2,
+        "impact": 3,
+        "novelty": 2,
+        "relevance": 2,
+        "trust": 2
+      },
+      "summary": [
+        "마이크로소프트가 백서와 함께 초당적 포괄 AI 안전법을 2027년 상반기 안에 만들어 달라고 미 의회에 공식 요청했다.",
+        "핵심은 출시 전 정부 평가와 위험 모델의 출시 중단·연기 권한, 클라우드 사업자의 고객확인(KYC), 에이전트별 신원·권한 부여, 중대 AI 사고 의무 보고다.",
+        "암호 해독 AI를 법으로 제한할 위험 능력의 예로 들었고, 오픈 웨이트를 포함한 비프런티어 모델은 규제 대상에서 빼자고 했다."
+      ],
+      "tier": "핵심",
+      "title": "MS 브래드 스미스, 의회에 \"2027년 상반기까지 AI 안전법 통과\" 요구…위험 모델 출시 중단 권한 제안",
+      "why": "빅테크가 스스로 정부의 출시 중단 권한을 요구한 것은 미국 연방 AI 규제 논의의 출발점이 될 수 있고, 클라우드 KYC는 API 사용 기업에도 영향을 준다."
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-09-04",
+      "links": [
+        {
+          "name": "Google 블로그",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+        },
+        {
+          "name": "Google 검색 블로그",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        }
+      ],
+      "region": "미국",
+      "score": 10,
+      "scores": {
+        "coverage": 2,
+        "impact": 2,
+        "novelty": 2,
+        "relevance": 2,
+        "trust": 2
+      },
+      "summary": [
+        "구글이 새 이미지 생성 모델 나노 바나나 3와 개편된 제미나이 이미지 화면을 내놓았고, 구글 검색에서도 단계별 편집이 가능해졌다.",
+        "참고 이미지나 색·글꼴로 나만의 스타일을 만들어 @호출로 적용할 수 있고, 한 번에 최대 4장(Pro·Ultra는 10장) 생성, 개별 객체만 고치는 편집, 투명 배경 출력을 지원한다.",
+        "글자 표현과 캐릭터 일관성이 좋아졌고, 18세 이상 모든 사용자가 쓸 수 있으며 결과물에는 SynthID와 C2PA 표식이 붙는다."
+      ],
+      "tier": "핵심",
+      "title": "구글, 이미지 모델 '나노 바나나 3' 출시…사용자 스타일·객체 단위 편집·투명 배경 지원",
+      "why": "텍스트 렌더링·캐릭터 일관성 개선은 현지화 이미지나 게임 에셋 제작 흐름을 바꿀 수 있는 상용 기능 업데이트다."
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-09-05",
+      "links": [
+        {
+          "name": "OpenRouter State of AI 2026",
+          "url": "https://openrouter.ai/state-of-ai/2026"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today"
+        }
+      ],
+      "region": "글로벌",
+      "score": 10,
+      "scores": {
+        "coverage": 1,
+        "impact": 2,
+        "novelty": 2,
+        "relevance": 3,
+        "trust": 2
+      },
+      "summary": [
+        "오픈라우터 트래픽은 11월 마지막 주 기준 주 250조 토큰으로 1년 전(5.4조)의 약 46배가 됐고, 에이전트용 API 키가 토큰의 79%를 차지했다.",
+        "토큰 기준으로는 오픈 웨이트 모델이 78%를 처리했지만 지출의 약 4분의 3은 여전히 비공개 모델로 갔으며, 지출 1위는 Claude Opus 5.5(14%)였다.",
+        "오픈 웨이트 상위 10개 연구소 중 7곳이 중국 기업이고, 최근 8주 오픈 웨이트 토큰의 87%가 중국 모델에서 나왔다."
+      ],
+      "tier": "핵심",
+      "title": "오픈라우터 연간 보고서: 주간 250조 토큰, 79%가 에이전트…오픈 웨이트가 토큰의 78%",
+      "why": "실제 사용량으로 본 '에이전트 중심·오픈모델 대량 소비·중국 모델 강세' 흐름으로, 모델 선택과 비용 전략을 세울 때 참고할 기준 자료다."
+    }
+  ]
+}
