@@ -173,74 +173,78 @@
   },
   "afternoon": {
     "type": "afternoon",
-    "date": "2026-12-07",
-    "generated_at": "2026-12-07T16:02:00+09:00",
+    "date": "2026-12-08",
+    "generated_at": "2026-12-08T15:57:32+09:00",
     "analysis": {
       "kospi_predicted": "하락",
-      "kospi_actual": "하락",
-      "kospi_change_text": "▼0.34%",
-      "kospi_match": "적중",
-      "kospi_miss_reason": "美 반도체 급락·엔비디아 악재에 외국인 반도체 매도가 이어져 방향은 맞음. 다만 급락 뒤 반발 매수로 상승 출발해 낙폭은 예상보다 작았음",
+      "kospi_actual": "상승",
+      "kospi_change_text": "▲2.00%",
+      "kospi_match": "빗나감",
+      "kospi_miss_reason": "2%대 하락 출발은 맞았으나 기관 순매수와 2차전지·비반도체 순환매로 장중 반등. 美 반도체 악재 영향을 과대평가함",
       "watchlist_accuracy": [
         {
           "code": "005930",
           "name": "삼성전자",
           "predicted": "하락",
-          "actual": "하락",
-          "change_text": "▼1.75%",
-          "match": "적중",
-          "reason": "상승 출발 후 외국인 반도체 매도에 약세 전환"
+          "actual": "상승",
+          "change_text": "▲0.81%",
+          "match": "빗나감",
+          "reason": "약세 출발 후 지수 반등 따라 소폭 상승 전환"
         },
         {
           "code": "000660",
           "name": "SK하이닉스",
           "predicted": "하락",
-          "actual": "하락",
-          "change_text": "▼1.52%",
-          "match": "적중",
-          "reason": "엔비디아 보고서 지연 여파로 반등분 반납"
+          "actual": "상승",
+          "change_text": "▲2.92%",
+          "match": "빗나감",
+          "reason": "ADR 급락 선반영 뒤 저가 매수로 반등 마감"
         }
       ],
-      "overall_accuracy": "3/3",
-      "accuracy": "적중",
-      "market_analysis": "금요일 급락 반발로 1.9% 상승 출발했으나 반도체 대형주가 밀리며 장중 2% 하락, 이후 낙폭 축소. 외국인 5863억·기관 3037억 순매도, 원/달러 1314원대로 하락",
-      "lessons": "급락 다음날 반발 매수 강도를 반영해 하락 범위 하단을 좁게 잡을 것"
+      "overall_accuracy": "0/3",
+      "accuracy": "빗나감",
+      "market_analysis": "2% 넘게 밀려 출발했으나 오후 기관 매수가 커지며 반등. 외국인 1조원 순매도에도 2차전지·비반도체로 순환매 확산, 코스닥 3%대 강세",
+      "lessons": "美 악재가 전일 하락에 일부 반영된 경우 갭하락 뒤 저가 매수 반등 가능성을 반영"
     },
     "raw_data": {
       "kospi": {
-        "price": 5223.94,
-        "changePct": -0.34
+        "price": 5328.41,
+        "changePct": 2.0
       },
       "kosdaq": {
-        "price": 707.27,
-        "changePct": -0.58
+        "price": 729.53,
+        "changePct": 3.15
       },
       "watchlist": [
         {
           "code": "005930",
           "name": "삼성전자",
-          "price": 185500,
-          "changePct": -1.75
+          "price": 187000,
+          "changePct": 0.81
         },
         {
           "code": "000660",
           "name": "SK하이닉스",
-          "price": 1234000,
-          "changePct": -1.52
+          "price": 1270000,
+          "changePct": 2.92
         }
       ],
       "sources": [
         {
-          "name": "블록미디어 마감시황(코스피·코스닥·종목 종가, 수급, 환율)",
-          "url": "https://www.blockmedia.co.kr/archives/1175635"
+          "name": "브릿지경제 마감시황(지수·수급·종목 종가)",
+          "url": "https://www.viva100.com/article/20261208500107"
         },
         {
-          "name": "미디어펜(장중 저점·반도체 약세)",
-          "url": "https://www.mediapen.com/news/view/1142803"
+          "name": "위키트리(코스닥·삼성전자·SK하이닉스 종가, LG엔솔)",
+          "url": "https://www.wikitree.co.kr/articles/1181423"
         },
         {
-          "name": "비즈워치(장중 수급·엔비디아·관세 이슈)",
-          "url": "https://news.bizwatch.co.kr/article/market/2026/12/07/0010"
+          "name": "아시아경제(코스피 종가)",
+          "url": "https://view.asiae.co.kr/article/2026120815320501560"
+        },
+        {
+          "name": "스탠딩아웃(장중 흐름·오전 수급)",
+          "url": "https://www.standingout.kr/news/articleView.html?idxno=2114"
         }
       ]
     }
