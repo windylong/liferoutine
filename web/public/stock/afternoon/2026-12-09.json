@@ -1,0 +1,74 @@
+{
+  "type": "afternoon",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T15:57:40+09:00",
+  "analysis": {
+    "kospi_predicted": "보합",
+    "kospi_actual": "하락",
+    "kospi_change_text": "▼1.27%",
+    "kospi_match": "빗나감",
+    "kospi_miss_reason": "FOMC·브로드컴 실적 앞 경계에 외국인 9천억·기관 3천억대 동반 매도로 반도체 급락. 엔비디아 수출규제·AI 자금조달 우려를 과소평가함",
+    "watchlist_accuracy": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "predicted": "보합",
+        "actual": "하락",
+        "change_text": "▼2.46%",
+        "match": "빗나감",
+        "reason": "美 메모리 약세·외국인 매도로 2%대 하락"
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "predicted": "상승",
+        "actual": "하락",
+        "change_text": "▼3.23%",
+        "match": "빗나감",
+        "reason": "ADR 상승보다 SOX 약세·AI 투자 우려가 더 컸음"
+      }
+    ],
+    "overall_accuracy": "0/3",
+    "accuracy": "빗나감",
+    "market_analysis": "1%대 하락 출발 후 낙폭 일부 만회했으나 반도체·지주사 약세로 1.27%↓. 외국인·기관 동반 순매도, 개인만 매수. 바이오·2차전지·자동차 일부 강세",
+    "lessons": "전일 급반등 뒤 FOMC 전날엔 외국인 매도 지속 가능성 높게 반영, ADR보다 SOX 가중"
+  },
+  "raw_data": {
+    "kospi": {
+      "price": 5260.88,
+      "changePct": -1.27
+    },
+    "kosdaq": {
+      "price": 724.63,
+      "changePct": -0.67
+    },
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "price": 182400,
+        "changePct": -2.46
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "price": 1229000,
+        "changePct": -3.23
+      }
+    ],
+    "sources": [
+      {
+        "name": "브릿지경제 마감시황(지수·수급·환율·AI 악재)",
+        "url": "https://www.viva100.com/article/20261209500311"
+      },
+      {
+        "name": "국제뉴스(지수·종목 종가)",
+        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3777027"
+      },
+      {
+        "name": "서울경제 마켓시그널(장초반 흐름·하락 배경)",
+        "url": "https://m.sedaily.com/article/20124483"
+      }
+    ]
+  }
+}
