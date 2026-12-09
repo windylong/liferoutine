@@ -1,63 +1,63 @@
 {
   "morning": {
     "type": "morning",
-    "date": "2026-12-09",
-    "generated_at": "2026-12-09T06:22:05+09:00",
+    "date": "2026-12-10",
+    "generated_at": "2026-12-10T06:22:48+09:00",
     "analysis": {
-      "kospi_prediction": "보합",
-      "kospi_change_range": "-0.4~+0.5%",
-      "kospi_confidence": "낮음",
-      "kospi_reason": "美 빅테크 반등·하이닉스 ADR 상승은 우호적이나 SOX 약세, 전일 2% 급등 부담, FOMC·동시만기 앞 관망",
-      "us_market_summary": "빅테크 반등에 나스닥 0.84%↑, SOX는 0.65%↓",
-      "kospi_news_summary": "美 빅테크 반등에도 반도체 혼조, 10일 새벽 FOMC·동시만기 앞두고 관망 예상",
+      "kospi_prediction": "상승",
+      "kospi_change_range": "+0.4~1.2%",
+      "kospi_confidence": "보통",
+      "kospi_reason": "FOMC 불확실성 해소, SOX 3.3%·마이크론 11% 급등. 전일 1.3% 급락 반발 기대, 외국인 매도는 변수",
+      "us_market_summary": "연준 금리인상에도 다우·S&P 보합, 반도체 강세에 나스닥 0.16%↑",
+      "kospi_news_summary": "연준 0.25%p 인상·내년 2회 추가 시사, 美 반도체지수 3.3% 급등",
       "kospi_news": [
         {
-          "summary": "나스닥 0.84%↑, MS 4%↑ 등 빅테크 반등",
+          "summary": "연준 만장일치 0.25%p 인상, 내년 2회 추가 인상 시사",
+          "source": "블록미디어",
+          "url": "https://www.blockmedia.co.kr/archives/1177151"
+        },
+        {
+          "summary": "美 반도체지수 3.3%↑, 마이크론 11%·하이닉스 ADR 4.7% 급등",
           "source": "서울신문",
-          "url": "https://seoul.co.kr/news/economy/2026/12/09/20261209500004"
+          "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/10/20261210500006"
         },
         {
-          "summary": "美 반도체지수 0.65%↓, AMD·마이크론 약세",
-          "source": "서울신문",
-          "url": "https://seoul.co.kr/news/economy/2026/12/09/20261209500004"
+          "summary": "브로드컴 4분기 AI 매출 223억달러, 다음 분기 260억달러 전망",
+          "source": "StockTitan(보도자료)",
+          "url": "https://www.stocktitan.net/news/AVGO/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-lwpc49w5bb65.html"
         },
         {
-          "summary": "코스피 2% 반등, 외국인 1조 매도는 지속",
-          "source": "비즈니스코리아",
-          "url": "https://businesskorea.co.kr/news/articleView.html?idxno=283212"
+          "summary": "美 10년물 국채금리 5% 아래로…추가 긴축에 물가 우려 완화",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/world/international-economy/6381840"
         },
         {
-          "summary": "FOMC 결과 10일 새벽 발표, 25bp 인상 유력",
-          "source": "국제뉴스",
-          "url": "https://gukjenews.com/news/articleView.html?idxno=3776325"
-        },
-        {
-          "summary": "10일 선물·옵션 동시만기로 수급 변동성 우려",
-          "source": "블루밍비트",
-          "url": "https://bloomingbit.io/feed/news/125966"
+          "summary": "전일 코스피 1.27%↓, 외국인 1.1조 순매도에 5260선 후퇴",
+          "source": "HaBizNote",
+          "url": "https://habiznote.com/kospi-close-2026-12-09/"
         }
       ],
       "watchlist": [
         {
           "code": "005930",
           "name": "삼성전자",
-          "prediction": "보합",
-          "reason": "빅테크 반등은 우호적이나 IB 목표가 하향·마이크론 약세 부담",
+          "prediction": "상승",
+          "reason": "마이크론 급등·SOX 강세로 메모리 반발 기대, 외인 매도 지속은 부담",
           "factors": [
             {
-              "summary": "번스타인, 메모리 정점론에 목표가 대폭 하향",
-              "impact": "악재",
-              "url": "https://www.fnnews.com/news/202612081107281542"
-            },
-            {
-              "summary": "마이크론 1.9%↓ 등 美 메모리주 약세 지속",
-              "impact": "악재",
-              "url": "https://seoul.co.kr/news/economy/2026/12/09/20261209500004"
-            },
-            {
-              "summary": "HBM 증산 위해 평택 P4 확대, 장비 수요 증가",
+              "summary": "마이크론 11% 급등 등 美 메모리주 강세 전환",
               "impact": "호재",
-              "url": "https://www.fnnews.com/news/202612081812585820"
+              "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/10/20261210500006"
+            },
+            {
+              "summary": "전일 외국인·기관 4천억대 동반 순매도",
+              "impact": "악재",
+              "url": "https://www.vegannews.co.kr/news/article.html?no=419404"
+            },
+            {
+              "summary": "HBM4 경쟁이 파운드리 로직 공정까지 확대",
+              "impact": "중립",
+              "url": "https://m.news.nate.com/view/20261209n04033"
             }
           ]
         },
@@ -65,22 +65,22 @@
           "code": "000660",
           "name": "SK하이닉스",
           "prediction": "상승",
-          "reason": "ADR 2.5% 상승 마감과 자사주 매입 확대가 수급 지지",
+          "reason": "ADR 4.7%↑·브로드컴 AI 매출 호조, 자사주 매입 종료 임박은 부담",
           "factors": [
             {
-              "summary": "뉴욕 상장 하이닉스 ADR 2.47% 상승 마감",
+              "summary": "SK하이닉스 ADR 4.7% 상승 마감",
               "impact": "호재",
-              "url": "https://seoul.co.kr/news/economy/2026/12/09/20261209500004"
+              "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/10/20261210500006"
             },
             {
-              "summary": "자사주 매입 확대가 전일 반등의 버팀목",
-              "impact": "호재",
-              "url": "https://businesskorea.co.kr/news/articleView.html?idxno=283212"
-            },
-            {
-              "summary": "번스타인 목표가 40% 하향, 메모리 고점론",
+              "summary": "20조 자사주 매입 85% 진행, 이달 중순 종료 추정",
               "impact": "악재",
-              "url": "https://www.fnnews.com/news/202612081107281542"
+              "url": "https://daily25news.com/news/articleView.html?idxno=10023"
+            },
+            {
+              "summary": "브로드컴 AI 칩 매출 급증, HBM 수요 기대 유지",
+              "impact": "호재",
+              "url": "https://www.stocktitan.net/news/AVGO/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-lwpc49w5bb65.html"
             }
           ]
         }
@@ -88,81 +88,93 @@
     },
     "raw_data": {
       "news_window": {
-        "from": "2026-12-08T07:00:00+09:00",
-        "to": "2026-12-09T07:00:00+09:00"
+        "from": "2026-12-09T07:00:00+09:00",
+        "to": "2026-12-10T07:00:00+09:00"
       },
       "us_market": {
         "sp500": {
-          "price": 7257.08,
-          "changePct": 0.48
+          "price": 7258.07,
+          "changePct": 0.01
         },
         "nasdaq": {
-          "price": 24026.11,
-          "changePct": 0.84
+          "price": 24063.38,
+          "changePct": 0.16
         },
         "dow": {
-          "price": 50738.8,
-          "changePct": 0.63
+          "price": 50735.17,
+          "changePct": -0.01
         },
         "sox": {
-          "price": 8933.82,
-          "changePct": -0.65
+          "price": 9228.14,
+          "changePct": 3.29
         },
         "usdkrw": {
-          "price": 1320.2,
-          "changePct": 0.44
+          "price": 1319.9,
+          "changePct": -0.02
         }
       },
       "kospi_prev": {
-        "price": 5328.41,
-        "changePct": 2.0
+        "price": 5260.88,
+        "changePct": -1.27
       },
       "watchlist": [
         {
           "code": "005930",
           "name": "삼성전자",
-          "price": 187000,
-          "changePct": 0.81
+          "price": 182400,
+          "changePct": -2.46
         },
         {
           "code": "000660",
           "name": "SK하이닉스",
-          "price": 1270000,
-          "changePct": 2.92
+          "price": 1229000,
+          "changePct": -3.23
         }
       ],
       "sources": [
         {
           "name": "서울신문 서울데이터랩(美 지수·SOX·ADR 종가)",
-          "url": "https://seoul.co.kr/news/economy/2026/12/09/20261209500004"
+          "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/10/20261210500006"
         },
         {
-          "name": "뉴스1(원/달러 종가·코스피 수급)",
-          "url": "https://www.news1.kr/finance/market-exr/6379993"
+          "name": "블록미디어 뉴욕증시 마감(지수·연준 금리)",
+          "url": "https://www.blockmedia.co.kr/archives/1177169"
         },
         {
-          "name": "비즈니스코리아(코스피·종목 종가·수급)",
-          "url": "https://businesskorea.co.kr/news/articleView.html?idxno=283212"
+          "name": "블록미디어(연준 만장일치 인상·점도표)",
+          "url": "https://www.blockmedia.co.kr/archives/1177151"
         },
         {
-          "name": "국제뉴스(FOMC·엔비디아 일정)",
-          "url": "https://gukjenews.com/news/articleView.html?idxno=3776325"
+          "name": "네이트/뉴스 원·달러 환율 1319.9원 마감(검색 결과 제목)",
+          "url": "https://m.news.nate.com/view/20261209n26123"
         },
         {
-          "name": "블루밍비트(동시만기·FOMC 한국시간)",
-          "url": "https://bloomingbit.io/feed/news/125966"
+          "name": "HaBizNote(코스피 마감·수급)",
+          "url": "https://habiznote.com/kospi-close-2026-12-09/"
         },
         {
-          "name": "파이낸셜뉴스(번스타인 목표가)",
-          "url": "https://www.fnnews.com/news/202612081107281542"
+          "name": "국제뉴스(코스피·종목 종가)",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3777027"
         },
         {
-          "name": "파이낸셜뉴스(HBM 테스트 장비)",
-          "url": "https://www.fnnews.com/news/202612081812585820"
+          "name": "데일리25(SK하이닉스 종가·자사주 매입)",
+          "url": "https://daily25news.com/news/articleView.html?idxno=10023"
         },
         {
-          "name": "톱스타뉴스(美 장중 흐름·하이닉스 ADR)",
-          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16296874"
+          "name": "StockTitan(브로드컴 실적 발표)",
+          "url": "https://www.stocktitan.net/news/AVGO/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-lwpc49w5bb65.html"
+        },
+        {
+          "name": "뉴스1(美 10년물 금리)",
+          "url": "https://www.news1.kr/world/international-economy/6381840"
+        },
+        {
+          "name": "비건뉴스(삼성전자 수급)",
+          "url": "https://www.vegannews.co.kr/news/article.html?no=419404"
+        },
+        {
+          "name": "네이트(HBM4 경쟁)",
+          "url": "https://m.news.nate.com/view/20261209n04033"
         }
       ]
     }
