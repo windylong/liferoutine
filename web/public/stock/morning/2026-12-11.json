@@ -1,0 +1,184 @@
+{
+  "type": "morning",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T06:23:44+09:00",
+  "analysis": {
+    "kospi_prediction": "하락",
+    "kospi_change_range": "-1.2~-2.8%",
+    "kospi_confidence": "높음",
+    "kospi_reason": "美 3대지수 3%대·SOX 4.7% 급락, AI 인프라 자금난·추가 긴축 우려. 외국인 매도 지속 부담",
+    "us_market_summary": "AI 투자 위축·긴축 공포에 다우 3.13%·나스닥 3.03% 급락",
+    "kospi_news_summary": "美 증시 3%대 급락, 엔스케일 공사 중단에 AI 인프라 자금난 부각",
+    "kospi_news": [
+      {
+        "summary": "美 3대지수 3%대 급락, 다우 1,586p↓…S&P 94% 종목 하락",
+        "source": "블록미디어",
+        "url": "https://www.blockmedia.co.kr/archives/1177682"
+      },
+      {
+        "summary": "엔스케일 데이터센터 공사 중단, AI 인프라 자금난 우려 확산",
+        "source": "Fox Business",
+        "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026"
+      },
+      {
+        "summary": "美 11월 CPI 3.7%↑, 연준 내년 2회 추가 인상 시사",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+      },
+      {
+        "summary": "전일 코스피 1.71%↑ 5351 마감, 외국인은 순매도 유지",
+        "source": "뉴스핌",
+        "url": "https://www.newspim.com/news/view/20261210001022"
+      },
+      {
+        "summary": "한미 금리차 1%p로 확대, 한은 추가 긴축 가능성 거론",
+        "source": "이투데이(서플)",
+        "url": "https://supple.kr/news/cmxha15hn1vqjcpr9dxz55deg"
+      }
+    ],
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "prediction": "하락",
+        "reason": "SOX 4.7%·엔비디아 5%대 급락에 반도체 투심 위축, 전일 상승분 반납 예상",
+        "factors": [
+          {
+            "summary": "美 반도체지수 4.7%↓, 엔비디아 5%대 급락",
+            "impact": "악재",
+            "url": "https://www.investing.com/news/stock-market-news/why-is-direxion-daily-semiconductor-bull-3x-shares-tumbling-today-93CH-5080181"
+          },
+          {
+            "summary": "엔비디아, 협력사 자금·전력 확보난 경고…AI 수요 의구심",
+            "impact": "악재",
+            "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026"
+          },
+          {
+            "summary": "HBM4 베이스다이 효과로 파운드리 점유율 2위 유지",
+            "impact": "호재",
+            "url": "https://www.newspim.com/news/view/20261210001131"
+          }
+        ]
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "prediction": "하락",
+        "reason": "美 반도체 급락·마이크론 약세에 자사주 매입 종료 임박까지 겹쳐 부담",
+        "factors": [
+          {
+            "summary": "美 반도체지수 4.7%↓, 마이크론도 4% 가까이 하락",
+            "impact": "악재",
+            "url": "https://www.investing.com/news/stock-market-news/why-is-direxion-daily-semiconductor-bull-3x-shares-tumbling-today-93CH-5080181"
+          },
+          {
+            "summary": "자사주 매입 85% 진행, 이르면 15일께 종료 전망",
+            "impact": "악재",
+            "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100129"
+          },
+          {
+            "summary": "브로드컴 AI칩 매출 245%↑, HBM 수요 기대는 유지",
+            "impact": "호재",
+            "url": "https://chipdispatch.com/articles/dow-falls-over-1-000-points-as-ai-buildout-and-rate-fears-hit-chip-stocks"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_data": {
+    "news_window": {
+      "from": "2026-12-10T07:00:00+09:00",
+      "to": "2026-12-11T07:00:00+09:00"
+    },
+    "us_market": {
+      "sp500": {
+        "price": 7046.57,
+        "changePct": -2.91
+      },
+      "nasdaq": {
+        "price": 23334.3,
+        "changePct": -3.03
+      },
+      "dow": {
+        "price": 49148.6,
+        "changePct": -3.13
+      },
+      "sox": {
+        "price": null,
+        "changePct": -4.7
+      },
+      "usdkrw": {
+        "price": 1321.2,
+        "changePct": 0.1
+      }
+    },
+    "kospi_prev": {
+      "price": 5351.09,
+      "changePct": 1.71
+    },
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "price": 186900,
+        "changePct": 2.47
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "price": 1268000,
+        "changePct": 3.17
+      }
+    ],
+    "sources": [
+      {
+        "name": "블록미디어(뉴욕증시 마감 3대 지수)",
+        "url": "https://www.blockmedia.co.kr/archives/1177682"
+      },
+      {
+        "name": "아시아경제(뉴욕증시 마감 등락률)",
+        "url": "https://view.asiae.co.kr/article/2026121104324494564"
+      },
+      {
+        "name": "Investing.com(SOX·반도체주 등락)",
+        "url": "https://www.investing.com/news/stock-market-news/why-is-direxion-daily-semiconductor-bull-3x-shares-tumbling-today-93CH-5080181"
+      },
+      {
+        "name": "Yahoo Finance(CPI·연준·엔비디아)",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+      },
+      {
+        "name": "Fox Business(엔스케일·엔비디아)",
+        "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026"
+      },
+      {
+        "name": "Chip Dispatch(브로드컴·반도체주)",
+        "url": "https://chipdispatch.com/articles/dow-falls-over-1-000-points-as-ai-buildout-and-rate-fears-hit-chip-stocks"
+      },
+      {
+        "name": "서울파이낸스(원/달러 1321.2원 마감)",
+        "url": "https://www.seoulfn.com/news/articleView.html?idxno=645497"
+      },
+      {
+        "name": "뉴스핌(코스피 마감·수급·종목 등락률)",
+        "url": "https://www.newspim.com/news/view/20261210001022"
+      },
+      {
+        "name": "블록미디어 마감시황(종목 종가)",
+        "url": "https://www.blockmedia.co.kr/archives/1177413"
+      },
+      {
+        "name": "이투데이·서플(한미 금리차·수급)",
+        "url": "https://supple.kr/news/cmxha15hn1vqjcpr9dxz55deg"
+      },
+      {
+        "name": "한국경제TV(하이닉스 자사주 매입)",
+        "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100129"
+      },
+      {
+        "name": "뉴스핌(삼성 파운드리 점유율)",
+        "url": "https://www.newspim.com/news/view/20261210001131"
+      }
+    ]
+  }
+}
