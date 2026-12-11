@@ -1,0 +1,367 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T07:58:00+09:00",
+  "headline": "오픈AI가 하루 넘게 혼자 일하는 GPT-6.3 Astra를 내놓은 날, 앤트로픽은 내부 'Model 7'을 이유로 스스로 위험 등급을 올렸다. GPT-5·o3 API 종료가 시작됐고, 워싱턴에서는 프런티어 AI '소프트 국유화' 논의가 수면 위로 올라왔다.",
+  "others": [
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-12-06",
+      "links": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/news/anthropic-rolls-claude-explore-workplace-085107515.html"
+        }
+      ],
+      "one_line": "Team·Enterprise 요금제에서 동료가 만든 대시보드·계산기 같은 아티팩트를 권한 범위 안에서 찾아 쓰고 복제해 고칠 수 있으며, 관리자가 상단 노출을 고르고 공개 영역은 외부 제작물이라 접근 권한 확인을 권고했다.",
+      "region": "미국",
+      "score": 9,
+      "tier": "핵심",
+      "title": "앤트로픽, 사내 Claude 아티팩트 공유 허브 'Claude Explore' 베타 공개"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-12-07",
+      "links": [
+        {
+          "name": "ZDNet Korea",
+          "url": "https://zdnet.co.kr/view/?no=20261211212619"
+        },
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/"
+        }
+      ],
+      "one_line": "와이즈앱·리테일 표본 조사에서 뮤즈는 출시일(10일) 설치 40만 건·일 사용자 27만 명으로 집계돼 빠르게 따라붙었지만, 국내 1위 에이전트 앱 피클과는 아직 3배 넘게 차이가 난다.",
+      "region": "한국",
+      "score": 8,
+      "tier": "주목",
+      "title": "메타 '뮤즈' 국내 출시 첫날 일간 사용자 27만 명…같은 날 '피클'은 98만 명"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-12-08",
+      "links": [
+        {
+          "name": "TechNode",
+          "url": "https://technode.com/2026/12/11/openai-establishes-first-china-subsidiary-in-shanghai-for-supply-chain-and-hardware-business/"
+        },
+        {
+          "name": "SCMP",
+          "url": "https://www.scmp.com/topics/deepseek"
+        }
+      ],
+      "one_line": "미국 지주회사가 100% 소유한 '아오롄(상하이) 공급망관리'가 10월 자유무역구에 등록된 사실이 확인됐으며, 소비자 기기 개발을 위한 부품 조달 목적으로 보이고 ChatGPT는 여전히 중국에서 서비스되지 않는다.",
+      "region": "중국",
+      "score": 8,
+      "tier": "주목",
+      "title": "오픈AI, 중국 본토 첫 법인 상하이에 설립…공급망·하드웨어 사업용"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2026-12-12-09",
+      "links": [
+        {
+          "name": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.16400"
+        }
+      ],
+      "one_line": "지금까지의 행동·관찰로 환경과 진행 상황에 대한 자연어 믿음을 유지하고, 이를 기준으로 검색한 스킬이 맞는지 판단해 실행 지침으로 고쳐 쓰는 방식으로 적은 단계에서 높은 성공률을 냈다.",
+      "paper_year": 2026,
+      "region": "한국",
+      "score": 8,
+      "tier": "주목",
+      "title": "[논문] 서울대 B-MEM: 환경에 대한 '믿음'으로 스킬을 골라 쓰는 LLM 에이전트, ALFWorld 98.8%"
+    },
+    {
+      "category": "기타",
+      "id": "2026-12-12-10",
+      "links": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today/edition/2026-12-11"
+        }
+      ],
+      "one_line": "2022~2026년생 아동의 '트럼프 계좌(530A)'에 보유 지분의 약 8%를 나눠 넣는 방식으로, AI 수익이 자본 소유자에게 쏠린다는 우려에 대한 대응으로 소개됐다.",
+      "region": "미국",
+      "score": 7,
+      "tier": "주목",
+      "title": "앤트로픽 공동창업자 톰 브라운, 미국 아동 약 2천만 명에게 앤트로픽 주식 약 24억 달러어치 기부"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2026-12-12-11",
+      "links": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/deepminds-alphafold-kinome-maps-150m-kinase-signaling-hits"
+        }
+      ],
+      "one_line": "세포 내 신호 전달을 맡는 키나아제가 어디에 작용하는지 예측한 대규모 데이터를 AlphaFold 데이터베이스에 추가해 신약·생물학 연구에 쓰도록 공개했다.",
+      "paper_year": 2026,
+      "region": "미국",
+      "score": 7,
+      "tier": "주목",
+      "title": "구글 딥마인드 'AlphaFold Kinome' 공개…6개 생물종 키나아제 신호 예측 1억5천만 건"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-12-12",
+      "links": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html"
+        }
+      ],
+      "one_line": "호주 당국이 최근 금융권·공공기관을 노린 공격 물결의 배후 수단으로 AI를 지목했다는 보도로, AI 기반 공격의 실제 피해 사례가 국가 단위에서 공식화되는 흐름이다.",
+      "region": "글로벌",
+      "score": 6,
+      "tier": "주목",
+      "title": "호주 \"은행·정부기관 겨냥한 연쇄 사이버 공격에 AI 쓰였다\"(NYT)"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-12-13",
+      "links": [
+        {
+          "name": "Calcalist",
+          "url": "https://www.calcalistech.com/ctechnews/article/ankmtuatz"
+        }
+      ],
+      "one_line": "에이전트가 기업 시스템에 접근하는 시대의 보안 수요를 겨냥한 인수로, AI 에이전트 보안 분야 대형 M&A가 이어지고 있다.",
+      "region": "글로벌",
+      "score": 6,
+      "tier": "주목",
+      "title": "세일즈포스, AI 보안 스타트업 Noma 약 17억 달러 인수 임박(칼칼리스트)"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-12-14",
+      "links": [
+        {
+          "name": "ZDNet Korea",
+          "url": "https://zdnet.co.kr/view/?no=20261211172241"
+        }
+      ],
+      "one_line": "한국은행·대한상의 세미나에서 AI 투자 과잉 우려에도 수요 자체는 계속 늘 것이라며, 사람 수에 묶였던 IT 수요의 한계를 에이전트와 로봇이 깨뜨릴 것이라고 전망했다.",
+      "region": "한국",
+      "score": 5,
+      "tier": "참고",
+      "title": "최태원 대한상의 회장 \"AI 에이전트·피지컬 AI가 메모리 수요 끌어올릴 것…명함 10장 '멀티잡' 시대\""
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2026-12-12-15",
+      "links": [
+        {
+          "name": "Safety+Health",
+          "url": "https://safetyandhealthmagazine.com/niosh-requests-input-on-use-of-humanoid-robots-at-work"
+        }
+      ],
+      "one_line": "미국 산업안전보건연구원이 작업장 휴머노이드 도입에 따른 연구 우선순위와 예방 필요 사항에 대해 공개 의견을 받기 시작했다.",
+      "region": "미국",
+      "score": 5,
+      "tier": "참고",
+      "title": "미 NIOSH, 일터의 휴머노이드 로봇 안전 연구 과제에 대한 의견 수렴"
+    }
+  ],
+  "sources_checked": [
+    "AI Weekly",
+    "TechCrunch AI",
+    "OpenAI(ChatGPT 릴리스 노트)",
+    "Anthropic 뉴스",
+    "Claude 블로그",
+    "Google DeepMind 블로그",
+    "Hugging Face Papers",
+    "AI타임스",
+    "ZDNet Korea",
+    "전자신문(검색)",
+    "연합뉴스(검색)",
+    "36Kr·量子位",
+    "TechNode",
+    "ITmedia AI+",
+    "The Decoder",
+    "Reuters",
+    "Axios(경유)",
+    "9to5Mac",
+    "Al Jazeera",
+    "Bloomberg(헤드라인)",
+    "NYT(헤드라인)"
+  ],
+  "top": [
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-12-01",
+      "links": [
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
+        },
+        {
+          "name": "Reuters(KFGO)",
+          "url": "https://kfgo.com/2026/12/11/openai-unveils-gpt-6-3-astra-as-it-seeks-to-keep-pace-with-anthropic/"
+        },
+        {
+          "name": "ChatGPT 릴리스 노트",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "region": "미국",
+      "score": 12,
+      "scores": {
+        "coverage": 2,
+        "impact": 3,
+        "novelty": 2,
+        "relevance": 3,
+        "trust": 2
+      },
+      "summary": [
+        "오픈AI가 11일 새 주력 모델 GPT-6.3 Astra를 ChatGPT·Codex 유료 요금제(Plus·Pro·Business·Edu·Enterprise)와 API(gpt-6.3-astra)에 내놨고, API 가격은 입력 100만 토큰당 8달러·출력 40달러로 전작과 같다.",
+        "Codex와 Responses API에 들어간 '지속 모드'로 한 과제를 몇 시간에서 하루 이상 붙잡고 가정을 다시 점검하며 반복할 수 있고, 음성·영상을 자막이나 정지 화면 없이 바로 이해한다.",
+        "Plus·Pro·Business 사용 한도는 전작의 3배로 늘었고 API 응답 속도는 25% 빨라졌으며, 시스템 카드상 사이버보안 위험 등급은 전작과 같은 'Critical'이다."
+      ],
+      "tier": "핵심",
+      "title": "오픈AI, 'GPT-6.3 Astra' 출시…하루 넘게 혼자 일하는 '지속 모드'와 음성·영상 직접 처리",
+      "why": "에이전트형 장시간 작업과 영상·음성 입력이 한 모델로 묶이면서, 코딩·번역·게임 QA처럼 긴 작업을 맡기는 사내 도입 판단 기준이 다시 바뀐다."
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-12-02",
+      "links": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/anthropic-lifts-misalignment-risk-to-low-delays-pretraining"
+        }
+      ],
+      "region": "미국",
+      "score": 12,
+      "scores": {
+        "coverage": 2,
+        "impact": 3,
+        "novelty": 2,
+        "relevance": 3,
+        "trust": 2
+      },
+      "summary": [
+        "앤트로픽이 8월 위험 보고서를 갱신해, 아직 공개하지 않은 최상위 내부 모델 'Model 7'의 능력이 크게 오른 점을 들어 치명적 비정렬 위험 평가를 한 단계 올렸다.",
+        "AI가 AI 연구를 자동화하는 위험은 더 이상 '낮다'고 자신할 수 없다며 '불확실'로 바꿨고, 다만 '중간'이나 '높음'으로 볼 근거는 아직 없다고 밝혔다.",
+        "가중치 탈취를 막는 고도 제한 컴퓨팅 클러스터를 최상위 모델 학습·운용에 의무화했고, 새 프런티어 모델을 능력 연구에 쓰기 전 14일을 기다리는 방식을 시험 중이다."
+      ],
+      "tier": "핵심",
+      "title": "앤트로픽, 위험 보고서 갱신…내부 'Model 7' 등장에 정렬 위험 '매우 낮음→낮음', AI 연구 자동화 위험 '낮음→불확실'",
+      "why": "선두 연구소가 스스로 위험 등급을 올린 것은 모델 출시 속도·접근 제한·규제 논의에 곧바로 영향을 주며, Claude 상용 로드맵에도 변수가 된다."
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-12-03",
+      "links": [
+        {
+          "name": "The Tech Bag",
+          "url": "https://www.thetechbag.com/blog/openai-retires-gpt-5-o3-api-11-december-gpt-4o-14-january"
+        },
+        {
+          "name": "Crypto Briefing(Decrypt)",
+          "url": "https://cryptobriefing.com/openai-shuts-down-gpt-5-o3-gpt-6-2-sol/"
+        },
+        {
+          "name": "모델 종료 일정 가이드",
+          "url": "https://www.volansaquilae.com/guides/llm-model-deprecation-dates/"
+        }
+      ],
+      "region": "글로벌",
+      "score": 10,
+      "scores": {
+        "coverage": 2,
+        "impact": 2,
+        "novelty": 1,
+        "relevance": 3,
+        "trust": 2
+      },
+      "summary": [
+        "오픈AI가 11일부터 gpt-5·gpt-5-mini·gpt-5-nano·gpt-5-pro·o3·o3-pro를 표준 API에서 더 이상 받지 않으며, 대체 모델로 GPT-6 계열(예: gpt-6.2-sol)을 지정했다.",
+        "gpt-5에서 gpt-6.2-sol로 옮기면 입력 단가가 100만 토큰당 1.25달러에서 2달러로 오르며, GPT-4o는 1월 14일 같은 수순을 밟는다.",
+        "구글도 15일부터 gemini-4-argon 호출을 gemini-4-carbon으로 자동 연결해 Carbon 요금으로 청구하므로, 모델 문자열을 고정해 둔 서비스는 비용·품질 점검이 필요하다."
+      ],
+      "tier": "핵심",
+      "title": "오픈AI API에서 GPT-5·o3 등 6개 모델 11일 종료…다음 달 GPT-4o, 15일엔 Gemini 4 Argon 자동 전환",
+      "why": "모델 ID를 박아 둔 번역·챗봇 파이프라인은 호출 실패나 조용한 모델 교체가 일어날 수 있어 즉시 확인이 필요한 운영 이슈다."
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-12-04",
+      "links": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+        },
+        {
+          "name": "Android Headlines",
+          "url": "https://www.androidheadlines.com/2026/12/us-ai-soft-nationalization-security-clearance.html"
+        },
+        {
+          "name": "Daily AI Brief",
+          "url": "https://dailyaibrief.com/news/us-officials-ai-labs-soft-nationalization-frontier-ai-eYus1miD"
+        }
+      ],
+      "region": "미국",
+      "score": 10,
+      "scores": {
+        "coverage": 2,
+        "impact": 3,
+        "novelty": 2,
+        "relevance": 2,
+        "trust": 1
+      },
+      "summary": [
+        "Axios에 따르면 미 안보 당국자와 주요 AI 기업들이 소유권은 그대로 두되 최첨단 연구를 기밀로 다루거나 감독을 강화하는 방안을 논의하고 있다.",
+        "안보 인력을 기업 안에 두는 안, 가장 강한 모델은 배포 전 연방 승인을 받게 하는 안이 거론되며 대가로 대출 보증·세액 공제·지분 투자도 오르내린다.",
+        "다만 핵심 연구자 상당수가 외국 국적이거나 신원 조사 기준에 걸릴 수 있어 보안 인가 문제가 걸림돌로 지적됐고, 확정된 결정은 없다."
+      ],
+      "tier": "핵심",
+      "title": "미국 정부·AI 기업, 프런티어 AI '소프트 국유화' 비공개 논의…연구소 내 안보 인력 상주·출시 전 연방 승인 거론(Axios)",
+      "why": "미국 프런티어 모델의 출시 일정과 해외 제공 범위가 정부 승인에 묶일 경우, 해외 기업의 API 이용 조건도 달라질 수 있다."
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-12-05",
+      "links": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/"
+        }
+      ],
+      "region": "미국",
+      "score": 9,
+      "scores": {
+        "coverage": 1,
+        "impact": 2,
+        "novelty": 2,
+        "relevance": 3,
+        "trust": 1
+      },
+      "summary": [
+        "Artificial Analysis의 코딩 에이전트 지수에서 GitHub Copilot과 조합한 MAI Code 2.1이 53점으로, Codex와 조합한 GPT-6.2 Astra와 같은 점수를 받았다.",
+        "과제당 비용은 GPT-6.2 Astra의 약 10분의 1이지만, Gemini 4 Neon·Claude Opus 5.5·Fable 5.2보다는 점수가 낮다.",
+        "입력 0.5달러·출력 2.5달러(100만 토큰당)는 프로모션 가격이며 이후 가격은 미정이고, GitHub Copilot·Microsoft Foundry에 곧 들어갈 예정이다."
+      ],
+      "tier": "핵심",
+      "title": "MS 코딩 모델 'MAI Code 2.1', GPT-6.2 Astra와 같은 코딩 점수를 약 10분의 1 비용으로(Artificial Analysis)",
+      "why": "최상위 모델 대비 비용을 크게 줄인 코딩 모델이 늘면서, 대량 작업은 저가 모델로 나누는 비용 최적화 선택지가 넓어진다."
+    }
+  ]
+}
