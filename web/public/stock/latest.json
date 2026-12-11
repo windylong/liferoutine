@@ -185,78 +185,82 @@
   },
   "afternoon": {
     "type": "afternoon",
-    "date": "2026-12-10",
-    "generated_at": "2026-12-10T16:00:00+09:00",
+    "date": "2026-12-11",
+    "generated_at": "2026-12-11T16:05:00+09:00",
     "analysis": {
-      "kospi_predicted": "상승",
-      "kospi_actual": "상승",
-      "kospi_change_text": "▲1.71%",
+      "kospi_predicted": "하락",
+      "kospi_actual": "하락",
+      "kospi_change_text": "▼5.36%",
       "kospi_match": "적중",
-      "kospi_miss_reason": "美 반도체 반등 효과로 3%대 갭상승 후 외국인 매도 전환에 상승폭을 줄였지만 기관 매수로 1.7% 상승. 방향은 맞았고 폭은 예상 상단 초과",
+      "kospi_miss_reason": "美 급락·AI 자금난 우려가 반영돼 방향은 맞힘. 외국인 2.7조 매도와 개장 직후 사이드카로 낙폭이 예상 하단(-2.8%)의 2배 가까이 확대",
       "watchlist_accuracy": [
         {
           "code": "005930",
           "name": "삼성전자",
-          "predicted": "상승",
-          "actual": "상승",
-          "change_text": "▲2.47%",
+          "predicted": "하락",
+          "actual": "하락",
+          "change_text": "▼5.89%",
           "match": "적중",
-          "reason": "마이크론 급등 등 美 메모리 강세가 반영됨"
+          "reason": "SOX 급락과 외국인 반도체 매도 집중이 반영"
         },
         {
           "code": "000660",
           "name": "SK하이닉스",
-          "predicted": "상승",
-          "actual": "상승",
-          "change_text": "▲3.17%",
+          "predicted": "하락",
+          "actual": "하락",
+          "change_text": "▼8.12%",
           "match": "적중",
-          "reason": "ADR·SOX 강세 따라 반도체 반등 주도"
+          "reason": "AI 인프라 자금난 우려에 HBM주 낙폭 최대"
         }
       ],
       "overall_accuracy": "3/3",
       "accuracy": "적중",
-      "market_analysis": "3%대 급등 출발 후 외국인 순매도 전환에 0.6%대까지 밀렸다 회복해 1.71%↑. 반도체·전기전자 주도, 기관 매수가 외국인·개인 매도를 받아냄",
-      "lessons": "SOX 급등일엔 갭상승 폭이 크나 외국인 매도로 장중 반납 가능, 범위 상단 넓게"
+      "market_analysis": "외국인 2.7조·기관 0.5조 동반 매도에 개장 직후 매도 사이드카, 5.36% 급락. 반도체(-6.9%)·전기전자·은행 낙폭 컸고 로봇·조선은 상대 선방. 개인 2.4조 순매수",
+      "lessons": "美 3%대 급락에 외국인 매도 지속 시 낙폭 확대 위험 커, 하단 범위 더 넓게 잡을 것"
     },
     "raw_data": {
       "kospi": {
-        "price": 5351.09,
-        "changePct": 1.71
+        "price": 5064.32,
+        "changePct": -5.36
       },
       "kosdaq": {
-        "price": 733.78,
-        "changePct": 1.26
+        "price": 707.88,
+        "changePct": -3.53
       },
       "watchlist": [
         {
           "code": "005930",
           "name": "삼성전자",
-          "price": 186900,
-          "changePct": 2.47
+          "price": 175900,
+          "changePct": -5.89
         },
         {
           "code": "000660",
           "name": "SK하이닉스",
-          "price": 1268000,
-          "changePct": 3.17
+          "price": 1165000,
+          "changePct": -8.12
         }
       ],
       "sources": [
         {
-          "name": "이투데이(코스피·코스닥 장마감 속보)",
-          "url": "https://www.etoday.co.kr/news/view/2659469"
+          "name": "아주경제 마감시황(지수·수급·종목 등락률)",
+          "url": "https://www.ajunews.com/view/20261211153840200"
         },
         {
-          "name": "블록미디어 마감시황(수급·업종·종목 종가)",
-          "url": "https://www.blockmedia.co.kr/archives/1177413"
+          "name": "블록미디어 마감시황(종목 종가·업종 등락)",
+          "url": "https://www.blockmedia.co.kr/archives/1177946"
         },
         {
-          "name": "아시아경제(장중 흐름·수급)",
-          "url": "https://view.asiae.co.kr/article/2026121014242166932"
+          "name": "파이낸셜뉴스 마감시황(지수·수급)",
+          "url": "https://www.fnnews.com/news/202612111544078834"
         },
         {
-          "name": "아시아경제(코스피 3.10% 상승 출발)",
-          "url": "https://view.asiae.co.kr/article/2026121009051913863"
+          "name": "파이낸셜뉴스 오후시황(하락 원인·사이드카·선방 업종)",
+          "url": "https://www.fnnews.com/news/202612111353424788"
+        },
+        {
+          "name": "서울경제(코스피 종가)",
+          "url": "https://m.sedaily.com/article/20125670"
         }
       ]
     }

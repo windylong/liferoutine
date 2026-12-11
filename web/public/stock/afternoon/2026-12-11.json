@@ -1,0 +1,82 @@
+{
+  "type": "afternoon",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T16:05:00+09:00",
+  "analysis": {
+    "kospi_predicted": "하락",
+    "kospi_actual": "하락",
+    "kospi_change_text": "▼5.36%",
+    "kospi_match": "적중",
+    "kospi_miss_reason": "美 급락·AI 자금난 우려가 반영돼 방향은 맞힘. 외국인 2.7조 매도와 개장 직후 사이드카로 낙폭이 예상 하단(-2.8%)의 2배 가까이 확대",
+    "watchlist_accuracy": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "predicted": "하락",
+        "actual": "하락",
+        "change_text": "▼5.89%",
+        "match": "적중",
+        "reason": "SOX 급락과 외국인 반도체 매도 집중이 반영"
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "predicted": "하락",
+        "actual": "하락",
+        "change_text": "▼8.12%",
+        "match": "적중",
+        "reason": "AI 인프라 자금난 우려에 HBM주 낙폭 최대"
+      }
+    ],
+    "overall_accuracy": "3/3",
+    "accuracy": "적중",
+    "market_analysis": "외국인 2.7조·기관 0.5조 동반 매도에 개장 직후 매도 사이드카, 5.36% 급락. 반도체(-6.9%)·전기전자·은행 낙폭 컸고 로봇·조선은 상대 선방. 개인 2.4조 순매수",
+    "lessons": "美 3%대 급락에 외국인 매도 지속 시 낙폭 확대 위험 커, 하단 범위 더 넓게 잡을 것"
+  },
+  "raw_data": {
+    "kospi": {
+      "price": 5064.32,
+      "changePct": -5.36
+    },
+    "kosdaq": {
+      "price": 707.88,
+      "changePct": -3.53
+    },
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "price": 175900,
+        "changePct": -5.89
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "price": 1165000,
+        "changePct": -8.12
+      }
+    ],
+    "sources": [
+      {
+        "name": "아주경제 마감시황(지수·수급·종목 등락률)",
+        "url": "https://www.ajunews.com/view/20261211153840200"
+      },
+      {
+        "name": "블록미디어 마감시황(종목 종가·업종 등락)",
+        "url": "https://www.blockmedia.co.kr/archives/1177946"
+      },
+      {
+        "name": "파이낸셜뉴스 마감시황(지수·수급)",
+        "url": "https://www.fnnews.com/news/202612111544078834"
+      },
+      {
+        "name": "파이낸셜뉴스 오후시황(하락 원인·사이드카·선방 업종)",
+        "url": "https://www.fnnews.com/news/202612111353424788"
+      },
+      {
+        "name": "서울경제(코스피 종가)",
+        "url": "https://m.sedaily.com/article/20125670"
+      }
+    ]
+  }
+}
