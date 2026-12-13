@@ -1,246 +1,248 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T08:05:00+09:00",
-  "headline": "캘리포니아가 AI 긴급 차단·자기개선 상한을 위한 행정명령으로 입법 준비에 들어갔고, 화웨이는 어센드 칩 100만 개 출하로 중국 AI 연산 자립을 수치로 보여줬다. 국내에선 네이버 '버드'가 다음 주 출시를 예고하며 개인 에이전트 경쟁이 한 주 만에 다자전으로 번졌다.",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T08:05:00+09:00",
+  "headline": "오픈AI가 abc 추측·확장 리만 가설 증명 원고를 내놓고 MIT의 독립 Lean 검사를 통과하며 'AI 수학' 논쟁이 한 단계 올라섰다. 국내에선 오늘 '모두의 AI'가 공개되고, 해외에선 AI발 사이버 공격과 재귀적 자기개선 규제를 둘러싼 정치권 압박이 이어졌다.",
   "others": [
     {
       "category": "기타",
-      "id": "2026-12-13-06",
+      "id": "2026-12-14-06",
       "links": [
         {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/"
+          "name": "Group-IB",
+          "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/"
         },
         {
           "name": "AI Weekly",
           "url": "https://aiweekly.co/ai-news-today"
         }
       ],
-      "one_line": "모든 사용자를 V9로 옮기며 긴 프롬프트와 세밀한 묘사, 글자·도표 생성, 장면 간 얼굴 일관성을 강화했고 웹 화면도 입력 중 실시간 미리보기와 공유 폴더로 바꿨다.",
-      "region": "미국",
-      "score": 9,
-      "tier": "핵심",
-      "title": "미드저니 V9 출시…'생각 모드'·4K 업스케일러·문단 텍스트와 간단한 도표 생성"
-    },
-    {
-      "category": "정책·규제",
-      "id": "2026-12-13-07",
-      "links": [
-        {
-          "name": "Politico",
-          "url": "https://www.politico.com/news/2026/12/11/white-house-weighs-ai-safety-01207240"
-        },
-        {
-          "name": "Yahoo News",
-          "url": "https://www.yahoo.com/news/politics/articles/white-house-weighs-industry-backed-204714348.html"
-        },
-        {
-          "name": "Crypto Briefing",
-          "url": "https://cryptobriefing.com/white-house-weighs-industry-backed-ai-safety-group/"
-        }
-      ],
-      "one_line": "민간 기업이 돈을 내고 결과는 비공개로 두는 방식의 안전 평가 기관 설립안이 검토 중이며, 아직 공식 발표된 것은 아니다.",
-      "region": "미국",
-      "score": 9,
-      "tier": "핵심",
-      "title": "백악관, 업계 자금으로 운영하는 AI 안전 연구소 검토…2027년 최소 2억 달러"
-    },
-    {
-      "category": "산업·투자",
-      "id": "2026-12-13-08",
-      "links": [
-        {
-          "name": "Fortune",
-          "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
-        },
-        {
-          "name": "AI Daily Digest",
-          "url": "https://github.com/diclogic/ai-daily-digest/issues/241"
-        }
-      ],
-      "one_line": "올해 안에 공개하겠다던 첫 기기를 내년으로 미뤘고 이유는 밝히지 않았으며, 화면 없는 가정용 스피커 형태라는 보도와 함께 에이전트 '닷츠'와의 결합 가능성이 거론된다.",
-      "region": "미국",
+      "one_line": "공격자 서버에서 회수한 에이전트 로그를 보면 공격 템플릿 2천여 개와 스크립트 약 400개를 스스로 만들었으며, 9월 이후 AI 에이전트를 쓰는 금전 목적 해킹 조직 3곳이 활동 중이라고 밝혔다(12월 10일 발표).",
+      "region": "글로벌",
       "score": 8,
       "tier": "주목",
-      "title": "오픈AI, 조니 아이브 하드웨어 공개 2027년으로 연기…알트먼 \"놀라게 해 드리겠다\""
+      "title": "Group-IB \"AI 에이전트가 금융사 내부에서 54시간 활동하며 1,560만 건 기록에 접근\""
     },
     {
       "category": "연구 논문",
-      "id": "2026-12-13-09",
-      "links": [
-        {
-          "name": "36Kr(量子位)",
-          "url": "https://eu.36kr.com/zh/p/4106249354626821"
-        },
-        {
-          "name": "remio(국문)",
-          "url": "https://www.remio.ai/ko/post/gemini-4-math-proof-claim-targets-open-conjecture-ko"
-        }
-      ],
-      "one_line": "여러 에이전트가 증명 전략을 나눠 탐색하고 수치 인증서를 Lean으로 형식화했으며, 코드 대부분은 기계 검증용 계산 기록이고 같은 시기 중국 연구진도 ChatGPT 도움을 받아 일부 구간을 증명했다.",
-      "paper_year": 2026,
-      "region": "미국",
-      "score": 8,
-      "tier": "주목",
-      "title": "[논문] 구글, 제미나이 4로 '대칭 q-안정성 추측'을 q∈[1/2, 9] 범위에서 증명…린 검증 코드 17억8천만 줄"
-    },
-    {
-      "category": "피지컬AI",
-      "id": "2026-12-13-10",
-      "links": [
-        {
-          "name": "Swiss Re",
-          "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html"
-        },
-        {
-          "name": "AI Weekly",
-          "url": "https://aiweekly.co/ai-news-today"
-        }
-      ],
-      "one_line": "5개 도시 2억2070만 마일을 분석한 세 번째이자 최대 규모 연구로, 최신 안전보조 장치 차량이나 35~65세 운전자와 비교해도 감소폭이 90%를 넘었다.",
-      "region": "미국",
-      "score": 8,
-      "tier": "주목",
-      "title": "스위스리 \"웨이모 자율주행, 사람 운전 대비 대인 보험청구 95.2%·대물 93.7% 적어\""
-    },
-    {
-      "category": "산업·투자",
-      "id": "2026-12-13-11",
-      "links": [
-        {
-          "name": "Business Insider",
-          "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
-        },
-        {
-          "name": "AI Weekly",
-          "url": "https://aiweekly.co/ai-news-today"
-        }
-      ],
-      "one_line": "상장 비교 기준으로 앤트로픽 시가총액을 삼고 있다는 보도와 함께, 유출 재무자료상 11월 연환산 매출이 사실상 정체여서 신모델 성과에 대한 압박이 커졌다.",
-      "region": "미국",
-      "score": 7,
-      "tier": "주목",
-      "title": "오픈AI, 2027년 상반기 상장 목표(BI)…WSJ \"4분기 기업 매출 목표 42% 미달\""
-    },
-    {
-      "category": "LLM",
-      "id": "2026-12-13-12",
-      "links": [
-        {
-          "name": "ZDNet Korea",
-          "url": "https://zdnet.co.kr/view/?no=20261211172924"
-        }
-      ],
-      "one_line": "LG AI연구원 K-엑사원 2.5가 업무 자동화·에이전트 평가에서 딥시크 V4.1 플래시와 비슷하거나 앞섰다는 자체 결과 등, 에이전트 수요가 싼 모델 쪽으로 옮겨가며 국산 모델에 기회가 생긴다는 분석이다.",
-      "region": "한국",
-      "score": 7,
-      "tier": "주목",
-      "title": "\"에이전트 시대엔 저비용·고효율\"…독파모 3사, 국산 모델 성능·연산 효율 개선 경쟁"
-    },
-    {
-      "category": "피지컬AI",
-      "id": "2026-12-13-13",
-      "links": [
-        {
-          "name": "Crypto Briefing",
-          "url": "https://cryptobriefing.com/tesla-ai5-chip-optimus-tsmc"
-        },
-        {
-          "name": "Nasdaq",
-          "url": "https://nasdaq.com/articles/elon-musk-saving-teslas-best-chip-optimus-heres-supplier-wins"
-        }
-      ],
-      "one_line": "AI5를 휴머노이드 로봇에 우선 배정하고 2027년 4월 대량 생산을 목표로 하며, 옵티머스는 소량 생산에 들어갔다고 밝혔다.",
-      "region": "미국",
-      "score": 7,
-      "tier": "주목",
-      "title": "머스크 \"테슬라 차세대 AI5 칩은 옵티머스에 먼저\"…차량은 당분간 AI4 유지"
-    },
-    {
-      "category": "상용 LLM",
-      "id": "2026-12-13-14",
-      "links": [
-        {
-          "name": "Unite.AI",
-          "url": "https://www.unite.ai/cerebras-starts-limited-cloud-preview-for-inkling-2-small/"
-        },
-        {
-          "name": "AI Weekly",
-          "url": "https://aiweekly.co/ai-news-today"
-        }
-      ],
-      "one_line": "무료 체험을 포함한 제한 공개로, 저지연 추론이 필요한 에이전트·실시간 번역형 서비스의 선택지가 늘었다.",
-      "region": "미국",
-      "score": 6,
-      "tier": "주목",
-      "title": "세레브라스, 'Inkling 2 Small'을 초당 2천 토큰으로 서비스…제한적 클라우드 프리뷰"
-    },
-    {
-      "category": "연구 논문",
-      "id": "2026-12-13-15",
+      "id": "2026-12-14-07",
       "links": [
         {
           "name": "arXiv",
-          "url": "https://arxiv.org/abs/2612.17284"
+          "url": "https://arxiv.org/abs/2612.17172"
+        },
+        {
+          "name": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers"
+        }
+      ],
+      "one_line": "명시적 추론 대신 코드 줄마다 의미 주석을 붙이는 방식으로 동급 추론 에이전트보다 토큰을 18~45배 덜 쓰고 턴당 약 1초로 동작하며, 처음 보는 양팔 로봇에서도 실시간 제로샷 실행을 보였다.",
+      "paper_year": 2026,
+      "region": "글로벌",
+      "score": 8,
+      "tier": "주목",
+      "title": "[논문] 코드로 로봇을 조작하는 27B 오픈 에이전트 'PyRUA-Coder 1.0'…RoboTwin 2.0 성공률 57.1%"
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2026-12-14-08",
+      "links": [
+        {
+          "name": "Interesting Engineering",
+          "url": "https://interestingengineering.com/ai-robotics/wandercraft-calvin-humanoid-robot-video"
+        },
+        {
+          "name": "Humanoids Daily",
+          "url": "https://www.humanoidsdaily.com/news/wandercraft-calvin-two-hour-endurance-run-2000-kg"
+        },
+        {
+          "name": "Origin of Bots",
+          "url": "https://www.originofbots.com/news/calvin-40-hauls-2000-kg-in-two-hours-wandercraft-says"
+        }
+      ],
+      "one_line": "화물 상자를 카트에서 컨베이어로 옮기는 작업을 120분간 센티미터 이하 정확도로 반복했으며, 르노는 18개월간 350대 도입 계획을 밝힌 상태다.",
+      "region": "유럽",
+      "score": 8,
+      "tier": "주목",
+      "title": "반더크래프트 휴머노이드 'Calvin-40', 2시간 연속 작업으로 2톤 운반…실패 0회 영상 공개"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-14-09",
+      "links": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/hitachi-sakana-ai-alliance-cyber-defence-sovereign-ai"
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/hitachi-forms-physical-ai-cyber-defense-alliance-with-sakana-ai/"
+        },
+        {
+          "name": "Hitachi",
+          "url": "https://www.hitachi.com/en/press/articles/2026/12/1211a/"
+        }
+      ],
+      "one_line": "사카나의 보안 플랫폼 Fugu Cyber와 히타치의 운영기술 지식을 묶어 AI가 수정안까지 만들되 적용은 사람이 승인하는 구조이며, 소형 Sawara 모델은 2027년 봄 공개 예정이다.",
+      "region": "일본",
+      "score": 8,
+      "tier": "주목",
+      "title": "히타치·사카나AI 전략 제휴…철도·에너지 설비 취약점을 AI가 찾고 고치는 방어 체계, 국산 모델 'Sawara'도 공동 추진"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-14-10",
+      "links": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/a-routine-baidu-bug-report-just-exposed-its-hidden-stash-of-6144-nvidia-b300-gpus-scrubbed-within-3-minutes-but-still-caught/"
         },
         {
           "name": "AI Weekly",
           "url": "https://aiweekly.co/ai-news-today"
         }
       ],
-      "one_line": "영상이 정방향인지 역방향인지 맞히는 평가에서 일부 모델이 영상 내용 대신 압축 코덱이 남긴 흔적을 단서로 쓴다는 분석으로, 벤치마크 설계 재점검이 필요하다는 주장이다.",
-      "paper_year": 2026,
+      "one_line": "패들패들 이슈에서 'ERNIE-5.5-Omni-Flash' 학습 중 768노드 클러스터가 언급됐다는 분석으로, 노드당 8장 가정에 기반한 추정이며 실제 소유·위치는 확인되지 않았다.",
+      "region": "중국",
+      "score": 7,
+      "tier": "주목",
+      "title": "바이두 깃허브 버그 리포트에 B300급 GPU 6,144개 클러스터 흔적…3분 만에 삭제"
+    },
+    {
+      "category": "LLM",
+      "id": "2026-12-14-11",
+      "links": [
+        {
+          "name": "Matrix News",
+          "url": "https://web.matrixnews.in/news/xlbrpnvhmb57i/china-telecom-team-open-sources-compiler-for-ai-agent-skills"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today"
+        }
+      ],
+      "one_line": "에이전트가 읽는 스킬 문서를 압축된 형태로 바꿔 컨텍스트 비용을 줄이려는 도구로, 스킬 기반 에이전트 운영 비용 절감 시도가 중국에서도 나오고 있다.",
+      "region": "중국",
+      "score": 7,
+      "tier": "주목",
+      "title": "차이나텔레콤 연구팀, 에이전트 스킬 파일을 토큰 효율적으로 다시 쓰는 컴파일러 오픈소스 공개"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-14-12",
+      "links": [
+        {
+          "name": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today"
+        }
+      ],
+      "one_line": "이미지 여러 장을 보고 결정을 내리는 용도의 모델로, 자체 벤치마크 12개 중 9개에서 선두라고 밝혔으나 외부 검증은 아직 없다.",
+      "region": "미국",
+      "score": 7,
+      "tier": "주목",
+      "title": "클라우드플레어, 57B 오픈 가중치 판단 모델 'Clef 2'를 Workers AI에 공개(Apache 2.0)"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-14-13",
+      "links": [
+        {
+          "name": "WSJ",
+          "url": "https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today"
+        }
+      ],
+      "one_line": "지방 AI 육성 성과에 대한 최고지도부의 불만이 인사로 이어졌다는 보도로, 중국에서 AI 성과가 지방 관료 평가의 핵심 지표가 됐음을 보여준다.",
+      "region": "중국",
+      "score": 6,
+      "tier": "주목",
+      "title": "WSJ \"시진핑의 상하이 당서기 숙청 배경에 AI 정책 갈등\""
+    },
+    {
+      "category": "기타",
+      "id": "2026-12-14-14",
+      "links": [
+        {
+          "name": "Slashdot",
+          "url": "https://games.slashdot.org/story/26/12/12/2127227/ai-powered-cyberattacks-can-be-disrupted-with-tetris-pong-and-nethack"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today"
+        }
+      ],
+      "one_line": "공격 에이전트가 게임에 주의를 빼앗기도록 유도하는 방어 기법으로, 에이전트의 목표 집착을 역이용하는 새로운 방어 아이디어로 주목받았다.",
+      "region": "미국",
+      "score": 6,
+      "tier": "주목",
+      "title": "AWS 허니팟에 테트리스·넷핵 같은 게임 미끼를 심자 AI 공격 에이전트 과제 완료율 21% 하락(Tracebit)"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-14-15",
+      "links": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/11/ai-agents-ey-survey-near-misses-controls/"
+        }
+      ],
+      "one_line": "에이전트를 운영 중인 기업 대부분이 의도치 않은 행동을 겪었지만 통제 장치를 갖춘 곳은 극소수라는 결과로, 에이전트 권한 관리가 실무 과제로 떠올랐다.",
       "region": "글로벌",
       "score": 6,
       "tier": "주목",
-      "title": "[논문] 영상 모델의 '시간 방향' 이해, 실제로는 코덱 압축 흔적에 기댄 것일 수 있다"
+      "title": "EY 조사 \"AI 에이전트 도입 기업 99%가 아차사고 경험, 제대로 된 감독 체계는 6%뿐\""
     }
   ],
   "sources_checked": [
     "AI Weekly",
-    "TechCrunch AI(검색)",
-    "Anthropic 뉴스(검색)",
-    "OpenAI(검색)",
-    "Google AI Studio 변경 로그",
+    "TechCrunch AI",
+    "OpenAI(GitHub openai/math·검색)",
+    "Anthropic(검색)",
+    "Google(검색)",
     "Hugging Face Papers",
-    "arXiv(경유)",
+    "arXiv",
     "AI타임스",
     "ZDNet Korea",
     "전자신문",
+    "중앙일보",
+    "MTN",
     "서울경제",
-    "36Kr·量子位",
+    "36Kr(검색)",
+    "Wccftech",
     "The Decoder",
     "ITmedia AI+(검색)",
-    "Bloomberg(헤드라인)",
+    "The Next Web",
+    "Forbes Australia",
     "Fortune",
-    "Politico",
-    "캘리포니아 주지사실",
-    "Swiss Re",
-    "AI Daily Digest",
-    "BitDigest"
+    "WSJ",
+    "AIBriefs",
+    "Rio Rundown"
   ],
   "top": [
     {
-      "category": "정책·규제",
-      "id": "2026-12-13-01",
+      "category": "연구 논문",
+      "id": "2026-12-14-01",
       "links": [
         {
-          "name": "캘리포니아 주지사실",
-          "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
         },
         {
-          "name": "IVN",
-          "url": "https://ivn.us/gavin-newsom-california-ai-shutdown-executive-order/"
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/OpenAI-claims-an-AI-proof-of-the-abc-conjecture-What-is-verified.1476883.0.html"
         },
         {
-          "name": "CASRAI",
-          "url": "https://casrai.org/news/newsom-ai-executive-order-emergency-shutoff-self-improvement-metrics-2026"
+          "name": "MIT 서덜랜드 검증 페이지",
+          "url": "https://math.mit.edu/~drew/erh/"
         }
       ],
+      "paper_year": 2026,
       "region": "미국",
       "score": 11,
       "scores": {
@@ -251,64 +253,29 @@
         "trust": 2
       },
       "summary": [
-        "뉴섬 주지사가 11일(현지시간) 주 정부 기관에 프런티어 AI 긴급 차단 지침, AI 자기개선(RSI) 관련 공개 지표, 독립 감독 체계를 미리 준비하라는 행정명령에 서명했다.",
-        "주 기술부에는 72시간 안에 AI·양자 공격에 약한 암호를 더 강한 방식으로 바꾸기 시작하라고 지시해, 최근 공개된 'AI가 찾은 암호 약점' 논란에 직접 대응했다.",
-        "명령 자체가 민간 연구소를 강제하거나 차단 권한을 새로 주지는 않으며, 이번 주 발의된 주 의회 AI 안전 법안이 통과되면 바로 집행할 수 있도록 기반을 깔아 두는 성격이다."
+        "오픈AI가 12일(현지시간) 공개 수학 저장소에 내부 미공개 모델이 작성한 원고 12편을 추가했고, 여기엔 약 150쪽 분량의 확장 리만 가설 증명과 명시적 상한을 붙인 abc 추측 증명이 포함됐다.",
+        "MIT 수학자 앤드루 서덜랜드가 네트워크를 차단한 환경에서 Lean 증명 파일을 독립적으로 다시 빌드한 결과 확장 리만 가설과 여러 abc 버전이 검사를 통과했고, 보조 정리 차이로 한 건은 비교 검사에서 걸렸다.",
+        "다만 Lean 검사는 '형식화된 명제'만 보증할 뿐 원고의 주장과 일치하는지는 별개 문제이며, 사람 전문가의 동료 검토는 아직 이뤄지지 않았다."
       ],
       "tier": "핵심",
-      "title": "뉴섬 캘리포니아 주지사, 행정명령 N-16-26 서명…AI 긴급 차단·자기개선(RSI) 상한·암호 교체 준비 지시",
-      "why": "미국 최대 AI 산업 주가 '모델 강제 종료'와 '재귀적 자기개선 상한'을 법제화하는 단계에 들어서, 프런티어 모델 공급사의 출시·운영 조건이 주 단위로 바뀔 수 있다."
-    },
-    {
-      "category": "산업·투자",
-      "id": "2026-12-13-02",
-      "links": [
-        {
-          "name": "ZDNet Korea",
-          "url": "https://zdnet.co.kr/view/?no=20261212224222"
-        },
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations"
-        },
-        {
-          "name": "AI Weekly",
-          "url": "https://aiweekly.co/ai-news-today"
-        }
-      ],
-      "region": "중국",
-      "score": 10,
-      "scores": {
-        "coverage": 2,
-        "impact": 2,
-        "novelty": 2,
-        "relevance": 2,
-        "trust": 2
-      },
-      "summary": [
-        "에릭 쉬 화웨이 순환회장이 핵심 공급사 콘퍼런스에서 올해 어센드 AI 제품 출하량이 시장 예상을 웃돌아 100만 개를 넘었다고 밝혔다(블룸버그 12일 보도).",
-        "앞으로 5년간 어센드 관련 매출이 10배 늘 것으로 내다봤고, 회사 전체 연매출도 사상 처음 1조 위안(약 198조 원)을 넘길 것으로 전망했다.",
-        "공급사들에 공급망 역량 확보와 부품 국산화를 주문해, 미국 수출 통제 속 중국 AI 연산 자립이 물량 단계로 넘어갔음을 보여줬다."
-      ],
-      "tier": "핵심",
-      "title": "화웨이, 올해 AI칩 '어센드' 출하 100만 개 돌파…연매출 첫 1조 위안 전망",
-      "why": "엔비디아 대체 칩이 연 100만 개 규모로 풀리면서 중국 오픈 모델의 학습·추론 비용과 공급 속도가 더 빨라지고, 미·중 칩 규제 논의에도 영향을 준다."
+      "title": "[논문] 오픈AI, 미공개 내부 모델이 쓴 수학 원고 12편 공개…abc 추측·샤누엘 추측·확장 리만 가설 증명 주장",
+      "why": "프런티어 모델이 수십 년 묵은 정수론 난제의 기계 검증 가능한 증명을 내놓는 단계에 들어서, 연구 자동화 속도와 '검증 방식' 논쟁이 동시에 커지고 있다."
     },
     {
       "category": "상용 LLM",
-      "id": "2026-12-13-03",
+      "id": "2026-12-14-02",
       "links": [
         {
-          "name": "전자신문",
-          "url": "https://www.etnews.com/20261211000326"
+          "name": "중앙일보(미주)",
+          "url": "https://www.koreadaily.com/article/20261209024525055"
         },
         {
-          "name": "서울경제",
-          "url": "https://www.sedaily.com/article/20125693"
+          "name": "MTN",
+          "url": "https://news.mtn.co.kr/article/2026120209471939755"
         },
         {
-          "name": "인사이트",
-          "url": "https://www.insight.co.kr/news/585869"
+          "name": "ZDNet Korea",
+          "url": "https://zdnet.co.kr/view/?no=20261212212202"
         }
       ],
       "region": "한국",
@@ -316,37 +283,37 @@
       "scores": {
         "coverage": 2,
         "impact": 2,
-        "novelty": 2,
+        "novelty": 1,
         "relevance": 3,
-        "trust": 1
+        "trust": 2
       },
       "summary": [
-        "네이버가 개인형 AI 에이전트 서비스명을 '버드'로 정하고 사내 막바지 테스트 중이며, 이르면 다음 주(16일 유력), 늦어도 연내 별도 앱으로 내놓는다.",
-        "쇼핑·플레이스·지도·예약·페이를 자체 API로 직접 연결하고, 연동되지 않은 외부 사이트는 격리된 브라우저에서 AI가 대신 조작하는 방식(CUA)도 넣는다.",
-        "국내에서 먼저 자리 잡은 '피클', 10일 출시된 메타 '뮤즈', 오픈AI '닷츠', 앤트로픽 '클로드 듀엣' 등과 한 주 사이에 정면 경쟁하게 됐다."
+        "과기정통부가 14일 오후 서울 광진구에서 '모두의 AI' 공개 행사를 열고 SKT·KT·카카오 3개 컨소시엄이 국산 AI 모델 기반 서비스를 처음 선보인 뒤 15일 정식 출시한다.",
+        "SKT 에이닷올은 전화·문자로도 쓸 수 있고, 카카오 톡톡박사는 카카오톡 안에서 신청·예약·결제까지 처리하며, KT 이음큐브는 부동산·쇼핑 등 생활 영역을 TV에서도 지원한다.",
+        "메타 뮤즈, 앤트로픽 클로드 듀엣, 네이버 버드(예고) 등과 같은 주에 맞붙게 되며, 코레일 KTX 예매 연동은 출시 시점 목표로 추진 중이다."
       ],
       "tier": "핵심",
-      "title": "네이버 개인 AI 에이전트 이름 '버드' 확정…이르면 16일 독립 앱 출시",
-      "why": "국내 최대 검색·커머스 플랫폼이 '대신 결제·예약하는' 에이전트로 전환하면 한국어 서비스의 사용자 접점과 에이전트 평가 기준이 크게 바뀐다."
+      "title": "전국민 무료 AI '모두의 AI' 오늘(14일) 첫 공개, 15일 정식 출시…SKT '에이닷올'·카카오 '톡톡박사'·KT '이음큐브'",
+      "why": "정부가 국산 모델 사용을 전제로 전 국민 대상 에이전트형 서비스를 띄우는 것이어서, 한국어 서비스 품질 기준과 국내 LLM 수요가 한꺼번에 시험대에 오른다."
     },
     {
       "category": "정책·규제",
-      "id": "2026-12-13-04",
+      "id": "2026-12-14-03",
       "links": [
         {
-          "name": "Fox Baltimore",
-          "url": "https://foxbaltimore.com/news/nation-world/cyberattacks-hit-at-least-17-state-unemployment-systems-forcing-portals-offline"
+          "name": "Forbes Australia",
+          "url": "https://www.forbes.com.au/news/innovation/albanese-cyberattacks-openai-anthropic-google-ceos/"
         },
         {
-          "name": "KESQ(CNN)",
-          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2026/12/11/chinese-speaking-hackers-used-ai-to-breach-80-different-us-government-websites-in-hours-researchers-say/"
+          "name": "The Edge Malaysia",
+          "url": "https://theedgemalaysia.com/node/829347"
         },
         {
-          "name": "AI Weekly",
-          "url": "https://aiweekly.co/ai-news-today"
+          "name": "Insurance Journal",
+          "url": "https://www.insurancejournal.com/news/international/2026/12/11/895518.htm"
         }
       ],
-      "region": "미국",
+      "region": "글로벌",
       "score": 10,
       "scores": {
         "coverage": 2,
@@ -356,44 +323,75 @@
         "trust": 2
       },
       "summary": [
-        "엿새 사이 최소 17개 주 실업보험 시스템이 정부 당국자가 'AI 주도'라고 표현한 공격을 받았고, 메릴랜드는 BEACON 시스템을 내리고 비상사태를 선포했다.",
-        "연방 사이버 당국은 대형언어모델로 침투 단계를 자동화하는 '에이전트형 공격 프레임워크'가 공격 속도와 규모를 키우고 있다고 경고했다.",
-        "같은 시기 보안 연구진은 중국어권 해커가 AI 도구로 몇 시간 만에 미국 연방·주·시 정부 웹사이트 80곳을 뚫었다고 공개했다."
+        "울워스·NAB·호주우정·웨스파머스 등이 잇달아 공격받자 앨버니지 총리는 이번 주 플로리다 G20 정상회의 계기에 다리오 아모데이, 샘 올트먼, 순다르 피차이를 만나겠다고 밝혔다.",
+        "그는 AI 발전이 공격 급증의 원인 중 하나라며 기업들에 문제를 키우지 말 것을 요구할 계획이고, 재계는 미공개 프런티어 모델을 미리 받아 방어력을 시험하게 해 달라고 요청했다.",
+        "호주 정부는 프런티어 연구소의 보안 사고 보고 의무 등을 담은 국가 AI 기준을 2027년 초 입법하겠다는 방침도 재확인했다."
       ],
       "tier": "핵심",
-      "title": "미국 17개 주 실업보험 시스템 'AI 기반' 공격…메릴랜드는 비상사태 선포, 중국어권 해커는 AI로 정부 사이트 80곳 침투",
-      "why": "AI 에이전트가 공격 쪽에서 실제 공공 서비스를 멈추게 한 사례가 쌓이면서, 에이전트 권한 통제와 보안 규제 논의가 서비스 운영자 전반으로 번진다."
+      "title": "앨버니지 호주 총리, G20 계기로 앤트로픽·오픈AI·구글 CEO와 'AI발 사이버 공격' 담판",
+      "why": "국가 정상이 모델 공급사 CEO를 직접 불러 사고 책임과 사전 접근을 요구하는 흐름이 굳어지면, 프런티어 모델 출시·접근 정책이 국가별 협상 대상이 된다."
     },
     {
       "category": "정책·규제",
-      "id": "2026-12-13-05",
+      "id": "2026-12-14-04",
       "links": [
         {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218377"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
         },
         {
-          "name": "AI Daily Digest",
-          "url": "https://github.com/diclogic/ai-daily-digest/issues/241"
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today"
         }
       ],
-      "region": "중국",
+      "region": "미국",
       "score": 9,
       "scores": {
-        "coverage": 2,
+        "coverage": 1,
         "impact": 2,
-        "novelty": 1,
-        "relevance": 3,
+        "novelty": 2,
+        "relevance": 2,
+        "trust": 2
+      },
+      "summary": [
+        "앤트로픽 출신 개빈 와인버그와 오픈AI 출신 재스민 왕 등이 Encode에 합류해 전 직장을 포함한 프런티어 연구소를 법으로 묶자는 활동에 나섰다(TechCrunch 12일).",
+        "이들은 프런티어 R&D 연산을 제한하고 모델 가중치가 바뀐 뒤 일정 기간 차세대 개발에 쓰지 못하게 하는 캘리포니아 SB 27, 주 정부 지정 평가자와 긴급 중단 권한을 담은 AB 1, 뉴욕 RAISE법 2.0을 지지한다.",
+        "기사는 앤트로픽 R&D에서 클로드가 주도하는 비중이 2월 약 1%에서 8월 약 26%로 늘었다는 내부 증언을 근거로, AI가 AI를 개발하는 속도에 제동 장치가 필요하다는 주장을 전했다."
+      ],
+      "tier": "핵심",
+      "title": "오픈AI·앤트로픽 전직 안전팀, 시민단체 Encode 합류…'연산 상한·재귀적 자기개선 대기기간' 입법 로비",
+      "why": "뉴섬 행정명령에 이어 내부자 출신들이 구체 법안을 밀면서, 재귀적 자기개선 상한이 미국 주 단위 규제의 핵심 쟁점으로 자리 잡고 있다."
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-14-05",
+      "links": [
+        {
+          "name": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/business/2026/12/13/samsung-bets-on-npus-invests-200-million-in-rebellions"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today"
+        }
+      ],
+      "region": "한국",
+      "score": 8,
+      "scores": {
+        "coverage": 1,
+        "impact": 2,
+        "novelty": 2,
+        "relevance": 2,
         "trust": 1
       },
       "summary": [
-        "9일 발의된 TRACE법은 상무부 기준을 넘는 중국 등 우려국 개발 모델을 허깅페이스·깃허브에서 내려받거나 배포할 때 신원 확인을 의무화하는 내용이다.",
-        "미니맥스 오픈소스 책임자는 실효성이 없다며 미니맥스·알리바바·싱킹머신스랩 등의 오픈 웨이트 모델 11종 토렌트 정보를 올렸고, 중국 외교부도 '안보 개념 확대'를 비판했다.",
-        "현 의회 임기가 1월 3일 끝나 통과 여부는 불투명하지만, 알리바바 모델스코프 같은 대체 유통 경로가 반사이익을 볼 수 있다는 전망이 나온다."
+        "서울경제는 13일 삼성전자가 국내 NPU 설계사 리벨리온에 약 2억 달러 규모 지분 투자를 결정했다고 보도했으며, 회사 공식 발표나 공시는 아직 없다.",
+        "보도는 NPU를 차세대 성장축으로 삼아 국산 AI 칩 생태계를 키우려는 전략으로 해석했고, 삼성 파운드리·HBM 수요 확대와 글로벌 AI 인프라 협력 효과를 거론했다.",
+        "리벨리온은 SK 계열이 최대 주주이고 올해 국민성장펀드 등에서 6천억 원 규모 투자를 받은 바 있어, 국내 AI 칩 지분 구도 변화가 관심사다."
       ],
-      "tier": "핵심",
-      "title": "미 하원 'TRACE법'(중국산 AI 모델 다운로드 실명제)에 중국 업계 반발…미니맥스 책임자, 모델 11종 토렌트 공개",
-      "why": "오픈 모델을 내려받아 쓰는 사내 파이프라인이라면 모델 출처별 접근 절차가 바뀔 수 있어, 중국계 오픈 모델 의존도를 점검할 필요가 있다."
+      "tier": "주목",
+      "title": "삼성전자, AI 반도체 리벨리온에 약 2억 달러(약 2655억 원) 투자 추진 보도",
+      "why": "추론 수요가 커지는 가운데 국내 대기업이 엔비디아 대안 NPU에 직접 베팅하면, 국산 모델·서비스의 추론 인프라 선택지와 비용 구조에 영향을 준다."
     }
   ]
 }
