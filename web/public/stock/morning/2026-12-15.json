@@ -1,0 +1,168 @@
+{
+  "type": "morning",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T06:40:00+09:00",
+  "analysis": {
+    "kospi_prediction": "하락",
+    "kospi_change_range": "-0.8~-1.8%",
+    "kospi_confidence": "보통",
+    "kospi_reason": "美 반도체지수 3%·하이닉스 ADR 3.7% 급락, 자사주 매입 종료로 수급 공백 우려",
+    "us_market_summary": "사이버 우려·기술주 약세에 3대 지수 1%대 하락, SOX -3.1%",
+    "kospi_news_summary": "美 반도체 급락과 하이닉스 자사주 매입 종료로 코스피 반락 압력",
+    "kospi_news": [
+      {
+        "summary": "美 반도체지수 3.1% 급락, 나스닥 1.2% 하락 마감",
+        "source": "서울신문",
+        "url": "https://www.seoul.co.kr/news/economy/2026/12/15/20261215500005"
+      },
+      {
+        "summary": "금융망 사이버공격 우려로 美 은행·대형 기술주 동반 약세",
+        "source": "블록미디어",
+        "url": "https://www.blockmedia.co.kr/archives/1179018"
+      },
+      {
+        "summary": "연준 인사 내년 추가 인상 전망에 금리 부담 재부각",
+        "source": "블록미디어",
+        "url": "https://www.blockmedia.co.kr/archives/1179018"
+      },
+      {
+        "summary": "하이닉스 자사주 매입 15일께 종료, 코스피 수급 공백 우려",
+        "source": "뉴데일리",
+        "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450249.html"
+      },
+      {
+        "summary": "원/달러 5.4원 내린 1,322.3원 마감, 유가 하락 영향",
+        "source": "베타뉴스",
+        "url": "https://www.betanews.net/article/view/beta202612140175"
+      }
+    ],
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "prediction": "하락",
+        "reason": "美 반도체 급락과 외국인 7거래일 순매도 지속 부담",
+        "factors": [
+          {
+            "summary": "엔비디아·마이크론 등 美 반도체주 일제히 약세",
+            "impact": "악재",
+            "url": "https://www.seoul.co.kr/news/economy/2026/12/15/20261215500005"
+          },
+          {
+            "summary": "내년 메모리 공급 과잉 우려 제기, 연고점 대비 반토막",
+            "impact": "악재",
+            "url": "https://www.segye.com/newsView/20261215501244"
+          },
+          {
+            "summary": "美 D램 담합 소송 각하 신청 기각, 1월 첫 회의",
+            "impact": "악재",
+            "url": "https://www.segye.com/newsView/20261215501244"
+          }
+        ]
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "prediction": "하락",
+        "reason": "ADR 3.7% 급락에 자사주 매입 종료로 수급 버팀목 약화",
+        "factors": [
+          {
+            "summary": "하이닉스 ADR 3.66% 하락, 美 반도체지수 3%대 급락",
+            "impact": "악재",
+            "url": "https://www.seoul.co.kr/news/economy/2026/12/15/20261215500005"
+          },
+          {
+            "summary": "17조원대 자사주 매입 15일께 마무리, 매수 공백 우려",
+            "impact": "악재",
+            "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450249.html"
+          },
+          {
+            "summary": "마이크론 실적 발표 앞두고 변동성 확대 가능성",
+            "impact": "중립",
+            "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450249.html"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_data": {
+    "news_window": {
+      "from": "2026-12-14T07:00:00+09:00",
+      "to": "2026-12-15T07:00:00+09:00"
+    },
+    "us_market": {
+      "sp500": {
+        "price": 6984.58,
+        "changePct": -1.15
+      },
+      "nasdaq": {
+        "price": 23308.75,
+        "changePct": -1.18
+      },
+      "dow": {
+        "price": 48499.55,
+        "changePct": -1.01
+      },
+      "sox": {
+        "price": 8886.08,
+        "changePct": -3.07
+      },
+      "usdkrw": {
+        "price": 1322.3,
+        "changePct": -0.41
+      }
+    },
+    "kospi_prev": {
+      "price": 5131.24,
+      "changePct": 1.32
+    },
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "price": 175500,
+        "changePct": -0.23
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "price": 1191000,
+        "changePct": 2.23
+      }
+    ],
+    "sources": [
+      {
+        "name": "서울신문 美 증시 마감(지수·SOX·종목)",
+        "url": "https://www.seoul.co.kr/news/economy/2026/12/15/20261215500005"
+      },
+      {
+        "name": "블록미디어 뉴욕증시 마감(하락 원인)",
+        "url": "https://www.blockmedia.co.kr/archives/1179018"
+      },
+      {
+        "name": "베타뉴스 원/달러 마감(1,322.3원, 5.4원↓)",
+        "url": "https://www.betanews.net/article/view/beta202612140175"
+      },
+      {
+        "name": "서울신문 코스피 마감시황(5131.24)",
+        "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/14/20261214500235"
+      },
+      {
+        "name": "아주경제 마감시황(코스피 등락률)",
+        "url": "https://www.ajunews.com/view/20261214154908451"
+      },
+      {
+        "name": "글로벌이코노믹 마감(종목 종가)",
+        "url": "https://www.g-enews.com/article/Economy/2026/12/202612141545427890923c501012_1"
+      },
+      {
+        "name": "뉴데일리 SK하이닉스 자사주 매입 종료",
+        "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450249.html"
+      },
+      {
+        "name": "세계일보 삼성전자 전망·리스크",
+        "url": "https://www.segye.com/newsView/20261215501244"
+      }
+    ]
+  }
+}
