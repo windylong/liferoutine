@@ -169,90 +169,86 @@
   },
   "afternoon": {
     "type": "afternoon",
-    "date": "2026-12-15",
-    "generated_at": "2026-12-15T15:57:00+09:00",
+    "date": "2026-12-16",
+    "generated_at": "2026-12-16T15:57:37+09:00",
     "analysis": {
       "kospi_predicted": "하락",
-      "kospi_actual": "하락",
-      "kospi_change_text": "▼2.36%",
-      "kospi_match": "적중",
-      "kospi_miss_reason": "美 기술주 약세·자사주 공백 우려로 방향 적중. 오라클 현금흐름 부담, 은행주 급락, 환율 급등에 낙폭은 예상보다 큼",
+      "kospi_actual": "상승",
+      "kospi_change_text": "▲0.59%",
+      "kospi_match": "빗나감",
+      "kospi_miss_reason": "장중 2.9%대 급락까지는 맞았으나 저가 매수, 기관 순매수 전환, 기타법인 매수로 뒤집힌 점을 과소평가",
       "watchlist_accuracy": [
         {
           "code": "005930",
           "name": "삼성전자",
           "predicted": "하락",
-          "actual": "하락",
-          "change_text": "▼2.17%",
-          "match": "적중",
-          "reason": "외국인 매도와 AI 투자 부담 우려에 약세, 장중 17만원 하회"
+          "actual": "상승",
+          "change_text": "▲1.34%",
+          "match": "빗나감",
+          "reason": "장중 16만6천원대까지 밀린 뒤 저가 매수, 기관 매수 전환에 반등"
         },
         {
           "code": "000660",
           "name": "SK하이닉스",
           "predicted": "하락",
-          "actual": "하락",
-          "change_text": "▼3.02%",
-          "match": "적중",
-          "reason": "자사주 매입 종료 우려에 장중 6%대 급락 후 낙폭 축소"
+          "actual": "상승",
+          "change_text": "▲1.82%",
+          "match": "빗나감",
+          "reason": "ADR 급락은 초반에만 반영, 자사주 매입 수급과 저가 매수가 우세"
         }
       ],
-      "overall_accuracy": "3/3",
-      "accuracy": "적중",
-      "market_analysis": "외국인 2.8조 순매도에 코스피 장중 4,900 붕괴 뒤 저가 매수로 5,010 마감. 금융·제약 급락, 코스닥은 로봇주 강세로 0.86% 반등",
-      "lessons": "외국인 연속 매도에 美 급락이 겹치면 하락 범위를 넓게 잡고 은행주·환율 변수도 반영"
+      "overall_accuracy": "0/3",
+      "accuracy": "빗나감",
+      "market_analysis": "외국인 9,413억 순매도(9일째)에도 기관 2,156억 순매수와 반도체 대형주 반등으로 5,000선 회복. 코스닥은 로봇·바이오 약세로 1.08% 하락",
+      "lessons": "이틀 급락 뒤엔 낙폭과대 반등 가능성을 반영하고, 남은 자사주 매입 수급의 완충력을 더 크게 볼 것"
     },
     "raw_data": {
       "kospi": {
-        "price": 5010.04,
-        "changePct": -2.36
+        "price": 5039.69,
+        "changePct": 0.59
       },
       "kosdaq": {
-        "price": 740.52,
-        "changePct": 0.86
+        "price": 732.52,
+        "changePct": -1.08
       },
       "watchlist": [
         {
           "code": "005930",
           "name": "삼성전자",
-          "price": 171700,
-          "changePct": -2.17
+          "price": 174000,
+          "changePct": 1.34
         },
         {
           "code": "000660",
           "name": "SK하이닉스",
-          "price": 1155000,
-          "changePct": -3.02
+          "price": 1176000,
+          "changePct": 1.82
         }
       ],
       "sources": [
         {
-          "name": "글로벌이코노믹 마감(코스피·종목 종가·수급)",
-          "url": "https://www.g-enews.com/article/Economy/2026/12/202612151539353554923c501012_1"
+          "name": "블록미디어 마감시황(지수·종목 종가·수급·환율)",
+          "url": "https://www.blockmedia.co.kr/archives/1179830"
         },
         {
-          "name": "아시아경제 마감(코스피·코스닥 종가·업종)",
-          "url": "https://view.asiae.co.kr/article/2026121515433880620"
+          "name": "서울경제 마감(종목 종가·장중 저가·반등 원인)",
+          "url": "https://m.sedaily.com/article/20127482"
         },
         {
-          "name": "이투데이 종목 종가·장중 저가·하락 원인",
-          "url": "https://etoday.co.kr/news/view/2661215"
+          "name": "아시아경제 마감(지수·업종·수급)",
+          "url": "https://view.asiae.co.kr/article/2026121615475930670"
         },
         {
-          "name": "블록미디어 마감시황(오라클·자사주·환율)",
-          "url": "https://www.blockmedia.co.kr/archives/1179239"
+          "name": "서울경제TV 마감(지수)",
+          "url": "https://www.sentv.co.kr/article/view/sentv202612160176"
         },
         {
-          "name": "아주경제 마감시황(코스닥 로봇주·원인)",
-          "url": "https://www.ajunews.com/view/20261215154034630"
+          "name": "디지털데일리 장중(저점 낙폭·기타법인·나스닥 선물)",
+          "url": "https://www.ddaily.co.kr/page/view/2026121614340187860"
         },
         {
-          "name": "서울파이낸스 은행주 급락 원인",
-          "url": "https://www.seoulfn.com/news/articleView.html?idxno=645830"
-        },
-        {
-          "name": "아시아경제 원/달러 환율(15:30)",
-          "url": "https://view.asiae.co.kr/article/2026121515444987833"
+          "name": "뉴스핌 장중(기관 매수 전환)",
+          "url": "https://www.newspim.com/news/view/20261216000754"
         }
       ]
     }
