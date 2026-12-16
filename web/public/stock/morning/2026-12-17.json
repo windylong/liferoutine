@@ -1,0 +1,176 @@
+{
+  "type": "morning",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T06:27:29+09:00",
+  "analysis": {
+    "kospi_prediction": "상승",
+    "kospi_change_range": "+1.0~2.8%",
+    "kospi_confidence": "높음",
+    "kospi_reason": "SOX 6%·하이닉스 ADR 9% 급등에 반도체 주도 반등 기대, 자사주 공백·고환율은 상단 제약",
+    "us_market_summary": "반도체 급반등에 나스닥 1.5%·SOX 6.0% 상승, 다우도 반등",
+    "kospi_news_summary": "美 반도체 급반등과 미중 칩 협력 기대, 환율 1,350원·외국인 매도는 부담",
+    "kospi_news": [
+      {
+        "summary": "美 3대 지수 반등, 필라델피아 반도체지수 5.99% 급등",
+        "source": "서울신문",
+        "url": "https://www.seoul.co.kr/news/economy/2026/12/17/20261217500004"
+      },
+      {
+        "summary": "미중 정상 반도체 협력 합의, 트럼프 수출 확대 시사",
+        "source": "파이낸셜뉴스",
+        "url": "https://www.fnnews.com/news/202612161330224022"
+      },
+      {
+        "summary": "원/달러 5.6원 오른 1,350.0원, 한 달여 만에 최고",
+        "source": "베타뉴스",
+        "url": "https://www.betanews.net/article/view/beta202612160157"
+      },
+      {
+        "summary": "외국인 9거래일째 순매도, 16일 9,413억원 팔아",
+        "source": "디지털타임스",
+        "url": "https://www.dt.co.kr/article/12100990"
+      },
+      {
+        "summary": "하이닉스 자사주 매입 16일께 종료 전망, 수급 공백 우려",
+        "source": "디지털타임스",
+        "url": "https://www.dt.co.kr/article/12100814"
+      }
+    ],
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "prediction": "상승",
+        "reason": "美 메모리·AI칩주 급등에 동반 반등 기대, 외국인 매도는 부담",
+        "factors": [
+          {
+            "summary": "마이크론 7.9%·AMD 9.3% 급등, 반도체 투자심리 회복",
+            "impact": "호재",
+            "url": "https://www.seoul.co.kr/news/economy/2026/12/17/20261217500004"
+          },
+          {
+            "summary": "애플·마이크론 85억달러 계약, 애플 공급 비중 축소 우려",
+            "impact": "악재",
+            "url": "https://biz.heraldcorp.com/article/10971984"
+          },
+          {
+            "summary": "D램 현물가 7주 연속 하락, 메모리 업황 둔화 경계",
+            "impact": "악재",
+            "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650371.html"
+          }
+        ]
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "prediction": "상승",
+        "reason": "ADR 9%대 급등 반영 기대, 자사주 매입 종료는 상승폭 제약",
+        "factors": [
+          {
+            "summary": "하이닉스 ADR 9.27% 급등, 전날 낙폭 크게 웃도는 반등",
+            "impact": "호재",
+            "url": "https://www.seoul.co.kr/news/economy/2026/12/17/20261217500004"
+          },
+          {
+            "summary": "자사주 매입 16일께 종료 전망, 고정 매수세 소멸 우려",
+            "impact": "악재",
+            "url": "https://www.dt.co.kr/article/12100814"
+          },
+          {
+            "summary": "마이크론 실적 17일 美 장 마감 후 발표, 관망 요인",
+            "impact": "중립",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_data": {
+    "news_window": {
+      "from": "2026-12-16T07:00:00+09:00",
+      "to": "2026-12-17T07:00:00+09:00"
+    },
+    "us_market": {
+      "sp500": {
+        "price": 6974.08,
+        "changePct": 1.17
+      },
+      "nasdaq": {
+        "price": 23448.5,
+        "changePct": 1.48
+      },
+      "dow": {
+        "price": 47916.42,
+        "changePct": 0.43
+      },
+      "sox": {
+        "price": 9369.93,
+        "changePct": 5.99
+      },
+      "usdkrw": {
+        "price": 1350.0,
+        "changePct": 0.42
+      }
+    },
+    "kospi_prev": {
+      "price": 5039.69,
+      "changePct": 0.59
+    },
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "price": 174000,
+        "changePct": 1.34
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "price": 1176000,
+        "changePct": 1.82
+      }
+    ],
+    "sources": [
+      {
+        "name": "서울신문 美 증시 마감(지수·SOX·종목·ADR)",
+        "url": "https://www.seoul.co.kr/news/economy/2026/12/17/20261217500004"
+      },
+      {
+        "name": "Yahoo Finance 美 마감(지수·원인·마이크론 일정)",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"
+      },
+      {
+        "name": "블록미디어 뉴욕증시 마감(원인)",
+        "url": "https://www.blockmedia.co.kr/archives/1180217"
+      },
+      {
+        "name": "베타뉴스 원/달러 15:30 종가(1,350.0원, 5.6원↑)",
+        "url": "https://www.betanews.net/article/view/beta202612160157"
+      },
+      {
+        "name": "디지털타임스 코스피·종목 종가·수급",
+        "url": "https://www.dt.co.kr/article/12100990"
+      },
+      {
+        "name": "파이낸셜뉴스 미중 반도체 협력",
+        "url": "https://www.fnnews.com/news/202612161330224022"
+      },
+      {
+        "name": "디지털타임스 하이닉스 자사주 종료 전망",
+        "url": "https://www.dt.co.kr/article/12100814"
+      },
+      {
+        "name": "헤럴드경제 애플·마이크론 계약 영향",
+        "url": "https://biz.heraldcorp.com/article/10971984"
+      },
+      {
+        "name": "뉴데일리 D램 현물가",
+        "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650371.html"
+      },
+      {
+        "name": "CalendarLabs KRX 2026 휴장일(17일 정상 개장)",
+        "url": "https://www.calendarlabs.com/krx-market-holidays-2026/"
+      }
+    ]
+  }
+}
