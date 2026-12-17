@@ -1,0 +1,641 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T07:53:49+09:00",
+  "headline": "미스트랄이 GPU 한 장으로도 돌릴 수 있는 오픈 모델을 낮은 가격에 내놓고 구글이 다국어 음성 모델을 정식 출시해, 실무에 쓸 선택지가 넓어졌다. 로봇 쪽에서는 아틀라스가 공장 작업을 98% 끝냈지만 속도는 아직 절반이라는 현실적인 성적표가 나왔다.",
+  "others": [
+    {
+      "category": "기타",
+      "id": "2026-12-18-06",
+      "links": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/"
+        },
+        {
+          "name": "Endpoints News",
+          "url": "https://endpoints.news/anthropic-launches-claude-conjectures-ai-made-catalog-of-research-ideas/"
+        }
+      ],
+      "one_line": "클로드 에이전트 수천 개가 두 달간 공개 유전체 자료에서 찾은 후보 중 270건을 먼저 올렸으며, 동료 평가나 실험으로 확정된 것은 아직 없다.",
+      "region": "미국",
+      "score": 9,
+      "tier": "핵심",
+      "title": "앤트로픽, AI가 찾은 생물학 가설 목록 'Claude Conjectures' 공개…검증 연구에 최대 1억 달러 지원"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-18-07",
+      "links": [
+        {
+          "name": "Meta",
+          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/"
+        }
+      ],
+      "one_line": "뮤즈·인스타그램·왓츠앱에서 쓸 수 있고 개발자용 API도 열렸으며, 생성물에는 보이지 않는 워터마크가 들어간다.",
+      "region": "미국",
+      "score": 9,
+      "tier": "핵심",
+      "title": "메타, 소리까지 맞춘 최대 30초 영상 모델 'Muse Video 2'와 'Muse Image 2' 공개"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-18-08",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218554"
+        }
+      ],
+      "one_line": "시에라와 메타가 이끄는 공개 규격으로, 기업이 허용한 작업만 에이전트가 처리하고 비밀번호는 에이전트에 넘어가지 않는 구조다.",
+      "region": "한국",
+      "score": 8,
+      "tier": "주목",
+      "title": "대한항공·LG유플러스·카카오뱅크 등 국내 20여 곳, 개인 AI 에이전트 접속 표준 'POPI' 합류"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-18-09",
+      "links": [
+        {
+          "name": "Claude 변경 기록",
+          "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+        },
+        {
+          "name": "tech-noisy",
+          "url": "https://tech-noisy.com/2026/12/18/ai-daily-news-2026-12-17/"
+        }
+      ],
+      "one_line": "지원 국가의 팀 요금제는 소유자가 미리 끄지 않았다면 자동 활성화되므로, 관리자는 조직 설정의 제품 메뉴에서 상태와 연결된 메일·캘린더 권한을 확인해 두는 편이 좋다.",
+      "region": "글로벌",
+      "score": 8,
+      "tier": "주목",
+      "title": "능동형 비서 '클로드 듀엣', 17일부터 팀 요금제에서 기본으로 켜져"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-18-10",
+      "links": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/donald-trump-lets-amazon-and-microsoft-sign-the-white-house-ai-accord"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/amazon-and-microsoft-cleared-to-join-white-house-ai-pact"
+        }
+      ],
+      "one_line": "9월에 서명한 6개사와 같은 내부 안전팀·독립 감사·이사회 감독을 약속하지만 법적 구속력은 없다.",
+      "region": "미국",
+      "score": 8,
+      "tier": "주목",
+      "title": "아마존·마이크로소프트, 백악관 자율 AI 안전 협약에 합류"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-18-11",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218580"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html"
+        }
+      ],
+      "one_line": "1월 새 의회에서 결의안으로 다룰 10개 원칙으로, 실제 법이 되려면 상원 통과와 대통령 서명이 필요하다.",
+      "region": "미국",
+      "score": 8,
+      "tier": "주목",
+      "title": "미 하원 민주당, 안전성 검사 의무화와 'AI 토큰 수수료'를 담은 AI 권리장전 공개"
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2026-12-18-12",
+      "links": [
+        {
+          "name": "봉황망",
+          "url": "https://tech.ifeng.com/c/8yvRjfz9M7z"
+        },
+        {
+          "name": "북경상보(넷이즈)",
+          "url": "https://www.163.com/dy/article/LEBN54SI0519DFFO.html"
+        }
+      ],
+      "one_line": "사람이 휴대용 집게 장비로 녹화한 동작을 학습해 로봇 3종의 탁상 작업에서 최고 평균 93.3%, 연속 전신 이동 작업에서 63.75% 성공률을 냈다는 자체 평가다.",
+      "region": "중국",
+      "score": 8,
+      "tier": "주목",
+      "title": "중국 자변량로봇, 로봇 시연 없이 사람 동작만으로 새 작업을 가르치는 'XRZero-G1' 공개"
+    },
+    {
+      "category": "기타",
+      "id": "2026-12-18-13",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218578"
+        }
+      ],
+      "one_line": "720p 영상과 소리를 만들면서 글로 지시하면 약 1초 만에 장면이 바뀌어 게임 시안에도 쓸 만하지만, API와 가격은 아직 나오지 않았다.",
+      "region": "중국",
+      "score": 7,
+      "tier": "주목",
+      "title": "알리바바, 3분 넘게 실시간으로 조작하는 월드 모델 'HappyOyster 1.5' 공개"
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2026-12-18-14",
+      "links": [
+        {
+          "name": "글로벌이코노믹",
+          "url": "https://g-enews.com/article/Economy/2026/12/202612171434107739112616b072_1"
+        }
+      ],
+      "one_line": "자체 시스템 '아트리아 AI'를 시험하며 참여 기업들의 차량을 앱 하나로 호출하게 할 계획이다.",
+      "region": "한국",
+      "score": 7,
+      "tier": "주목",
+      "title": "현대차·기아, 광주 자율주행 실증에 아이오닉 5 기반 차량 200대 공급"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-18-15",
+      "links": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today/edition/2026-12-17"
+        }
+      ],
+      "one_line": "어제 전한 4개 주 소송에 제출된 선서 진술이 공개된 것으로, 사실 여부는 앞으로 재판에서 다툴 주장이다.",
+      "region": "미국",
+      "score": 7,
+      "tier": "주목",
+      "title": "전직 오픈AI·앤트로픽 연구원들, \"경쟁 때문에 안전 기준 완화\" 법정 진술"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-18-16",
+      "links": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        }
+      ],
+      "one_line": "노출이 낮은 업종은 3% 오르는 데 그쳤으며, 앤트로픽은 AI만으로 이 차이를 설명하기 어렵다고 선을 그었다.",
+      "region": "미국",
+      "score": 7,
+      "tier": "주목",
+      "title": "앤트로픽 경제 보고서 \"AI 노출 높은 업종 생산성 20% 넘게 올랐지만 실업·임금 영향은 아직 안 보여\""
+    },
+    {
+      "category": "연구 논문",
+      "id": "2026-12-18-17",
+      "links": [
+        {
+          "name": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.26255"
+        },
+        {
+          "name": "GitHub",
+          "url": "https://github.com/taoszhang/JevAgent"
+        }
+      ],
+      "one_line": "게임 시험 BALROG 6종 중 4종에서 1위였고 같은 크기 추론 모델보다 판단이 4.5배 빨랐으며, 27B 모델과 학습 데이터를 공개했다.",
+      "paper_year": 2026,
+      "region": "글로벌",
+      "score": 7,
+      "tier": "주목",
+      "title": "[논문] JevAgent: 긴 추론 대신 한 번에 다음 행동을 고르는 판단형 에이전트"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2026-12-18-18",
+      "links": [
+        {
+          "name": "arXiv",
+          "url": "https://arxiv.org/abs/2612.26601"
+        },
+        {
+          "name": "GitHub",
+          "url": "https://github.com/bminixhofer/implicit-neural-tokenizers"
+        }
+      ],
+      "one_line": "토크나이저가 잘 맞지 않던 분야에서 글자 이해·긴 문맥·수학·코딩이 나아졌다고 보고해, 다국어 토큰 효율 측면에서도 지켜볼 연구다.",
+      "paper_year": 2026,
+      "region": "유럽",
+      "score": 7,
+      "tier": "주목",
+      "title": "[논문] Implicit Neural Tokenizers: 기존 LLM의 토크나이저를 학습 가능한 신경망으로 교체"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2026-12-18-19",
+      "links": [
+        {
+          "name": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.21936"
+        },
+        {
+          "name": "arXiv",
+          "url": "https://arxiv.org/abs/2612.21936"
+        }
+      ],
+      "one_line": "베이징 BAAI 연구진이 위험·안전 과제 2만1,600쌍으로 모델 23개를 시험해 사람 안전 측면의 허점이 폭넓게 나타났다고 밝혔다.",
+      "paper_year": 2026,
+      "region": "중국",
+      "score": 6,
+      "tier": "주목",
+      "title": "[논문] Embodied-SafeWorld: 로봇 AI가 사람에게 해를 끼치는지 묻는 안전 벤치마크"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-18-20",
+      "links": [
+        {
+          "name": "OpenAI 도움말",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "one_line": "플러스·프로·비즈니스·엔터프라이즈 대상이며 셀과 수식을 직접 고치거나 ChatGPT에 맡길 수 있고, 모바일은 보기만 된다.",
+      "region": "글로벌",
+      "score": 6,
+      "tier": "주목",
+      "title": "ChatGPT, 여러 명이 함께 고치는 스프레드시트 'Sheets in Space' 배포 시작"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-18-21",
+      "links": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/openai-chatgpt-agents-website-bot-blocking-halved"
+        }
+      ],
+      "one_line": "실제 차단율은 밝히지 않았고 아마존·이베이·유나이티드항공은 여전히 외부 에이전트를 막고 있다.",
+      "region": "미국",
+      "score": 6,
+      "tier": "주목",
+      "title": "오픈AI \"상위 1,000개 사이트의 ChatGPT 에이전트 차단, 11월 몇 주 새 절반 이하로\""
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-18-22",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218543"
+        }
+      ],
+      "one_line": "17일 서울에서 '한국 사이버 액션 플랜 2.0'을 공개했으며, 모집 규모와 일정은 아직 정해지지 않았다.",
+      "region": "한국",
+      "score": 6,
+      "tier": "주목",
+      "title": "오픈AI, 내년까지 국내 AI 보안 인력 1,000명 양성 계획 발표"
+    },
+    {
+      "category": "LLM",
+      "id": "2026-12-18-23",
+      "links": [
+        {
+          "name": "AI News Digest",
+          "url": "https://aienews.org/digest/2026-12-17/"
+        },
+        {
+          "name": "LangSmith 문서",
+          "url": "https://docs.langchain.com/langsmith/smith-api/run/create-trajectory-model-rule.md"
+        }
+      ],
+      "one_line": "오퍼스 5.5 정확도의 90%를 450분의 1 비용으로 낸다고 주장하며, LangSmith에서는 조직 관리자가 켜야 쓸 수 있다.",
+      "region": "미국",
+      "score": 6,
+      "tier": "주목",
+      "title": "랭체인, 에이전트의 긴 작업 기록을 채점하는 전용 모델 'raven-1' 공개"
+    },
+    {
+      "category": "기타",
+      "id": "2026-12-18-24",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218549"
+        },
+        {
+          "name": "DEV Community",
+          "url": "https://dev.to/magnus_ferm/dev-news-digest-17-dec-2026-1800-46n4"
+        }
+      ],
+      "one_line": "현재 쓰이는 256비트 암호에서는 기존 공격보다 느리고 원고 검증도 끝나지 않아 당장의 위협은 아니다.",
+      "region": "중국",
+      "score": 6,
+      "tier": "주목",
+      "title": "중국 연구자, GPT-6.3 아스트라로 타원곡선 암호의 이론적 공격법 제시"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-18-25",
+      "links": [
+        {
+          "name": "TechCrunch 요약(ZeroHour)",
+          "url": "https://zerohour.day/item/8a351246812d9d8b69f38818efd082a1fea20de4"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/exclusiveus-senate-panel-to-seek-testimony-from-nvidia-board-chair-directors-aide-says-5092209"
+        }
+      ],
+      "one_line": "첨단 AI 칩이 중국으로 밀반출됐다는 의혹을 이사회 차원에서 따져 묻겠다는 움직임이다.",
+      "region": "미국",
+      "score": 6,
+      "tier": "주목",
+      "title": "미 상원, 엔비디아 이사회 의장에게 1월 공개 청문회 증언 요구"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-18-26",
+      "links": [
+        {
+          "name": "Adobe",
+          "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+        },
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/"
+        }
+      ],
+      "one_line": "생성형 AI 사용을 금지하는 계약이나 작업 지침이 있을 때 쓸 수 있으며, 외부 플러그인에는 적용되지 않는다.",
+      "region": "미국",
+      "score": 6,
+      "tier": "주목",
+      "title": "어도비, 포토샵·라이트룸에 생성형 AI 기능을 한 번에 끄는 설정 추가"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-18-27",
+      "links": [
+        {
+          "name": "Dataconomy",
+          "url": "https://dataconomy.com/2026/12/17/anthropic-adds-beta-voice-conversations-to-claude-code/"
+        }
+      ],
+      "one_line": "유료 개인 요금제와 팀 요금제의 데스크톱·웹에서 쓸 수 있고, 민감한 명령은 실행 전에 사용자 승인을 받는다.",
+      "region": "글로벌",
+      "score": 5,
+      "tier": "참고",
+      "title": "클로드 코드, 말로 지시하고 음성으로 답을 듣는 대화 기능 베타"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-18-28",
+      "links": [
+        {
+          "name": "ZDNet Korea",
+          "url": "https://zdnet.co.kr/view/?no=20261217170750"
+        }
+      ],
+      "one_line": "위험을 55개 범주로 나누고 탈옥·프롬프트 주입을 미리 잡아내는 통합 가드레일을 개발했다고 밝혔다.",
+      "region": "한국",
+      "score": 5,
+      "tier": "참고",
+      "title": "KT, AI 안전성 평가를 에이전트와 피지컬AI까지 확대한 보고서 발간"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-18-29",
+      "links": [
+        {
+          "name": "Particle",
+          "url": "https://particle.news/story/openai-pushes-first-consumer-device-to-march-or-april-2027"
+        }
+      ],
+      "one_line": "화면 없는 스피커 형태에 300달러 이상으로 예상된다는 디인포메이션발 소식으로, 회사가 확인한 내용은 아니다.",
+      "region": "미국",
+      "score": 5,
+      "tier": "참고",
+      "title": "오픈AI 첫 소비자 기기, 내년 3~4월 출시 전망 보도"
+    }
+  ],
+  "sources_checked": [
+    "AI Weekly",
+    "TechCrunch AI(검색)",
+    "Google 블로그",
+    "Meta 뉴스룸",
+    "Anthropic(검색)",
+    "Claude 변경 기록",
+    "OpenAI 도움말",
+    "Perplexity 블로그",
+    "Hugging Face Papers",
+    "arXiv",
+    "AI News Digest",
+    "The Neuron",
+    "The Next Web",
+    "SiliconANGLE",
+    "The Decoder",
+    "Humanoids Daily",
+    "AI타임스",
+    "ZDNet Korea",
+    "헤럴드경제(검색)",
+    "글로벌이코노믹",
+    "전자신문(검색)",
+    "ITmedia(검색)",
+    "봉황망(검색)",
+    "시나(검색)"
+  ],
+  "top": [
+    {
+      "category": "LLM",
+      "id": "2026-12-18-01",
+      "links": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/"
+        },
+        {
+          "name": "Dealroom",
+          "url": "https://dealroom.co/news/183009-mistral-s-open-weight-models-undercut-china-on-price-at-0-21-per-million/"
+        }
+      ],
+      "region": "유럽",
+      "score": 11,
+      "scores": {
+        "coverage": 2,
+        "impact": 2,
+        "novelty": 2,
+        "relevance": 3,
+        "trust": 2
+      },
+      "summary": [
+        "미스트랄이 17일 5세대 첫 모델로 Flash(4,220억 매개변수, 요청당 240억 활성)와 Nano(950억, 70억 활성)를 내놨다. 둘 다 텍스트·이미지를 받고 100만 토큰 문맥을 지원한다.",
+        "API 가격은 100만 토큰당 Flash 입력 0.21달러·출력 0.60달러, Nano는 그 절반이다. Nano는 H100 한 장으로 돌아가고 Flash는 H100 8장 또는 B200 2장이 필요하다.",
+        "Flash는 아티피셜 애널리시스 지능 지수 40.4점으로 딥시크 최신 공개 모델(40.6점)과 비슷하다고 밝혔다. 다만 프리뷰 단계이며 외부 안전성 검증 결과는 1월 초에 나온다."
+      ],
+      "tier": "핵심",
+      "title": "미스트랄·엔비디아, 오픈 가중치 'Mistral 5' Flash·Nano 프리뷰 공개…Nano는 GPU 한 장으로 구동",
+      "why": "GPU 한 장으로 돌릴 수 있는 Nano는 폐쇄형 구축 후보가 되지만, 수정된 MIT 라이선스가 대기업과 호스팅 업체의 무료 사용을 제한하므로 도입 전 조건 확인이 먼저다."
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-18-02",
+      "links": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+        },
+        {
+          "name": "beri.net",
+          "url": "https://www.beri.net/article/gemini-live-1-ga-gemini-live-duplex-1-v1beta-0-09-per-minute-no-standby-rate-artificial-analysis-speech-to-speech-tau-voice-88-voice-agent-migration-checklist"
+        },
+        {
+          "name": "Data Studios",
+          "url": "https://www.datastudios.org/post/google-gemini-live-duplex-1-api-pricing-0-09-per-minute-gemini-live-1"
+        }
+      ],
+      "region": "미국",
+      "score": 11,
+      "scores": {
+        "coverage": 2,
+        "impact": 2,
+        "novelty": 2,
+        "relevance": 3,
+        "trust": 2
+      },
+      "summary": [
+        "구글이 16일(현지시간) 실시간 음성 모델 두 종을 내놨다. Live 1은 70개 이상 언어와 2,000개 이상 음성을 지원하는 정식판이고, 제미나이 모바일 앱에도 차례로 적용된다.",
+        "Duplex 1은 사용자가 말하는 동안에도 듣고 보고 대답하는 구글의 첫 전이중 모델이다. 주로 영어에 맞춰져 있고 API도 v1beta라 바뀔 수 있다.",
+        "Live 1은 음성 입력 100만 토큰당 3달러·출력 12달러로 기존 Gemini 4 Live와 같고, 캐시된 입력은 95% 할인된다. Duplex 1은 분당 0.09달러이며 침묵 시간에도 요금이 붙는다."
+      ],
+      "tier": "핵심",
+      "title": "구글, 음성 에이전트용 'Gemini Live 1' 정식 출시…말하면서 동시에 듣는 'Live Duplex 1'은 베타",
+      "why": "다국어 음성 상담이나 게임 내 음성 기능을 시험한다면 지금은 Live 1이 현실적인 선택이며, 한국어 품질은 공개 수치가 없어 직접 재 봐야 한다."
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2026-12-18-03",
+      "links": [
+        {
+          "name": "Humanoids Daily",
+          "url": "https://www.humanoidsdaily.com/news/boston-dynamics-atlas-hmgma-end-to-end-sequencing-pilot"
+        },
+        {
+          "name": "Interesting Engineering",
+          "url": "https://interestingengineering.com/ai-robotics/atlas-robot-completes-car-parts-sequencing"
+        },
+        {
+          "name": "JKN(영문)",
+          "url": "https://news.jkn.co.kr/editions/english/post/1172294"
+        }
+      ],
+      "region": "미국",
+      "score": 10,
+      "scores": {
+        "coverage": 2,
+        "impact": 2,
+        "novelty": 1,
+        "relevance": 3,
+        "trust": 2
+      },
+      "summary": [
+        "아틀라스가 조지아주 현대차그룹 메타플랜트에서 일주일간 주문 확인부터 부품 집기, 바코드 확인, 배치까지 전 과정을 처음으로 맡았다. 떨어뜨린 부품도 스스로 주워 따로 분류했다.",
+        "완료율은 98%였지만 사람의 도움이 들어간 작업도 포함한 수치다. 개입률은 9.5%로 약 20분에 한 번꼴이었고, 부품 하나에 1~2분이 걸렸다.",
+        "회사는 실제 생산에 쓰려면 속도가 약 두 배 빨라져야 한다고 인정했다. 시험은 가동 중인 라인이 아니라 공장을 본뜬 구역에서 진행됐으며, 현대차의 정식 투입 목표는 2028년이다."
+      ],
+      "tier": "핵심",
+      "title": "보스턴다이내믹스 아틀라스, 현대차 미국 공장 부품 정렬 시험서 완료율 98%…속도는 아직 절반 수준",
+      "why": "휴머노이드 경쟁의 병목이 '할 수 있느냐'에서 속도와 사람 개입 빈도로 옮겨 갔음을 개발사가 직접 수치로 보여 준 사례다."
+    },
+    {
+      "category": "LLM",
+      "id": "2026-12-18-04",
+      "links": [
+        {
+          "name": "Perplexity",
+          "url": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research"
+        },
+        {
+          "name": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/?amp=1"
+        },
+        {
+          "name": "AlphaSignal",
+          "url": "https://alphasignal.ai/news/perplexity-s-hydra-1-flash-beats-gpt-6-2-sol-at-a-fifth-of-the-cost"
+        }
+      ],
+      "region": "미국",
+      "score": 10,
+      "scores": {
+        "coverage": 2,
+        "impact": 2,
+        "novelty": 2,
+        "relevance": 2,
+        "trust": 2
+      },
+      "summary": [
+        "중국 Z.ai의 GLM-5.3-Flash를 바탕으로 한 3,210억 매개변수 모델로, 웹 조사를 나눠 맡고 서로의 실수를 잡도록 강화학습했다. MIT 라이선스로 가중치와 실행 도구를 함께 공개했다.",
+        "자체 조사 벤치마크 WANDR에서 에이전트 하나가 클로드 오퍼스 5.5와 비슷한 점수를 5분의 1 미만 비용으로 냈다고 주장했다.",
+        "Vals AI의 법률 리서치 시험에서는 55.77%로 오픈 가중치 모델 중 1위였다. 가중치 용량이 약 328GB라 직접 돌리려면 GPU 여러 장이 달린 서버가 필요하다."
+      ],
+      "tier": "핵심",
+      "title": "퍼플렉시티, 여러 에이전트가 협업하도록 학습한 리서치 모델 'Hydra 1 Flash' 오픈 가중치 공개",
+      "why": "기반 모델을 새로 만들지 않고 협업 방식만 학습시켜 비용을 크게 낮춘 사례라, 에이전트를 여러 개 엮는 업무 설계에 참고할 만하다."
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-18-05",
+      "links": [
+        {
+          "name": "ZDNet Korea",
+          "url": "https://zdnet.co.kr/view/?no=20261217110026"
+        },
+        {
+          "name": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10972828"
+        },
+        {
+          "name": "매일일보",
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2032589"
+        }
+      ],
+      "region": "한국",
+      "score": 9,
+      "scores": {
+        "coverage": 2,
+        "impact": 1,
+        "novelty": 1,
+        "relevance": 3,
+        "trust": 2
+      },
+      "summary": [
+        "롯데이노베이트가 17일 6월에 선보인 건설 현장용 음성번역 에이전트를 확장해 구독형 서비스로 내놨다. 실시간 통역 자막, 영상 자막, 문서 번역, 언어 자동 감지 오픈채팅을 제공한다.",
+        "AI 에이전트가 음성인식 결과를 업종 용어에 맞게 고친 뒤 번역문을 언어별로 한 번 더 손본다. 관리자가 한국어 용어를 넣으면 언어별 용어사전 초안이 자동으로 만들어진다.",
+        "용어사전은 회사 전체나 조직별로 나눠 적용할 수 있다. 호텔·관광·유통·제조로 넓힐 계획이며, 보도에는 지원 언어 수와 가격, 정확도 수치가 나오지 않았다."
+      ],
+      "tier": "핵심",
+      "title": "롯데이노베이트, 산업 용어를 반영하는 AI 통번역 플랫폼을 구독형으로 출시",
+      "why": "용어사전 초안 자동 생성과 번역 후 재보정이라는 구성이 게임 현지화의 용어 관리 흐름과 닮아 있어 기능을 비교해 볼 만하다."
+    }
+  ]
+}
