@@ -177,86 +177,90 @@
   },
   "afternoon": {
     "type": "afternoon",
-    "date": "2026-12-16",
-    "generated_at": "2026-12-16T15:57:37+09:00",
+    "date": "2026-12-17",
+    "generated_at": "2026-12-17T15:57:25+09:00",
     "analysis": {
-      "kospi_predicted": "하락",
+      "kospi_predicted": "상승",
       "kospi_actual": "상승",
-      "kospi_change_text": "▲0.59%",
-      "kospi_match": "빗나감",
-      "kospi_miss_reason": "장중 2.9%대 급락까지는 맞았으나 저가 매수, 기관 순매수 전환, 기타법인 매수로 뒤집힌 점을 과소평가",
+      "kospi_change_text": "▲2.26%",
+      "kospi_match": "적중",
+      "kospi_miss_reason": "美 반도체 급등발 대형주 강세가 맞았고 예상 범위(+1.0~2.8%) 안에서 마감. 기관 매수가 자사주 공백을 메움",
       "watchlist_accuracy": [
         {
           "code": "005930",
           "name": "삼성전자",
-          "predicted": "하락",
+          "predicted": "상승",
           "actual": "상승",
-          "change_text": "▲1.34%",
-          "match": "빗나감",
-          "reason": "장중 16만6천원대까지 밀린 뒤 저가 매수, 기관 매수 전환에 반등"
+          "change_text": "▲2.87%",
+          "match": "적중",
+          "reason": "美 반도체 급등 영향 적중, 악재로 본 애플·마이크론 계약은 호재로 작용"
         },
         {
           "code": "000660",
           "name": "SK하이닉스",
-          "predicted": "하락",
+          "predicted": "상승",
           "actual": "상승",
-          "change_text": "▲1.82%",
-          "match": "빗나감",
-          "reason": "ADR 급락은 초반에만 반영, 자사주 매입 수급과 저가 매수가 우세"
+          "change_text": "▲4.08%",
+          "match": "적중",
+          "reason": "ADR 급등 반영 적중, 자사주 종료 부담은 기관 매수로 상쇄"
         }
       ],
-      "overall_accuracy": "0/3",
-      "accuracy": "빗나감",
-      "market_analysis": "외국인 9,413억 순매도(9일째)에도 기관 2,156억 순매수와 반도체 대형주 반등으로 5,000선 회복. 코스닥은 로봇·바이오 약세로 1.08% 하락",
-      "lessons": "이틀 급락 뒤엔 낙폭과대 반등 가능성을 반영하고, 남은 자사주 매입 수급의 완충력을 더 크게 볼 것"
+      "overall_accuracy": "3/3",
+      "accuracy": "적중",
+      "market_analysis": "3%대 급등 출발 뒤 상승폭 일부 반납. 기관 8,375억 순매수가 외국인 4,829억 순매도를 흡수, 반도체가 주도. 코스닥도 1.49% 상승",
+      "lessons": "자사주 공백은 기관 수급과 함께 보고, 업계 계약 뉴스는 업황 신호로도 해석할 것"
     },
     "raw_data": {
       "kospi": {
-        "price": 5039.69,
-        "changePct": 0.59
+        "price": 5153.66,
+        "changePct": 2.26
       },
       "kosdaq": {
-        "price": 732.52,
-        "changePct": -1.08
+        "price": 743.46,
+        "changePct": 1.49
       },
       "watchlist": [
         {
           "code": "005930",
           "name": "삼성전자",
-          "price": 174000,
-          "changePct": 1.34
+          "price": 179000,
+          "changePct": 2.87
         },
         {
           "code": "000660",
           "name": "SK하이닉스",
-          "price": 1176000,
-          "changePct": 1.82
+          "price": 1224000,
+          "changePct": 4.08
         }
       ],
       "sources": [
         {
           "name": "블록미디어 마감시황(지수·종목 종가·수급·환율)",
-          "url": "https://www.blockmedia.co.kr/archives/1179830"
+          "url": "https://www.blockmedia.co.kr/archives/1180476"
         },
         {
-          "name": "서울경제 마감(종목 종가·장중 저가·반등 원인)",
-          "url": "https://m.sedaily.com/article/20127482"
+          "name": "한국경제 마감(지수·종목 종가·원인)",
+          "url": "https://www.hankyung.com/article/2026121767316"
         },
         {
-          "name": "아시아경제 마감(지수·업종·수급)",
-          "url": "https://view.asiae.co.kr/article/2026121615475930670"
+          "name": "글로벌이코노믹 마감(지수·수급)",
+          "url": "https://www.g-enews.com/article/Economy/2026/12/202612171544218497923c501012_1"
         },
         {
-          "name": "서울경제TV 마감(지수)",
-          "url": "https://www.sentv.co.kr/article/view/sentv202612160176"
+          "name": "이투데이 마감(업종·자사주 종료·기관 수급)",
+          "url": "https://www.etoday.co.kr/news/view/2662327"
         },
         {
-          "name": "디지털데일리 장중(저점 낙폭·기타법인·나스닥 선물)",
-          "url": "https://www.ddaily.co.kr/page/view/2026121614340187860"
+          "name": "위키트리 마감(지수·종목 종가)",
+          "url": "https://www.wikitree.co.kr/articles/1184146"
         },
         {
-          "name": "뉴스핌 장중(기관 매수 전환)",
-          "url": "https://www.newspim.com/news/view/20261216000754"
+          "name": "싱글리스트 종목 종가",
+          "url": "https://www.slist.kr/news/articleView.html?idxno=790586"
+        },
+        {
+          "name": "이투데이 특징주(애플·마이크론 계약 해석)",
+          "url": "https://www.etoday.co.kr/news/view/2662004"
         }
       ]
     }
