@@ -1,0 +1,180 @@
+{
+  "type": "morning",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T06:27:32+09:00",
+  "analysis": {
+    "kospi_prediction": "상승",
+    "kospi_change_range": "+0.8~2.5%",
+    "kospi_confidence": "보통",
+    "kospi_reason": "SOX 8.7% 급등에 반도체 강세 기대, 마이크론 시간외 약세·외국인 매도가 상단 제약",
+    "us_market_summary": "나스닥 4.1%·SOX 8.7% 급등, 마이크론은 실적 뒤 시간외 하락",
+    "kospi_news_summary": "美 기술주 급반등은 호재, 마이크론 시간외 약세와 일본은행 금리 결정은 변수",
+    "kospi_news": [
+      {
+        "summary": "나스닥 4.14%·필라델피아 반도체지수 8.65% 급등 마감",
+        "source": "서울신문",
+        "url": "https://www.seoul.co.kr/news/economy/2026/12/18/20261218500007"
+      },
+      {
+        "summary": "마이크론 매출 636억달러 최대, 주가는 시간외 5% 안팎 하락",
+        "source": "AskTraders",
+        "url": "https://www.asktraders.com/analysis/micron-revenue-jumps-to-63-6bn-shares-dip-after-hours/"
+      },
+      {
+        "summary": "외국인 10거래일째 순매도, 17일 4,827억원 팔아",
+        "source": "파이낸셜뉴스",
+        "url": "https://www.fnnews.com/news/202612171556334713"
+      },
+      {
+        "summary": "18일 한미 정상회담, 삼성은 美 투자 960억달러 추가",
+        "source": "데일리스포츠한국",
+        "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436835"
+      },
+      {
+        "summary": "일본은행 18일 금리 결정, 1.5%로 인상 유력",
+        "source": "뉴스1",
+        "url": "https://www.news1.kr/world/northeast-asia/6390302"
+      }
+    ],
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "prediction": "상승",
+        "reason": "美 AI칩주 급등에 동반 강세 기대, 마이크론 시간외 하락은 부담",
+        "factors": [
+          {
+            "summary": "엔비디아 11.8% 급등, AI 반도체 투자심리 회복",
+            "impact": "호재",
+            "url": "https://www.seoul.co.kr/news/economy/2026/12/18/20261218500007"
+          },
+          {
+            "summary": "텍사스 투자 최대 1,330억달러로 확대, 통상 대응·비용 공존",
+            "impact": "중립",
+            "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436835"
+          },
+          {
+            "summary": "하나증권, 4분기 이익 추정 134조→126조원으로 낮춰",
+            "impact": "악재",
+            "url": "https://www.fnnews.com/news/202612170852023803"
+          }
+        ]
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "prediction": "상승",
+        "reason": "ADR 6.6% 급등 반영 기대, 자사주 매수 종료로 상승폭은 제약",
+        "factors": [
+          {
+            "summary": "하이닉스 ADR 6.60% 상승, 반도체지수 급등에 동행",
+            "impact": "호재",
+            "url": "https://www.seoul.co.kr/news/economy/2026/12/18/20261218500007"
+          },
+          {
+            "summary": "마이크론 다음 분기 전망 소폭 상회 그쳐 시간외 약세",
+            "impact": "악재",
+            "url": "https://www.tipranks.com/news/why-micron-stock-suddenly-tumbled-after-hours-and-what-wall-street-sees-next"
+          },
+          {
+            "summary": "20조원 자사주 매입 완료, 외국인 매물 받을 수요 감소",
+            "impact": "악재",
+            "url": "https://www.segye.com/newsView/20261218500147"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_data": {
+    "news_window": {
+      "from": "2026-12-17T07:00:00+09:00",
+      "to": "2026-12-18T07:00:00+09:00"
+    },
+    "us_market": {
+      "sp500": {
+        "price": 7196.6,
+        "changePct": 3.19
+      },
+      "nasdaq": {
+        "price": 24420.18,
+        "changePct": 4.14
+      },
+      "dow": {
+        "price": 48973.79,
+        "changePct": 2.21
+      },
+      "sox": {
+        "price": 10180.03,
+        "changePct": 8.65
+      },
+      "usdkrw": {
+        "price": 1344.8,
+        "changePct": -0.39
+      }
+    },
+    "kospi_prev": {
+      "price": 5153.66,
+      "changePct": 2.26
+    },
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "price": 179000,
+        "changePct": 2.87
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "price": 1224000,
+        "changePct": 4.08
+      }
+    ],
+    "sources": [
+      {
+        "name": "서울신문 美 증시 마감(지수·SOX·종목·ADR)",
+        "url": "https://www.seoul.co.kr/news/economy/2026/12/18/20261218500007"
+      },
+      {
+        "name": "이데일리 美 마감(지수·원인·금리)",
+        "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01390726645679832"
+      },
+      {
+        "name": "비즈니스코리아 원/달러 종가(1,344.8원, 5.2원↓)",
+        "url": "https://businesskorea.co.kr/news/articleView.html?idxno=284045"
+      },
+      {
+        "name": "파이낸셜뉴스 코스피·종목 종가·수급",
+        "url": "https://www.fnnews.com/news/202612171556334713"
+      },
+      {
+        "name": "AskTraders 마이크론 실적·시간외",
+        "url": "https://www.asktraders.com/analysis/micron-revenue-jumps-to-63-6bn-shares-dip-after-hours/"
+      },
+      {
+        "name": "TipRanks 마이크론 시간외 하락 원인",
+        "url": "https://www.tipranks.com/news/why-micron-stock-suddenly-tumbled-after-hours-and-what-wall-street-sees-next"
+      },
+      {
+        "name": "데일리스포츠한국 삼성 美 투자·한미 정상회담",
+        "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436835"
+      },
+      {
+        "name": "세계일보 하이닉스 자사주 완료·수급",
+        "url": "https://www.segye.com/newsView/20261218500147"
+      },
+      {
+        "name": "파이낸셜뉴스 하나증권 삼성전자 실적 추정",
+        "url": "https://www.fnnews.com/news/202612170852023803"
+      },
+      {
+        "name": "뉴스1 일본은행 금리 결정 전망",
+        "url": "https://www.news1.kr/world/northeast-asia/6390302"
+      },
+      {
+        "name": "Glasswallet KRX 2026 휴장일(18일 정상 개장)",
+        "url": "https://glasswallet.com/blog/stock-market-holiday-2026-guide"
+      }
+    ]
+  }
+}
