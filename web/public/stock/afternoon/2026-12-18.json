@@ -1,0 +1,86 @@
+{
+  "type": "afternoon",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T15:57:30+09:00",
+  "analysis": {
+    "kospi_predicted": "상승",
+    "kospi_actual": "보합",
+    "kospi_change_text": "▼0.06%",
+    "kospi_match": "빗나감",
+    "kospi_miss_reason": "장중 5,236까지 올랐으나 마이크론 시간외 약세, 일본은행 인상, 외국인 매도로 반납. SOX 급등 효과를 과대평가",
+    "watchlist_accuracy": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "predicted": "상승",
+        "actual": "하락",
+        "change_text": "▼0.50%",
+        "match": "빗나감",
+        "reason": "마이크론 전망 실망과 전날 급등 차익실현이 美 AI칩주 호재를 압도"
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "predicted": "상승",
+        "actual": "보합",
+        "change_text": "▲0.08%",
+        "match": "빗나감",
+        "reason": "ADR 급등보다 마이크론 성장 둔화 우려가 커 보합권에 묶임"
+      }
+    ],
+    "overall_accuracy": "0/3",
+    "accuracy": "빗나감",
+    "market_analysis": "기관 4,227억 순매수가 외국인 2,920억 순매도(11일째)를 받아 보합 마감. 반도체는 쉬고 조선·건설·자동차로 순환매, 코스닥은 바이오 강세로 0.47% 상승",
+    "lessons": "전날 급등 뒤엔 선반영을 감안하고, SOX보다 마감 후 실적·시간외 주가에 더 무게를 둘 것"
+  },
+  "raw_data": {
+    "kospi": {
+      "price": 5150.48,
+      "changePct": -0.06
+    },
+    "kosdaq": {
+      "price": 746.92,
+      "changePct": 0.47
+    },
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "price": 178100,
+        "changePct": -0.5
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "price": 1225000,
+        "changePct": 0.08
+      }
+    ],
+    "sources": [
+      {
+        "name": "블록미디어 마감시황(지수·종목 종가·환율)",
+        "url": "https://www.blockmedia.co.kr/archives/1181068"
+      },
+      {
+        "name": "이데일리 마감(지수·업종·거래소 기준 수급·일본은행)",
+        "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03309526645679832"
+      },
+      {
+        "name": "아주경제 마감(지수·종목 등락률·순환매)",
+        "url": "https://www.ajunews.com/view/20261218153832275"
+      },
+      {
+        "name": "서플 마감(지수·장중 저점)",
+        "url": "https://supple.kr/news/cmxsmp5xy83vesz9ujvsk1hz2"
+      },
+      {
+        "name": "뉴스1 장중시황(일본 금리 인상 뒤 상승폭 축소)",
+        "url": "https://www.news1.kr/finance/market-exr/6391573"
+      },
+      {
+        "name": "뉴데일리 마이크론 전망·반도체주 약세 원인",
+        "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850064.html"
+      }
+    ]
+  }
+}
