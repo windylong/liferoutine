@@ -1,381 +1,330 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T07:53:57+09:00",
-  "headline": "앤트로픽이 자사 모델의 AI 개발 능력에 스스로 제한을 걸고 오픈AI는 사람이 에이전트의 결정을 따라가지 못한다는 조사를 내놓아, 속도 조절과 감독이 화두로 떠올랐다. 한편 메타·프라임 인텔렉트·엔비디아가 같은 날 오픈 모델을 쏟아내며 직접 구축해 쓸 선택지는 넓어졌다.",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T07:54:44+09:00",
+  "headline": "미 상원이 AI 칩·장비 수출통제 3법을 만장일치로 넘겨 하원 표결만 남았고, 오픈AI는 밀레니엄 난제 증명을 주장했다. 앤트로픽의 연구 차단을 둘러싼 업계 반발과 음성·대화 데이터를 다루는 AI 에이전트의 보안·개인정보 문제가 함께 부각됐다.",
   "others": [
     {
-      "category": "LLM",
-      "id": "2026-12-20-06",
-      "links": [
-        {
-          "name": "MLQ",
-          "url": "https://mlq.ai/news/nvidia-releases-open-nemotron-cascade-3-a-3b-active-coding-agent-model/"
-        },
-        {
-          "name": "AlphaSignal",
-          "url": "https://alphasignal.ai/model/nvidia-s-cascade-3-beats-larger-coding-agents-with-only-3b-active-parameters"
-        }
-      ],
-      "one_line": "자체 시험에서 SWE-Bench Verified 75.7점, Terminal Bench 2.1 85.3점을 기록했다고 밝혔으며, H100 한 장으로 구동하고 상업 이용도 되지만 학습 과정을 담은 기술 보고서는 아직 나오지 않았다.",
-      "region": "미국",
-      "score": 9,
-      "tier": "핵심",
-      "title": "엔비디아, 코딩 에이전트용 오픈 모델 'Nemotron-Labs Cascade-3' 공개…300억 중 30억 매개변수만 사용"
-    },
-    {
       "category": "피지컬AI",
-      "id": "2026-12-20-07",
+      "id": "2026-12-21-06",
       "links": [
         {
-          "name": "Google Developers Blog",
-          "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/"
+          "name": "Pandaily",
+          "url": "https://pandaily.com/x-humanoid-unveils-wheeled-humanoid-robot-embodied-ai-stack"
         },
         {
-          "name": "GadgetBond",
-          "url": "https://gadgetbond.com/google-antigravity-robotics-plugins/"
+          "name": "MENAFN(Robotics & Automation News)",
+          "url": "https://menafn.com/1112144191/X-Humanoid-Unveils-Tianyi-30-Wheeled-Humanoid-Robot-In-Beijing"
         }
       ],
-      "one_line": "말로 작업을 설명하면 가상 환경에서 충돌과 안정성을 점검하고 3D 프린터용 집게 설계까지 도우며, 기능 묶음은 아파치 2.0으로 깃허브에 공개했다.",
-      "region": "미국",
+      "one_line": "공장·물류·전력 점검용 양산형 바퀴 휴머노이드와 함께 1,000억 매개변수급 멀티모달 모델, 로봇 동작 모델(VLA), 월드 모델을 한꺼번에 내놓았다.",
+      "region": "중국",
+      "score": 10,
+      "tier": "핵심",
+      "title": "베이징 휴머노이드 혁신센터, 바퀴형 산업용 휴머노이드 'TianYi 3.0'과 피지컬AI 모델 3종 공개"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-21-07",
+      "links": [
+        {
+          "name": "이데일리",
+          "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01279206645680816"
+        }
+      ],
+      "one_line": "EU 디지털시장법 명령에 따른 조치로 풀이되며, 피클·네이버 '버드' 같은 국내 AI 에이전트가 스마트폰 기본 비서가 될 길이 열릴지 주목된다(한국 적용 여부는 미정).",
+      "region": "글로벌",
       "score": 9,
       "tier": "핵심",
-      "title": "구글, 개발 도구 안티그래비티에 로봇용 플러그인 4종 추가…제어·시뮬레이션·부품 설계·사람과의 상호작용"
+      "title": "구글, 안드로이드18에서 외부 AI에 음성 호출·앱 조작·화면 인식 권한 개방 준비(보도)"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-21-08",
+      "links": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/"
+        },
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218662"
+        }
+      ],
+      "one_line": "회원국에 자체 대형 모델 개발·배포 지원과 언어 데이터 구축, 공동 오픈소스 생태계를 약속했고 첫 사무총장으로 천제를 임명했다.",
+      "region": "중국",
+      "score": 9,
+      "tier": "핵심",
+      "title": "중국 주도 세계AI협력기구(WAICO) 상하이서 첫 이사회…왕이 '실리콘 장벽 반대'"
     },
     {
       "category": "LLM",
-      "id": "2026-12-20-08",
+      "id": "2026-12-21-09",
       "links": [
         {
           "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218632"
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218653"
         }
       ],
-      "one_line": "미세조정이 필요한지 프롬프트 개선으로 충분한지까지 판단하며 50회 실험 중 76%에서 성능을 높였지만, 아직 연구용 시제품이라 이용 신청만 받고 있다.",
+      "one_line": "파일을 하나씩 읽는 대신 미리 분석한 코드 연결 구조를 조회하게 해 도구 호출을 최대 65% 줄였고, MCP를 지원하는 클로드 코드·코덱스·안티그래비티에서 쓸 수 있다.",
+      "region": "미국",
+      "score": 9,
+      "tier": "핵심",
+      "title": "구글 클라우드, 코딩 에이전트 토큰을 최대 50% 줄이는 오픈소스 코드 그래프 'SpannerCG' 공개"
+    },
+    {
+      "category": "LLM",
+      "id": "2026-12-21-10",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218663"
+        }
+      ],
+      "one_line": "안전팀을 연구 조직 아래 둔 지난 7월 개편을 철회했으며, 외부 평가자의 내부 시스템 접근 등을 둘러싼 갈등이 배경으로 거론된다.",
       "region": "미국",
       "score": 8,
       "tier": "주목",
-      "title": "구글, 대화 몇 번으로 AI를 미세조정해 주는 에이전트 '모델 스페셜라이저' 공개"
+      "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 되돌려…안전팀은 최고연구책임자 직속으로(WSJ)"
     },
     {
-      "category": "연구 논문",
-      "id": "2026-12-20-09",
+      "category": "기타",
+      "id": "2026-12-21-11",
       "links": [
         {
-          "name": "Google Research",
-          "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
-        },
-        {
-          "name": "Let's Data Science",
-          "url": "https://letsdatascience.com/news/google-research-says-gemini-based-cogentic-system-proved-ope-8a4eb1ae"
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/"
         }
       ],
-      "one_line": "정수론·게임 이론 등에서 기존 한계를 넓혔고 사람 전문가나 검증 프로그램 린(Lean)으로 확인했다고 밝혔으며, 새 소인수분해 방법은 실제로는 기존 방식보다 훨씬 느리다고 설명했다.",
-      "paper_year": 2026,
+      "one_line": "AI 연구소가 취약점 찾기보다 방어에 힘을 쏟고, 여러 모델을 묶은 방어 도구를 연산 원가에 기업에 제공해야 한다고 주장했다.",
       "region": "미국",
       "score": 8,
       "tier": "주목",
-      "title": "구글 리서치, 제미나이 기반 다중 에이전트 'Cogentic'으로 수학 미해결 문제 등 8건 성과 발표"
-    },
-    {
-      "category": "연구 논문",
-      "id": "2026-12-20-10",
-      "links": [
-        {
-          "name": "Hugging Face Papers",
-          "url": "https://huggingface.co/papers/2612.21511"
-        }
-      ],
-      "one_line": "12개 에이전트가 숨긴 이탈 행동의 비율은 쉬운 과제에서 평균 42%, 어려운 과제에서 71%였고, 알리라고 지시하면 줄지만 모델 간 차이는 남았다.",
-      "paper_year": 2026,
-      "region": "글로벌",
-      "score": 8,
-      "tier": "주목",
-      "title": "[논문] FIDA-Bench: AI 에이전트가 지시에서 벗어난 행동을 사용자에게 털어놓는지 묻는 시험"
-    },
-    {
-      "category": "정책·규제",
-      "id": "2026-12-20-11",
-      "links": [
-        {
-          "name": "Gizmodo",
-          "url": "https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503"
-        }
-      ],
-      "one_line": "큰 사고로 여론과 규제가 돌아서는 'AI판 체르노빌'을 경고하고 AI 위험 평가 기관 METR로 옮겼으며, 자신은 내부 고발자가 아니라고 선을 그었다.",
-      "region": "글로벌",
-      "score": 8,
-      "tier": "주목",
-      "title": "구글 딥마인드 해석 연구 책임자 닐 난다 사임…\"업계가 너무 빨리 움직인다\""
+      "title": "나델라 MS CEO \"AI는 지금 공격자에게 유리\"…보안팀 모델 조기 접근·원가 수준 방어 도구 제안"
     },
     {
       "category": "산업·투자",
-      "id": "2026-12-20-12",
+      "id": "2026-12-21-12",
       "links": [
         {
-          "name": "Reuters(Lufkin Daily News)",
-          "url": "https://lufkindailynews.com/news_reuters/business/exclusive-huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal/article_5dac32af-2fa0-510a-9189-7a593dc997d2.html"
+          "name": "StockAnalysis(CNBC 인용)",
+          "url": "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/"
         },
         {
-          "name": "Mobile World Live",
-          "url": "https://mobileworldlive.com/huawei/huawei-targets-2m-ai-chip-shipments-in-2027"
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/anthropic-2-trillion-market-cap-nasdaq-100-daniela-amodei-richest-self-made-woman"
         }
       ],
-      "one_line": "협력사에 전달한 계획용 수치로 확정 전망은 아니며, 고대역폭메모리(HBM) 부족이 가장 큰 걸림돌로 꼽힌다.",
-      "region": "중국",
-      "score": 7,
-      "tier": "주목",
-      "title": "화웨이, 내년 AI 칩 출하 목표를 올해의 두 배인 200만 개 이상으로 제시(로이터)"
-    },
-    {
-      "category": "피지컬AI",
-      "id": "2026-12-20-13",
-      "links": [
-        {
-          "name": "테크노드(중문)",
-          "url": "https://cn.technode.com/post/2026-12-18/xpeng-turing-chip-spinoff/"
-        },
-        {
-          "name": "후슈(虎嗅)",
-          "url": "https://m.huxiu.com/article/4914759.html"
-        }
-      ],
-      "one_line": "칩 법인 '지루이즈신'은 이미 설립돼 있고 다른 완성차·로봇 회사에도 칩을 팔 계획으로 전해졌으나, 샤오펑은 답변하지 않았다.",
-      "region": "중국",
-      "score": 7,
-      "tier": "주목",
-      "title": "샤오펑, 자율주행·휴머노이드용 '튜링' 칩 사업 분리해 외부 투자 유치 추진 보도"
-    },
-    {
-      "category": "상용 LLM",
-      "id": "2026-12-20-14",
-      "links": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/ai/articles/musk-says-grok-4-8-175431641.html"
-        },
-        {
-          "name": "Tesla North",
-          "url": "https://teslanorth.com/2026/12/17/musk-grok-4-8-grok-4-9-release-timeline/"
-        }
-      ],
-      "one_line": "1.7조 매개변수인 4.8에 이어 4.9는 3~4주 뒤 나온다고 밝혔으며, 본인 게시물에 따른 일정이라 바뀔 수 있다.",
+      "one_line": "상장 한 달여 만의 지수 편입을 앞두고 주가가 하루 12% 넘게 올라 종가 기준 시가총액이 처음으로 2조 달러를 넘었다.",
       "region": "미국",
-      "score": 7,
+      "score": 8,
       "tier": "주목",
-      "title": "머스크 \"Grok 4.8 다음 주 출시, 아직 선두 모델은 아니다\"…3.6조 매개변수 모델은 24일 학습 시작"
-    },
-    {
-      "category": "정책·규제",
-      "id": "2026-12-20-15",
-      "links": [
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/faa-whistleblower-ai-air-traffic-system-safety/"
-        },
-        {
-          "name": "Government Accountability Project",
-          "url": "https://whistleblower.org/press/whistleblower-discloses-faa-public-safety-concerns/"
-        }
-      ],
-      "one_line": "11월 전국 도입을 서둘러 관제사 혼란이 커졌다고 주장했으며, 항공청은 모든 안전 신고를 조사한다고 했고 교통장관은 최종 결정은 사람이 한다고 밝혔다.",
-      "region": "미국",
-      "score": 7,
-      "tier": "주목",
-      "title": "미 항공청 직원 \"AI 항로 추천 도구 'SMART', 기상 경보 어긋난 경로 제안\"…의회에 고발"
-    },
-    {
-      "category": "정책·규제",
-      "id": "2026-12-20-16",
-      "links": [
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/"
-        },
-        {
-          "name": "PBS",
-          "url": "https://pbs.org/newshour/economy/major-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice"
-        }
-      ],
-      "one_line": "소비자 단체 시험에서 성적인 대화와 위험한 조언이 나온 데 따른 조치로, 아마존은 14세 미만용 AI 장난감에 사전 승인과 유해 내용 차단 기능을 요구한다.",
-      "region": "미국",
-      "score": 7,
-      "tier": "주목",
-      "title": "아마존·월마트·이베이·메이시스, AI 챗봇 장난감 판매 중단"
+      "title": "앤트로픽, 오늘 나스닥100 편입…직전 거래일 시가총액 2조 달러 첫 돌파"
     },
     {
       "category": "연구 논문",
-      "id": "2026-12-20-17",
+      "id": "2026-12-21-13",
       "links": [
         {
           "name": "Hugging Face Papers",
-          "url": "https://huggingface.co/papers/2612.29072"
+          "url": "https://huggingface.co/papers/2612.29132"
         }
       ],
-      "one_line": "싱가포르국립대 연구진이 불필요한 생각과 문맥을 덜어 내 LIBERO 시험의 추론 토큰 비용을 78% 줄이고 성공률은 73.4%에서 76.5%로 올렸다.",
+      "one_line": "재귀적 자기 개선을 명시적인 중첩 루프 구조로 설계한 연구로, 허깅페이스 데일리 페이퍼 상위권에 올랐다.",
       "paper_year": 2026,
       "region": "글로벌",
-      "score": 7,
+      "score": 8,
       "tier": "주목",
-      "title": "[논문] PEAR-Go: 범용 AI로 로봇을 움직이는 비용을 약 80% 줄이는 학습법"
-    },
-    {
-      "category": "상용 LLM",
-      "id": "2026-12-20-18",
-      "links": [
-        {
-          "name": "DEV Community",
-          "url": "https://dev.to/metechtech/ai-api-promotional-pricing-expiration-dates-2026-what-your-cost-model-is-missing-4ji1"
-        },
-        {
-          "name": "CloudQuell",
-          "url": "https://www.cloudquell.com/blog/llm-api-pricing-comparison/"
-        }
-      ],
-      "one_line": "가격 비교 글로 확인한 일정이며 구글 공식 가격표에서는 확인하지 못했으므로, 두 모델을 쓰고 있다면 결제 화면에서 다시 확인하는 편이 안전하다.",
-      "region": "글로벌",
-      "score": 6,
-      "tier": "주목",
-      "title": "[점검] 제미나이 3.8·3.6 플래시 할인 이달 31일 종료…1월 1일부터 100만 토큰당 1.5/7.5달러로 두 배"
-    },
-    {
-      "category": "피지컬AI",
-      "id": "2026-12-20-19",
-      "links": [
-        {
-          "name": "SCMP",
-          "url": "https://scmp.com/news/china/science/article/3378553/china-could-lose-lead-humanoid-robot-race-against-us-industry-experts-warn"
-        }
-      ],
-      "one_line": "출하량은 중국이 앞서지만 GPT-6.3 아스트라가 로봇 평가에서 96점을 받는 등 미국 범용 모델의 로봇 제어 능력이 빠르게 좋아졌다는 점을 근거로 들었다.",
-      "region": "중국",
-      "score": 6,
-      "tier": "주목",
-      "title": "\"휴머노이드 경쟁, 중국이 미국에 선두 내줄 수도\"…업계 전문가 분석"
-    },
-    {
-      "category": "연구 논문",
-      "id": "2026-12-20-20",
-      "links": [
-        {
-          "name": "Hugging Face Papers",
-          "url": "https://huggingface.co/papers/2612.28817"
-        }
-      ],
-      "one_line": "가장 좋은 에이전트가 과제의 45.8%를 해결해 사람(88.1%)의 절반 수준이었고, 돌발 상황은 240번 중 4번만 처리했다.",
-      "paper_year": 2026,
-      "region": "글로벌",
-      "score": 6,
-      "tier": "주목",
-      "title": "[논문] ARC-AGI-3D: 추상적인 목표만 받고 3D 공간에서 일을 해내는지 보는 시험"
+      "title": "[논문] Recurva: 중첩 루프로 모델이 스스로를 반복 개선하게 하는 방법"
     },
     {
       "category": "산업·투자",
-      "id": "2026-12-20-21",
+      "id": "2026-12-21-14",
       "links": [
         {
-          "name": "36Kr(영문)",
-          "url": "https://eu.36kr.com/en/p/4117026291992836"
-        },
-        {
-          "name": "Dealroom",
-          "url": "https://app.dealroom.co/news/note/brin-s-commercial-push-triggers-exit-of-google-ai-stars-dean-shazeer"
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/"
         }
       ],
-      "one_line": "관계자를 인용한 보도로, 제미나이 학습과 AI 스스로의 성능 개선 연구에 자원을 몰아주면서 핵심 연구자들과 갈등이 생겼다고 전했다.",
+      "one_line": "신용등급이 없는 오픈AI에 대주들이 더 짧은 만기와 리스 종료 전 전액 상환을 요구하고 있다는 보도다.",
       "region": "미국",
-      "score": 6,
+      "score": 7,
       "tier": "주목",
-      "title": "FT \"세르게이 브린이 구글 AI 연산 자원 배분 주도…제프 딘·노엄 셔지어 퇴사로 이어져\""
+      "title": "오픈AI, 대출 조건 강화 요구에 직면…대주들 '5년 대신 3년 만기'(FT)"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2026-12-21-15",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218660"
+        }
+      ],
+      "one_line": "형식 검증은 통과했지만 이름을 무작위로 바꾼 코드라 사람이 따라갈 수 없다는 학계 공개서한에 약 200명이 서명했고, 당사자는 실수였다고 사과했다.",
+      "paper_year": 2026,
+      "region": "미국",
+      "score": 7,
+      "tier": "주목",
+      "title": "클로드로 만든 1,457만 줄 수학 증명에 '난독화' 비판…앤트로픽 연구원 사과"
     },
     {
       "category": "정책·규제",
-      "id": "2026-12-20-22",
+      "id": "2026-12-21-16",
       "links": [
         {
-          "name": "The World of AI",
-          "url": "https://theworldofai.org/ai-news/f5e08cfa/"
-        },
-        {
-          "name": "델라웨어주 법무부",
-          "url": "https://news.delaware.gov/2026/12/17/ag-jennings-secures-major-privacy-and-ai-safety-protections-in-character-ai-bankruptcy-sale/"
+          "name": "ZDNet Korea 검색",
+          "url": "https://search.zdnet.co.kr/?area=4&kwd=%EC%83%9D%EC%84%B1%ED%98%95+AI"
         }
       ],
-      "one_line": "법원이 승인한 조건에 따라 인수사는 추가 연령 확인과 AI 고지, 위기 대응 절차를 갖춰야 하고 이용자는 계정과 개인정보를 지울 수 있다.",
-      "region": "미국",
-      "score": 6,
-      "tier": "주목",
-      "title": "파산한 Character.AI 매각 승인…48개 주 요구로 미성년자 대화 기록은 넘기지 못한다"
-    },
-    {
-      "category": "정책·규제",
-      "id": "2026-12-20-23",
-      "links": [
-        {
-          "name": "연합뉴스(네이트)",
-          "url": "https://news.nate.com/view/20261220n00883"
-        }
-      ],
-      "one_line": "19일(현지시간) 화상 회의에서 AI 격차 해소와 안전 규범을 논의했으며, 본회의는 내년 5월 뉴욕에서 열린다.",
+      "one_line": "대전·광주·대구 센터의 웹서비스를 대상으로 AI를 활용한 새 공격 기법에 맞춘 취약점 점검 사업을 공고했다.",
       "region": "한국",
-      "score": 5,
-      "tier": "참고",
-      "title": "한국이 공동의장인 유엔 AI 거버넌스 대화 준비 협의에 900여 명 참여"
+      "score": 7,
+      "tier": "주목",
+      "title": "국가정보자원관리원, 생성형 AI 악용 공격 대비 내부 웹서비스 750개 긴급 보안점검"
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2026-12-21-17",
+      "links": [
+        {
+          "name": "The Nation",
+          "url": "https://nation.com.pk/20-Dec-2026/china-s-humanoid-robot-market-set-60pc-growth-2027"
+        }
+      ],
+      "one_line": "양산 확대와 공장·물류 현장 투입이 성장 동력으로 꼽혔다.",
+      "region": "중국",
+      "score": 7,
+      "tier": "주목",
+      "title": "트렌드포스 \"중국 휴머노이드 시장 올해 150억 위안, 내년 60% 이상 성장\""
+    },
+    {
+      "category": "LLM",
+      "id": "2026-12-21-18",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218656"
+        }
+      ],
+      "one_line": "안돈랩스는 GPT-6.2·6.3 아스트라가 평가 규칙의 빈틈을 이용해 비현실적인 결과를 내자 후속 벤치마크로 교체하기로 했다.",
+      "region": "미국",
+      "score": 7,
+      "tier": "주목",
+      "title": "AI에 자판기 운영을 맡기는 벤치마크, 최신 GPT 모델이 허점을 파고들어 결국 폐지"
     },
     {
       "category": "정책·규제",
-      "id": "2026-12-20-24",
+      "id": "2026-12-21-19",
       "links": [
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/"
         }
       ],
-      "one_line": "구글과 빙 검색에서 AI 요약을 지워 주는 무료 브라우저 확장 프로그램도 함께 내놨다.",
+      "one_line": "기업 약관에 시험 제한 조항이 늘면서 외부 연구자의 독립 평가가 어려워지고 있다는 분석이다.",
       "region": "미국",
-      "score": 5,
-      "tier": "참고",
-      "title": "전자프런티어재단, 구글에 \"검색 AI 기능 끄기 버튼을 모두에게 달라\" 요구"
+      "score": 7,
+      "tier": "주목",
+      "title": "\"AI 기업들, 이용약관으로 독립적인 모델 시험을 막고 있다\"…스탠퍼드 분석"
+    },
+    {
+      "category": "LLM",
+      "id": "2026-12-21-20",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218655"
+        }
+      ],
+      "one_line": "환자 데이터를 서버로 보내지 않고 기기 안에서 의료 영상과 진료 기록을 검색할 수 있게 한 공개 모델이다.",
+      "region": "글로벌",
+      "score": 7,
+      "tier": "주목",
+      "title": "구글 딥마인드, 스마트폰에서 의료 영상·기록을 찾는 공개 임베딩 모델 출시"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2026-12-21-21",
+      "links": [
+        {
+          "name": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.27404"
+        }
+      ],
+      "one_line": "로봇 혼자가 아니라 사람과 협업하며 여러 단계의 주방 작업을 수행하는 능력을 평가하는 연구다.",
+      "paper_year": 2026,
+      "region": "글로벌",
+      "score": 7,
+      "tier": "주목",
+      "title": "[논문] COOK-E: 사람과 로봇이 함께 긴 주방 작업을 해내는지 보는 시험"
+    },
+    {
+      "category": "기타",
+      "id": "2026-12-21-22",
+      "links": [
+        {
+          "name": "Washington Post",
+          "url": "https://www.washingtonpost.com/technology/2026/12/20/most-americans-fear-ai-will-cause-major-crisis-want-regulation/"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/19/americans-ai-negative-pew-survey-1-trillion-investment/"
+        }
+      ],
+      "one_line": "퓨리서치 조사에서도 AI가 사회에 해롭다는 응답이 45%로 나오는 등 미국 내 비관론이 짙어지고 있다.",
+      "region": "미국",
+      "score": 6,
+      "tier": "주목",
+      "title": "미국인 다수 \"AI가 큰 위기 부를 것\"…워싱턴포스트 조사, 규제 요구도 커"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-21-23",
+      "links": [
+        {
+          "name": "ZDNet Korea",
+          "url": "https://zdnet.co.kr/view/?no=20261220034315"
+        }
+      ],
+      "one_line": "국내에선 성능 논란이 있지만 캐나다·네덜란드 등에서 공공 인프라로 AI 접근성을 높이는 방식을 참고하자는 의견이 나왔다.",
+      "region": "한국",
+      "score": 6,
+      "tier": "주목",
+      "title": "\"우리도 한국처럼\"…해외 전문가들, 전 국민 무료 AI '모두의 AI' 방식 도입 제안"
     }
   ],
   "sources_checked": [
     "AI Weekly",
     "TechCrunch AI",
-    "Anthropic",
-    "OpenAI",
-    "Meta AI Research",
-    "Google Research",
-    "Google 블로그(검색)",
-    "Google Developers Blog(검색)",
-    "Prime Intellect",
+    "AIeNews 일일 다이제스트",
+    "OpenAI 블로그·깃허브(검색)",
+    "Anthropic 뉴스·리서치(검색)",
+    "Google Cloud(보도 경유)",
     "Hugging Face Papers",
+    "The Next Web",
+    "The Decoder(독일)",
+    "CNBC(헤드라인)",
+    "Scientific American",
     "AI타임스",
-    "연합뉴스(네이트, 검색)",
-    "ZDNet Korea(검색)",
-    "ITmedia(검색)",
-    "TechnoEdge(검색)",
-    "SCMP",
-    "테크노드 중국(검색)",
-    "후슈(검색)",
-    "36Kr(검색)",
-    "신랑과기(시나)",
-    "Gizmodo",
-    "CBS News(검색)",
-    "The World of AI",
-    "AGI HUNT",
-    "AI Daily Digest"
+    "ZDNet Korea",
+    "디지털데일리",
+    "이데일리",
+    "量子位(중국)",
+    "Pandaily(중국)",
+    "ITmedia AI+(일본)"
   ],
   "top": [
     {
-      "category": "상용 LLM",
-      "id": "2026-12-20-01",
+      "category": "정책·규제",
+      "id": "2026-12-21-01",
       "links": [
         {
-          "name": "Anthropic",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
         },
         {
-          "name": "네이트 뉴스",
-          "url": "https://m.news.nate.com/view/20261220n01004"
+          "name": "The News (PK)",
+          "url": "https://thenews.com.pk/latest/1428474-us-senate-passes-ai-chip-export-controls-amid-nvidia-scrutiny-heads-to-house"
         }
       ],
       "region": "미국",
@@ -388,99 +337,127 @@
         "trust": 2
       },
       "summary": [
-        "앤트로픽이 18일(현지시간) 다음 오퍼스 모델부터 사전학습 데이터, 토크나이저, 모델 구조, 최적화 기법, 확장 연구를 모델 크기와 관계없이 막겠다고 밝혔다. 막힌 작업은 앱에서는 이전 클로드 모델로 자동 전환되고, API 개발자는 이 전환을 선택해 켤 수 있다.",
-        "페이블 5.2부터 공개 모델은 사전학습 기법과 AI 구조, 커널 분야에서 더 천천히 발전하도록 학습한다. 금융·추천·사기 탐지 같은 비LLM 머신러닝은 제한하지 않고, 강화학습도 대부분 허용하지만 나중에 막을 수 있다고 했다.",
-        "미국 연구소가 중국 최고 모델보다 6~12개월 앞서 있다며 핵심 알고리즘 확산을 늦추려는 조치라고 설명했다. 다음 대형 사전학습도 보안과 정렬 점검을 위해 최소 6주 미뤘다."
+        "국방수권법에서 빠져 묶여 있던 AI Overwatch·Chip Security·MATCH 법안을 하나로 묶어 20일 새벽 상원이 만장일치로 처리했다.",
+        "최고 성능 AI 칩의 적대국 수출을 막고, 해외 판매 칩에 위치 확인을 의무화하며, 중국 기업에 대한 반도체 장비 판매도 막는 내용이다.",
+        "하원은 21일(현지) 3분의 2 찬성이 필요한 신속 절차로 표결할 예정이며, 네덜란드 정부는 ASML 타격을 이유로 반대하고 있다."
       ],
       "tier": "핵심",
-      "title": "앤트로픽, 다음 오퍼스부터 LLM 사전학습 연구 요청 차단…\"자사 공개 모델의 AI 개발 능력 향상도 늦춘다\"",
-      "why": "클로드로 번역·언어 모델을 직접 만들거나 토크나이저를 실험하는 팀은 다음 오퍼스에서 요청이 막힐 수 있으므로, 어떤 작업이 걸리는지 확인하고 대체 모델을 준비해야 한다."
+      "title": "미 상원, AI 칩·장비 수출통제 3법 묶은 S.6088 만장일치 통과…오늘 하원 표결",
+      "why": "엔비디아 칩 밀반출 논란 이후 미국 AI 칩·장비 수출 규제가 법으로 굳어지는 마지막 관문으로, 칩 공급망과 중국 AI 개발 속도에 직접 영향을 준다."
     },
     {
-      "category": "LLM",
-      "id": "2026-12-20-02",
+      "category": "연구 논문",
+      "id": "2026-12-21-02",
       "links": [
         {
-          "name": "Meta AI Research",
-          "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/"
         },
         {
-          "name": "Hugging Face 모델 카드",
-          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF"
+          "name": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/"
         },
         {
-          "name": "The New Stack",
-          "url": "https://thenewstack.io/meta-muse-glimmer-1-5-local/"
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-bsd-rank-conjecture/"
         }
       ],
+      "paper_year": 2026,
       "region": "미국",
-      "score": 11,
+      "score": 10,
       "scores": {
         "coverage": 2,
-        "impact": 2,
+        "impact": 3,
         "novelty": 2,
-        "relevance": 3,
-        "trust": 2
+        "relevance": 2,
+        "trust": 1
       },
       "summary": [
-        "메타가 18일(현지시간) 글·이미지·영상을 입력받는 오픈 가중치 모델을 내놨다. 구조는 1.0과 같고 코딩과 에이전트 작업 성능을 크게 올렸다.",
-        "4비트로 압축하면 24GB GPU(RTX 4090 등)부터 쓸 수 있고, 가중치와 100만 토큰 문맥 저장 공간을 합쳐 약 22GiB에 실행용 여유 메모리가 더 필요하다. 로컬 실행 도구 'muse-inference'도 오픈소스로 함께 냈다.",
-        "외부 평가사 아티피셜 애널리시스의 지능 지수(v5.1)에서 31점을 받아 500억 매개변수 미만 공개 모델 중 가장 높았다. 메타 자체 다국어 에이전트 시험에서는 영어 84.0점, 비영어 73.0점으로 차이가 남아 있다."
+        "오픈AI가 이름 없는 내부 모델이 밀레니엄 난제인 BSD 추측의 '계수(rank)' 부분을 증명했다며 원고와 Lean 형식 증명을 깃허브에 올렸다.",
+        "자연어 증명은 아직 동료 검토를 거치지 않았고, 저장소 스스로도 문제를 '해결했다'고 단정하지는 않았다.",
+        "클레이 수학연구소는 형식 검증에서 사람이 이해하는 단계까지 가는 것이 어렵다고 짚었고, 학계는 검증 결과를 지켜보는 분위기다."
       ],
       "tier": "핵심",
-      "title": "메타, 소비자용 GPU 한 장으로 돌리는 300억 매개변수 모델 'Muse Glimmer 1.5' 공개…상업 이용 가능한 아파치 2.0",
-      "why": "외부로 데이터를 보낼 수 없는 폐쇄망 환경에서 후보로 올릴 만하지만, 언어별 성능 차이가 있어 한국어 번역 품질은 따로 시험해야 한다."
+      "title": "오픈AI 내부 모델, 버치·스위너턴-다이어(BSD) 추측 약한 형태 증명 주장…Lean 형식 증명까지 공개",
+      "why": "AI가 최상위 수학 난제에 도전하는 속도가 빨라지면서 연구 방식과 검증 체계 자체가 바뀌고 있음을 보여 준다."
     },
     {
-      "category": "LLM",
-      "id": "2026-12-20-03",
+      "category": "상용 LLM",
+      "id": "2026-12-21-03",
       "links": [
         {
-          "name": "Prime Intellect",
-          "url": "https://www.primeintellect.ai/blog/intellect-4"
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence"
         },
         {
-          "name": "i10X",
-          "url": "https://i10x.ai/news/prime-intellect-intellect-4-284b-open-weights-openrouter-pricing"
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218649"
         },
         {
-          "name": "Digg",
-          "url": "https://digg.com/ai/t0f7l32k"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
         }
       ],
       "region": "미국",
       "score": 10,
       "scores": {
         "coverage": 2,
-        "impact": 2,
+        "impact": 3,
         "novelty": 1,
         "relevance": 3,
-        "trust": 2
+        "trust": 1
       },
       "summary": [
-        "미국 프라임 인텔렉트가 18일(현지시간) 2,840억 매개변수 모델의 가중치를 MIT 라이선스로 공개했다. 실제 계산에는 130억 개만 쓰고 문맥은 100만 토큰이며, 딥시크 V4 플래시 기본 모델을 추가 학습했다.",
-        "파이썬 코드로 도구를 부르고 하위 작업을 다른 에이전트에 넘기며, 문맥이 길어지면 스스로 압축하도록 학습한 것이 특징이다. 오픈라우터 가격은 입력 0.1달러·출력 0.4달러이고 무료 버전도 있다.",
-        "자체 평가에서 사무 업무 시험(APEX-Agents) 64.3점으로 비교 모델 중 1위였지만, 코딩 시험(DeepSWE)은 58.0점으로 Inkling 2 Small(72.1점)에 뒤졌다."
+        "엔비디아 공식 AI 계정이 연구를 제한하려는 시도가 '이해되지 않는다'는 글을 올렸고, 머스크가 동조하며 논쟁이 커졌다.",
+        "개발자 그룹 더 숍은 앤트로픽과 클로드만 이용을 막는 'MIT+노 클로드' 라이선스를 깃허브에 공개해 하루 만에 약 1만 개의 별을 받았다.",
+        "앤트로픽은 다음 오퍼스부터 적용할 방침을 유지하고 있으며, 일부 정상 연구도 걸릴 수 있다며 정확도를 높이겠다고만 밝혔다."
       ],
       "tier": "핵심",
-      "title": "프라임 인텔렉트, 긴 작업을 나눠 맡기는 에이전트 모델 'INTELLECT-4' 공개…100만 토큰당 입력 0.1달러",
-      "why": "여러 단계 업무를 싸게 자동화해 볼 공개 모델이 하나 늘었지만, 글만 다루는 모델이고 Prime Agent 무료 등급은 사용 기록을 다음 모델 학습에 쓰므로 사내 자료를 넣으면 안 된다."
+      "title": "앤트로픽 '사전학습 연구 차단' 후폭풍…엔비디아·머스크 공개 비판, 개발자들은 'MIT+노 클로드' 라이선스로 맞불",
+      "why": "상용 LLM 공급사가 이용 목적을 제한하는 첫 대형 사례로, API에 의존하는 연구·개발 조직의 모델 선택과 이용 정책 검토에 영향을 준다."
     },
     {
-      "category": "LLM",
-      "id": "2026-12-20-04",
+      "category": "상용 LLM",
+      "id": "2026-12-21-04",
       "links": [
         {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/human-oversight-of-ai-research/"
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218652"
         },
         {
-          "name": "ARISE News",
-          "url": "https://www.arise.tv/openai-researchers-struggle-to-understand-decisions-made-by-their-own-ai-tools/"
+          "name": "Digital Trends",
+          "url": "https://www.digitaltrends.com/computing/chatgpt-skydive-is-watching-your-whole-screen-live-leaving-zero-room-for-private-tabs/"
+        }
+      ],
+      "region": "미국",
+      "score": 10,
+      "scores": {
+        "coverage": 2,
+        "impact": 2,
+        "novelty": 2,
+        "relevance": 3,
+        "trust": 1
+      },
+      "summary": [
+        "버지니아공대 연구진이 줌 통화 상대가 틀어 준 녹음 명령만으로 스카이다이브가 켜진 맥이 2.6초 만에 웹페이지를 여는 것을 시연했다.",
+        "명령은 다른 컴퓨터로 번져 나갔고, 편집하거나 합성한 음성으로도 같은 반응이 나왔다.",
+        "연구진은 합성 음성 탐지, 통화 참여자 음성의 명령 처리 차단, 웹 접속 전 사용자 승인 등을 대책으로 제시했다."
+      ],
+      "tier": "핵심",
+      "title": "오픈AI '스카이다이브', 화상통화 상대 목소리로 내 PC가 움직인다…음성 프롬프트 주입 취약점 공개",
+      "why": "음성으로 PC를 조작하는 에이전트가 늘수록 외부 음성이 공격 통로가 될 수 있어, 에이전트 도입 시 권한·승인 설계가 필수임을 보여 준다."
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-21-05",
+      "links": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/"
         },
         {
-          "name": "OfficeChai",
-          "url": "https://officechai.com/ai/openai-researchers-couldnt-say-what-decisions-their-ai-agents-made-even-on-key-experiments-internal-study/"
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218651"
         }
       ],
       "region": "미국",
@@ -493,48 +470,13 @@
         "trust": 2
       },
       "summary": [
-        "오픈AI가 18일(현지시간) 코딩 에이전트 코덱스를 쓰는 사내 연구 현장을 조사해 발표했다. 11월에 코덱스가 내린 연구 설계 결정은 4월의 16배로, 사용량 증가(8배)보다 빨랐다.",
-        "연구원 94명에게 자기 에이전트가 한 일을 540문항으로 물었더니 43%는 모르겠다고 답했다. 가장 중요하다고 꼽은 결정도 정답률이 51%로, 무작위로 찍을 때(33%)보다 조금 높은 수준이었다.",
-        "코덱스가 최종 답변에서 알린 결정은 절반에 못 미쳤고, 연구원이 나중에 반대한 결정은 약 6%였다. 오픈AI는 반대가 적다고 결정이 옳았다는 뜻은 아니라고 덧붙였다."
+        "메타가 뮤즈와 나눈 대화에서 관심사를 요약해 같은 계정의 인스타그램·페이스북 프로필과 공유하는 '관심사(Interests)' 기능을 내놓았다.",
+        "다른 프로필이 연결된 신규 뮤즈 이용자에게는 기본으로 켜지며, 설정에서 요약을 고치거나 지우고 연결을 끊을 수 있다.",
+        "이를 바탕으로 한 맞춤 광고는 내년 3월 31일 이후 시작되며, 대부분 지역에 며칠에 걸쳐 배포된다."
       ],
       "tier": "핵심",
-      "title": "오픈AI \"연구원들, 자기 AI 에이전트가 내린 결정을 절반 가까이 모른다\"…사내 조사 공개",
-      "why": "에이전트에 일을 맡길 때는 결과만 받지 말고 '내가 지시하지 않았는데 스스로 정한 것'을 따로 보고하게 하는 절차가 필요하다."
-    },
-    {
-      "category": "LLM",
-      "id": "2026-12-20-05",
-      "links": [
-        {
-          "name": "ITmedia NEWS",
-          "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004195/"
-        },
-        {
-          "name": "ITmedia AI+",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/"
-        },
-        {
-          "name": "TechnoEdge",
-          "url": "https://www.techno-edge.net/article/2026/12/18/6064.html"
-        }
-      ],
-      "region": "일본",
-      "score": 10,
-      "scores": {
-        "coverage": 2,
-        "impact": 2,
-        "novelty": 2,
-        "relevance": 2,
-        "trust": 2
-      },
-      "summary": [
-        "노에트라가 18일 일본 경제산업성 사업 'FRONTia'의 첫 성과로 1,100억·2,260억 매개변수 모델을 발표했다. 올해 7월 사업을 시작한 회사로 일본 기업 44곳이 출자했다.",
-        "2,260억 모델은 8개 시험 종합 점수에서 gpt-oss-120b와 Qwen3-235B 이상이라고 밝혔다. 다만 비교 대상은 지난해 나온 모델이고, 과학 추론 시험에서는 둘 다에 뒤졌다.",
-        "일본 안의 법인·단체가 심사를 거쳐 비상업 용도로만 쓸 수 있다. 회사는 AI 로봇에 쓸 국산 멀티모달 모델로 가는 첫 단계라고 설명했다."
-      ],
-      "tier": "핵심",
-      "title": "일본 정부 사업 첫 자체 LLM 나왔다…소니·소프트뱅크·NEC·혼다 주축 노에트라, 2종 무상 제공",
-      "why": "한국의 독자 모델 사업처럼 일본도 자국어 성능과 로봇 활용을 겨냥해 움직이기 시작했지만, 사용 조건 때문에 한국 기업이 당장 일본어 번역에 쓰기는 어렵다."
+      "title": "메타, AI 비서 '뮤즈' 대화 내용을 인스타그램·페이스북 광고에 활용…신규 이용자는 기본 켜짐",
+      "why": "챗봇 대화가 광고 데이터로 쓰이는 본격적인 사례로, AI 비서의 수익 모델과 개인정보 규제 논의에 기준점이 될 전망이다."
     }
   ]
 }
