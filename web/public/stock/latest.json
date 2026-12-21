@@ -1,63 +1,63 @@
 {
   "morning": {
     "type": "morning",
-    "date": "2026-12-21",
-    "generated_at": "2026-12-21T06:27:08+09:00",
+    "date": "2026-12-22",
+    "generated_at": "2026-12-22T06:40:00+09:00",
     "analysis": {
-      "kospi_prediction": "상승",
-      "kospi_change_range": "+0.3~1.0%",
+      "kospi_prediction": "보합",
+      "kospi_change_range": "-0.5~+0.3%",
       "kospi_confidence": "낮음",
-      "kospi_reason": "美 3대 지수 사흘째 상승·수출 호조 기대가 우위, 마이크론 급락·외국인 매도는 부담",
-      "us_market_summary": "나스닥 1.92%↑ 사흘째 상승, SOX는 0.14%로 주춤",
-      "kospi_news_summary": "美 증시 사흘 연속 상승, 마이크론 6% 급락은 반도체 부담",
+      "kospi_reason": "美 지수 4일째 상승은 우호적이나 전일 2.7% 급등 차익매물·SOX 하락·대중 수출통제법이 부담",
+      "us_market_summary": "S&P500 0.66%↑ 4일째 상승, SOX는 0.68%↓",
+      "kospi_news_summary": "美 증시 4일째 상승에도 대중 수출통제법에 반도체 장비주 급락",
       "kospi_news": [
         {
-          "summary": "美 3대 지수 사흘째 상승, 나스닥 1.92%↑",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/world/usa-canada/6392226"
+          "summary": "美 3대 지수 4일째 상승, S&P500 0.66%↑",
+          "source": "서울신문",
+          "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/22/20261222500006"
         },
         {
-          "summary": "마이크론 성장 둔화 우려에 6.2% 하락, SOX 보합",
-          "source": "Weekly Silicon",
-          "url": "https://www.vlsi.kr/ko/weekly-silicon-2026-12-20-ko/"
+          "summary": "대중 수출통제법 여파로 美 장비주 4~5% 급락",
+          "source": "미디어펜",
+          "url": "https://www.mediapen.com/news/view/1146318"
         },
         {
-          "summary": "외국인 11거래일 연속 순매도, 주간 5.4조원 팔아",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612201227317023"
+          "summary": "美 상원 대중 AI칩·장비 수출통제법 만장일치 가결",
+          "source": "세계일보",
+          "url": "https://www.segye.com/newsView/20261221514669"
         },
         {
-          "summary": "오늘 12월 1~20일 수출 발표, 반도체 호조 지속 주목",
-          "source": "EBN",
-          "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734864"
+          "summary": "美 10년물 금리 5% 돌파, 1월 인상 확률 83%",
+          "source": "이데일리",
+          "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01876166645681144"
         },
         {
-          "summary": "美 연준 1월 인상 확률 85%, 23일 PCE 발표가 변수",
-          "source": "CBC뉴스",
-          "url": "https://cbci.co.kr/news/articleView.html?idxno=637745"
+          "summary": "원/달러 1332.4원, 5.7원 내려 사흘째 하락",
+          "source": "데일리안",
+          "url": "https://www.dailian.co.kr/news/view/1730037/%EC%9B%90%EB%8B%AC%EB%9F%AC-%ED%99%98%EC%9C%A8-57%EC%9B%90-%EB%82%B4%EB%A6%B0-13324%EC%9B%90-2026"
         }
       ],
       "watchlist": [
         {
           "code": "005930",
           "name": "삼성전자",
-          "prediction": "보합",
-          "reason": "D램 1위 탈환 전망·수출 기대와 마이크론 급락이 맞서 보합권 예상",
+          "prediction": "하락",
+          "reason": "전일 4.2% 급등 뒤 SOX 약세·수출통제 우려로 숨고르기 예상",
           "factors": [
             {
-              "summary": "내년 D램 점유율 38%로 1위 복귀 전망 나와",
+              "summary": "전일 기관 매수에 4.21% 급등, 차익 물량 부담",
+              "impact": "중립",
+              "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/21/20261221500215"
+            },
+            {
+              "summary": "美 수출통제법, 중국 공장 장비 반입 심사 강화 우려",
+              "impact": "악재",
+              "url": "https://www.segye.com/newsView/20261221514669"
+            },
+            {
+              "summary": "내년 D램 점유율 38%로 1위 복귀 전망",
               "impact": "호재",
-              "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008362"
-            },
-            {
-              "summary": "마이크론 6.2% 하락, D램 현물가 한 달새 12.5%↓",
-              "impact": "악재",
-              "url": "https://www.vlsi.kr/ko/weekly-silicon-2026-12-20-ko/"
-            },
-            {
-              "summary": "중국 빅테크 메모리 계약 축소 추진설, 미확인",
-              "impact": "악재",
-              "url": "https://www.vlsi.kr/ko/weekly-silicon-2026-12-20-ko/"
+              "url": "https://www.vlsi.kr/ko/daily-silicon-2026-12-21-ko/"
             }
           ]
         },
@@ -65,22 +65,22 @@
           "code": "000660",
           "name": "SK하이닉스",
           "prediction": "보합",
-          "reason": "마이크론 정규장 급락은 일부 선반영, 자사주 매입 종료로 반등도 제한",
+          "reason": "ADR·마이크론 소폭 하락이나 전일 상승폭 작아 보합권 예상",
           "factors": [
             {
-              "summary": "20조원 자사주 매입 종료, 하루 매수 공백 우려",
+              "summary": "SK하이닉스 ADR 0.67%↓, 마이크론도 0.79%↓",
               "impact": "악재",
-              "url": "https://biz.sbs.co.kr/amp/article/20000353688"
+              "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/22/20261222500006"
             },
             {
-              "summary": "마이크론 정규장 6.2% 하락, 메모리 정점 논란",
+              "summary": "마이크론 목표가 하향 등 메모리 정점 논란 지속",
               "impact": "악재",
-              "url": "https://www.vlsi.kr/ko/weekly-silicon-2026-12-20-ko/"
+              "url": "https://www.mediapen.com/news/view/1146318"
             },
             {
-              "summary": "추가 주주환원 여력 10조원 이상 남아 있다는 분석",
+              "summary": "中 운영 중 공장은 예외 인정돼 큰 타격 없다는 시각",
               "impact": "호재",
-              "url": "https://biz.sbs.co.kr/amp/article/20000353688"
+              "url": "https://www.segye.com/newsView/20261221514669"
             }
           ]
         }
@@ -88,89 +88,85 @@
     },
     "raw_data": {
       "news_window": {
-        "from": "2026-12-18T15:30:00+09:00",
-        "to": "2026-12-21T07:00:00+09:00"
+        "from": "2026-12-21T07:00:00+09:00",
+        "to": "2026-12-22T07:00:00+09:00"
       },
       "us_market": {
         "sp500": {
-          "price": 7301.33,
-          "changePct": 1.46
+          "price": 7349.16,
+          "changePct": 0.66
         },
         "nasdaq": {
-          "price": 24888.18,
-          "changePct": 1.92
+          "price": 25017.28,
+          "changePct": 0.52
         },
         "dow": {
-          "price": 49574.63,
-          "changePct": 1.23
+          "price": 49799.83,
+          "changePct": 0.45
         },
         "sox": {
-          "price": 10194.44,
-          "changePct": 0.14
+          "price": 10125.62,
+          "changePct": -0.68
         },
         "usdkrw": {
-          "price": 1338.1,
-          "changePct": -0.5
+          "price": 1332.4,
+          "changePct": -0.43
         }
       },
       "kospi_prev": {
-        "price": 5150.48,
-        "changePct": -0.06
+        "price": 5290.34,
+        "changePct": 2.72
       },
       "watchlist": [
         {
           "code": "005930",
           "name": "삼성전자",
-          "price": 178100,
-          "changePct": -0.5
+          "price": 185600,
+          "changePct": 4.21
         },
         {
           "code": "000660",
           "name": "SK하이닉스",
-          "price": 1225000,
-          "changePct": 0.08
+          "price": 1247000,
+          "changePct": 1.8
         }
       ],
       "sources": [
         {
-          "name": "CBC뉴스 美 지수 종가·SOX·연준 일정",
-          "url": "https://cbci.co.kr/news/articleView.html?idxno=637745"
+          "name": "서울신문(미국 증시 마감)",
+          "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/22/20261222500006"
         },
         {
-          "name": "KB Think(연합) 뉴욕증시 마감",
-          "url": "https://kbthink.com/news-list/view.html?newsId=20261219060657122"
+          "name": "서울신문(코스피 마감)",
+          "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/21/20261221500215"
         },
         {
-          "name": "뉴스1 뉴욕마감",
-          "url": "https://www.news1.kr/world/usa-canada/6392226"
+          "name": "이데일리",
+          "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01876166645681144"
         },
         {
-          "name": "SBS Biz 원달러 환율 1338.1원(12/18 15:30)",
-          "url": "https://biz.sbs.co.kr/amp/article/20000353808"
+          "name": "미디어펜",
+          "url": "https://www.mediapen.com/news/view/1146318"
         },
         {
-          "name": "파이낸셜뉴스 주간 전망(코스피 종가·외국인 수급)",
-          "url": "https://www.fnnews.com/news/202612201227317023"
+          "name": "세계일보",
+          "url": "https://www.segye.com/newsView/20261221514669"
         },
         {
-          "name": "EBN 주간증시전망",
-          "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734864"
+          "name": "데일리안(환율)",
+          "url": "https://www.dailian.co.kr/news/view/1730037/%EC%9B%90%EB%8B%AC%EB%9F%AC-%ED%99%98%EC%9C%A8-57%EC%9B%90-%EB%82%B4%EB%A6%B0-13324%EC%9B%90-2026"
         },
         {
-          "name": "Weekly Silicon(관심 종목 종가·마이크론)",
-          "url": "https://www.vlsi.kr/ko/weekly-silicon-2026-12-20-ko/"
+          "name": "더페어",
+          "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98428"
         },
         {
-          "name": "블록미디어 12/18 마감시황(코스피 등락률)",
-          "url": "https://www.blockmedia.co.kr/archives/1181068"
+          "name": "Weekly/Daily Silicon",
+          "url": "https://www.vlsi.kr/ko/daily-silicon-2026-12-21-ko/"
         },
         {
-          "name": "아시아투데이 삼성 D램",
-          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008362"
-        },
-        {
-          "name": "SBS Biz SK하이닉스 자사주 매입 종료",
-          "url": "https://biz.sbs.co.kr/amp/article/20000353688"
+          "name": "Radio Seoul",
+          "url": "https://www.radioseoul1650.com/archives/166361"
         }
       ]
     }
