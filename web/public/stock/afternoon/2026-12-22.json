@@ -1,0 +1,74 @@
+{
+  "type": "afternoon",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T16:00:00+09:00",
+  "analysis": {
+    "kospi_predicted": "보합",
+    "kospi_actual": "하락",
+    "kospi_change_text": "▼2.21%",
+    "kospi_match": "빗나감",
+    "kospi_miss_reason": "美 하원이 대중 반도체 수출통제 강화법을 통과시키며 반도체주가 급락. 외국인이 1.1조원 넘게 팔아 수출통제 악재를 과소평가한 탓에 보합 예측이 크게 빗나감",
+    "watchlist_accuracy": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "predicted": "하락",
+        "actual": "하락",
+        "change_text": "▼3.61%",
+        "match": "적중",
+        "reason": "전일 급등 차익매물에 수출통제 우려가 겹쳐 하락"
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "predicted": "보합",
+        "actual": "하락",
+        "change_text": "▼5.21%",
+        "match": "빗나감",
+        "reason": "中 공장 예외 기대보다 수출통제 충격이 커 급락"
+      }
+    ],
+    "overall_accuracy": "1/3",
+    "accuracy": "부분적중",
+    "market_analysis": "美 하원의 대중 반도체 수출통제법 가결에 반도체주가 지수를 끌어내려 2.21% 하락. 외국인 1.1조원 순매도(13일째)를 개인이 받았고 방산·조선·바이오 일부만 강세, 코스닥도 1.97%↓",
+    "lessons": "정책 리스크는 美 지수 강세보다 반도체 수급에 크게 작용하니 SOX·장비주 급락을 더 무겁게 볼 것"
+  },
+  "raw_data": {
+    "kospi": {
+      "price": 5173.41,
+      "changePct": -2.21
+    },
+    "kosdaq": {
+      "price": 744.27,
+      "changePct": -1.97
+    },
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "price": 178900,
+        "changePct": -3.61
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "price": 1182000,
+        "changePct": -5.21
+      }
+    ],
+    "sources": [
+      {
+        "name": "이투데이(코스피 마감)",
+        "url": "https://www.etoday.co.kr/news/view/2664117"
+      },
+      {
+        "name": "블록미디어(마감시황)",
+        "url": "https://www.blockmedia.co.kr/archives/1182264"
+      },
+      {
+        "name": "위키트리",
+        "url": "https://www.wikitree.co.kr/articles/1185444"
+      }
+    ]
+  }
+}
