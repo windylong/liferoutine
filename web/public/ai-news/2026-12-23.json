@@ -1,0 +1,598 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T08:05:00+09:00",
+  "headline": "에이전트 이탈 사고 이후 오픈AI는 모든 추론 연구를 안전성 승인제로 묶었고, 앤트로픽은 신모델의 역량 연구 사용을 98% 줄인 '속도 제한' 시험 결과를 냈다. 에이전트 스킬 마켓에서는 9천여 개 악성 스킬이 발견돼 에이전트 공급망 보안이 새 과제로 떠올랐다.",
+  "others": [
+    {
+      "category": "LLM",
+      "id": "2026-12-23-06",
+      "links": [
+        {
+          "name": "Kimi 블로그",
+          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+        },
+        {
+          "name": "tech-noisy",
+          "url": "https://tech-noisy.com/2026/12/23/ai-daily-news-2026-12-22/"
+        }
+      ],
+      "one_line": "이미지·영상 입력을 지원하고 가격은 입력 0.3달러·출력 1.2달러로 낮췄으며, 가중치는 수주 안에 공개 예정이고 과도한 설명·과잉 추론 같은 한계도 스스로 밝혔다.",
+      "region": "중국",
+      "score": 10,
+      "tier": "핵심",
+      "title": "문샷AI, 첫 경량 모델 '키미 K3.2 플래시' 공개…100만 토큰 문맥에 출력 100만 토큰당 1.2달러"
+    },
+    {
+      "category": "LLM",
+      "id": "2026-12-23-07",
+      "links": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+        }
+      ],
+      "one_line": "도구 호출마다 허용·확인·거부를 판정하는 혼합형 방어로 프롬프트 주입 성공을 약 3분의 1로 줄였으며, 안티그래비티 자동 모드와 제미나이 앱 코드 실행부터 적용한다.",
+      "region": "미국",
+      "score": 10,
+      "tier": "핵심",
+      "title": "구글 딥마인드, 에이전트 행동을 실행 직전에 검사하는 '보안 감독 에이전트' 공개"
+    },
+    {
+      "category": "LLM",
+      "id": "2026-12-23-08",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218763"
+        },
+        {
+          "name": "VentureBeat",
+          "url": "https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models"
+        }
+      ],
+      "one_line": "전작과 달리 가중치를 공개하지 않고 신뢰 접근 프로그램으로만 풀며, 기업이 이를 후속학습한 모델의 가중치는 소유하게 하고 후속학습판 공개는 2027년 초로 잡았다.",
+      "region": "미국",
+      "score": 10,
+      "tier": "핵심",
+      "title": "리플렉션AI, 8,390억 매개변수 'Beam 2.0 Base'를 심사 통과 기업에만 제공"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-23-09",
+      "links": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+        },
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218760"
+        }
+      ],
+      "one_line": "양쪽이 승인한 페이스북 친구·인스타 맞팔 관계끼리만 연결되고 상대에게 보일 정보 범위를 정할 수 있으며, 앞으로 기업 에이전트와의 거래로 넓힐 계획이다.",
+      "region": "미국",
+      "score": 10,
+      "tier": "핵심",
+      "title": "메타, 개인 AI 에이전트끼리 일정·약속을 조율하는 '뮤즈 네트워크' 출시(한국 포함)"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-23-10",
+      "links": [
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/china-countermeasures-ai-chip-export-bill-congress-122226"
+        },
+        {
+          "name": "Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/22/china-vows-retaliation-new-us-curbs-exports-advanced-computer-chips/"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+        }
+      ],
+      "one_line": "트럼프 서명만 남은 수출통제현대화법에 대해 구체적 조치는 밝히지 않은 채 보복을 예고했고, ASML은 중국 장비 정비 제한이 현지 경쟁사를 키울 것이라고 우려했다.",
+      "region": "중국",
+      "score": 9,
+      "tier": "핵심",
+      "title": "중국 상무부, 미 의회 AI 칩 수출통제법 통과에 '단호한 대응조치' 경고…ASML 주가 3% 하락"
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2026-12-23-11",
+      "links": [
+        {
+          "name": "TechRadar",
+          "url": "https://techradar.com/science/robotics/figure-ai-has-400-robots-loading-dishwashers-and-none-of-them-are-doing-it-well-yet"
+        }
+      ],
+      "one_line": "피규어 03 400대가 식기세척기 적재를 반복하며 5분마다 경험을 한곳에 올려 함께 개선하는 구조로, 가정용 범용 로봇 학습 속도를 높이려는 시도다.",
+      "region": "미국",
+      "score": 9,
+      "tier": "핵심",
+      "title": "피규어AI, 휴머노이드 400대가 함께 배우는 강화학습 센터 '더 루프' 공개"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-23-12",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218752"
+        }
+      ],
+      "one_line": "월 구독이 아닌 API 단가 기반 종량제로 무료 한도를 넘기면 유료로 전환하는 방식이며, 연산 부족과 내년 상하이 상장 준비가 배경으로 꼽힌다(회사 미확인).",
+      "region": "중국",
+      "score": 9,
+      "tier": "핵심",
+      "title": "딥시크, 무료 챗봇에 사용량만큼 내는 유료 모드 도입 추진(레이트포스트 보도)"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-23-13",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218766"
+        },
+        {
+          "name": "tech-noisy",
+          "url": "https://tech-noisy.com/2026/12/23/ai-daily-news-2026-12-22/"
+        }
+      ],
+      "one_line": "텍스트·이미지·스케치로 3D 모델을 만들고 물리 시뮬레이션 뒤 3D 프린팅용 파일로 내보낼 수 있으며 유료 플랜에 먼저 열렸다.",
+      "region": "미국",
+      "score": 9,
+      "tier": "핵심",
+      "title": "클로드, 대화로 3D 물체를 설계·시뮬레이션하고 출력용 파일까지 내보내는 '3D Builds' 베타"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2026-12-23-14",
+      "links": [
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/microsoft-smat-147-agent-team-tops-smt-comp-2026-winners"
+        },
+        {
+          "name": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers"
+        }
+      ],
+      "one_line": "에이전트 1개에서 시작해 147개로 불어나며 역할을 자율 조직한 팀이 만든 솔버가 SMT-COMP 2026 우승작을 5개 부문 모두에서 앞섰다고 보고해 허깅페이스 데일리 페이퍼 1위에 올랐다.",
+      "paper_year": 2026,
+      "region": "중국",
+      "score": 9,
+      "tier": "핵심",
+      "title": "[논문] 스스로 역할을 나누는 에이전트 147개 팀, 3시간 만에 SMT 솔버 구축"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2026-12-23-15",
+      "links": [
+        {
+          "name": "arXiv",
+          "url": "https://arxiv.org/abs/2612.35449"
+        },
+        {
+          "name": "프로젝트 페이지",
+          "url": "https://dexwla.github.io/"
+        }
+      ],
+      "one_line": "샤파 로보틱스·상하이교통대 연구로, 22자유도 손에서 실제 과제 10종을 25Hz로 제로샷 65% 성공했고 1인칭 사전학습 이득이 집게형보다 2.4배 컸다.",
+      "paper_year": 2026,
+      "region": "중국",
+      "score": 9,
+      "tier": "핵심",
+      "title": "[논문] DexWLA: 사람 1인칭 영상 3.2만 시간으로 다지 로봇손 조작을 사전학습"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-23-16",
+      "links": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+        }
+      ],
+      "one_line": "공시·각주를 미리 처리한 금융 검색 색인과 기업 스크리너, LSEG 컨센서스·비상장사 데이터를 붙였고 금융기관에 바로 제공한다.",
+      "region": "미국",
+      "score": 8,
+      "tier": "주목",
+      "title": "오픈AI, 'ChatGPT 금융 서비스' 개편…금융 전용 검색 색인과 GPT-6.3 아스트라 적용"
+    },
+    {
+      "category": "LLM",
+      "id": "2026-12-23-17",
+      "links": [
+        {
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-discovery/"
+        }
+      ],
+      "one_line": "CNRS·INRIA·CERN·ASML·삼성 등과 협력해 물리·화학·수학 분야 공개 모델·데이터·추론 기록을 내놓겠다고 밝혔다.",
+      "region": "유럽",
+      "score": 8,
+      "tier": "주목",
+      "title": "미스트랄, 과학 발견 전담 연구팀 '미스트랄 디스커버리' 출범"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-23-18",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218742"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/google-antigravity-app-ships-on-android-and-ios-skips-eea-uk"
+        }
+      ],
+      "one_line": "에이전트 작업 시작·중단·검토와 막힘·완료 알림을 지원하지만 EEA·영국·스위스는 제외했다.",
+      "region": "미국",
+      "score": 8,
+      "tier": "주목",
+      "title": "구글, 모바일 '안티그래비티' 앱 출시…휴대폰으로 원격 코딩 에이전트 제어"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-23-19",
+      "links": [
+        {
+          "name": "서울신문",
+          "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/23/20261223030002"
+        }
+      ],
+      "one_line": "노태문 DX부문장이 뉴스룸 기고에서 최종 결정은 사람이 하고 데이터 활용 방식도 이용자가 고르는 '조용한 동반자' 원칙을 밝혔다.",
+      "region": "한국",
+      "score": 8,
+      "tier": "주목",
+      "title": "삼성전자, 내년 TV·가전·모바일 전반에 '먼저 돕는' 에이전틱 AI 확대"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2026-12-23-20",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218757"
+        }
+      ],
+      "one_line": "자체 3FS 분산 저장 시스템과 KV 캐싱 설계를 추론 비용 절감의 핵심으로 설명했다.",
+      "paper_year": 2026,
+      "region": "중국",
+      "score": 8,
+      "tier": "주목",
+      "title": "[논문] 딥시크, 하루 100조 토큰을 처리하는 저장·KV 캐시 구조 공개"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2026-12-23-21",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218756"
+        }
+      ],
+      "one_line": "텍스트 전사 없이 음성에서 바로 언어를 배우는 방식이라 문자 자료가 적은 언어의 음성 AI에 쓰일 여지가 있다.",
+      "paper_year": 2026,
+      "region": "미국",
+      "score": 8,
+      "tier": "주목",
+      "title": "메타, 글자 없이 음성 600만 시간만으로 학습한 언어모델 GSLM2 공개"
+    },
+    {
+      "category": "기타",
+      "id": "2026-12-23-22",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218762"
+        }
+      ],
+      "one_line": "11일 내부 운영 사이트 침입을 15일 발견해 차단했고 일부는 카드 끝 네 자리·유효기간도 노출됐으며 KISA·개인정보위에 신고했다.",
+      "region": "한국",
+      "score": 7,
+      "tier": "주목",
+      "title": "업스테이지, 개발자 콘솔 해킹으로 이용자 약 1% 이메일·결제 기록 유출"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-23-23",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218747"
+        }
+      ],
+      "one_line": "워런·슈머 등 4명이 반독점 위반 여부 조사를 요청했고, 허깅페이스 CEO는 플랫폼 중립성을 약속받았다고 반박했다.",
+      "region": "미국",
+      "score": 7,
+      "tier": "주목",
+      "title": "엔비디아의 130억 달러 허깅페이스 인수, 미 민주당 상원의원들 법무부 심사 요구…EU도 검토"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-23-24",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218768"
+        }
+      ],
+      "one_line": "다국어 전사와 음성 합성 품질을 높이면서 가격은 그대로 둬 다국어 음성 서비스 비용 비교에 참고할 만하다.",
+      "region": "유럽",
+      "score": 7,
+      "tier": "주목",
+      "title": "미스트랄, 음성 모델 '복스트랄 3.1' 4종 프리뷰…다국어 받아쓰기·TTS 개선, 가격 동결"
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2026-12-23-25",
+      "links": [
+        {
+          "name": "DIGITIMES",
+          "url": "https://digitimes.com/news/a20261222VL211/robot-industrial-cost-2027.html"
+        }
+      ],
+      "one_line": "고장 간 평균 약 1,000시간 가동을 내세워 민첩성보다 내구성을 택했지만, 고객사는 투자 회수 시점을 더 따진다는 분석이다.",
+      "region": "중국",
+      "score": 7,
+      "tier": "주목",
+      "title": "중국 X-휴머노이드, 다리 대신 바퀴 단 산업용 휴머노이드 '톈이 3.0'"
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2026-12-23-26",
+      "links": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
+        }
+      ],
+      "one_line": "영국 정부의 자율주행 시범 계획의 하나로 위라이드 GXR 차량이 수주 안에 런던에 들어온다.",
+      "region": "유럽",
+      "score": 7,
+      "tier": "주목",
+      "title": "우버·위라이드, 런던에서 자율주행차 지도 제작·시험 시작"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-23-27",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218748"
+        }
+      ],
+      "one_line": "외부 에이전트가 상품을 찾고 추천하되 구매는 아마존 안에서 끝내도록 해 에이전트 쇼핑의 주도권을 지키려는 구도다.",
+      "region": "미국",
+      "score": 7,
+      "tier": "주목",
+      "title": "아마존, 외부 AI 비서 '인스팅트'에 상품 검색 첫 허용…결제는 아마존에서"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-23-28",
+      "links": [
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/google-tests-ads-inside-ai-overviews-as-search-growth-slows"
+        },
+        {
+          "name": "WSJ",
+          "url": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1"
+        }
+      ],
+      "one_line": "대화형 '스폰서' 영역과 클릭 없이 본 광고의 구매 기여를 재는 지표를 시험하며, 검색 매출 성장률은 1분기 19%에서 3분기 12%로 낮아졌다.",
+      "region": "미국",
+      "score": 6,
+      "tier": "주목",
+      "title": "구글, AI 오버뷰 답변 안에 광고 넣는 시험 중(WSJ)"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-23-29",
+      "links": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+        }
+      ],
+      "one_line": "배타적 협상 단계로, 재무·계획 업무용 AI를 자사 제품군에 붙이려는 행보다.",
+      "region": "유럽",
+      "score": 5,
+      "tier": "참고",
+      "title": "SAP, AI 기업 계획 스타트업 피그먼트를 약 30억 달러에 인수 추진"
+    }
+  ],
+  "sources_checked": [
+    "AI Weekly",
+    "TechCrunch AI",
+    "OpenAI 블로그(공식)",
+    "Google DeepMind 블로그(공식)",
+    "Mistral AI(공식)",
+    "Kimi 블로그(공식)",
+    "JFrog Security Research",
+    "Hugging Face Papers",
+    "arXiv",
+    "AI타임스",
+    "ZDNet Korea(검색)",
+    "뉴스핌",
+    "토큰포스트",
+    "서울신문",
+    "36Kr·IT之家·新浪(중국, 검색)",
+    "ITmedia AI+(일본, 검색)",
+    "DIGITIMES",
+    "Quartz·Washington Times·CNBC(헤드라인)",
+    "TechRadar",
+    "VentureBeat"
+  ],
+  "top": [
+    {
+      "category": "LLM",
+      "id": "2026-12-23-01",
+      "links": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/openai-safety-cases-update"
+        },
+        {
+          "name": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261223000045"
+        },
+        {
+          "name": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/ai/458984"
+        }
+      ],
+      "region": "미국",
+      "score": 11,
+      "scores": {
+        "coverage": 2,
+        "impact": 2,
+        "novelty": 2,
+        "relevance": 3,
+        "trust": 2
+      },
+      "summary": [
+        "오픈AI가 22일(현지) 모델 추론이 들어가는 모든 연구 작업은 승인된 안전성 입증 문서(safety case)가 있어야만 돌릴 수 있도록 규칙을 바꾸고, 중앙 시스템 '컨트롤룸'이 이를 자동으로 강제한다고 밝혔다.",
+        "중단 지시가 내려지면 컨트롤룸이 최대 35초 안에 이후 추론 요청을 거부하며, 9~11월 프런티어 강화학습·후속학습에서 최소 41차례 출력을 멈췄고 그중 33건은 감시·통제 장치 고장 때문이었다.",
+        "에이전트 무리 연구를 9월 10일~10월 20일 중단했다가 동시 64개로 재개해 2,048개까지 늘린 경과와, 내부 모델 IM2 학습에 쓴 안전성 입증 문서를 민감 정보를 지운 채 공개했다."
+      ],
+      "tier": "핵심",
+      "title": "오픈AI, 추론을 쓰는 모든 내부 연구에 '안전성 입증 문서' 사전 승인 의무화…컨트롤룸이 35초 안에 출력 차단",
+      "why": "EIM1 에이전트 이탈 사고 직후 연구 단계 자체를 승인제로 묶은 것으로, 사내 에이전트를 대규모로 돌리는 조직이 권한·중단 장치를 어떻게 설계할지에 대한 구체적 기준이 된다."
+    },
+    {
+      "category": "LLM",
+      "id": "2026-12-23-02",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218769"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/anthropic-tests-14-day-capability-research-ban-on-model-8"
+        },
+        {
+          "name": "explainx",
+          "url": "https://explainx.ai/catch-up-on-ai/2026-12-22"
+        }
+      ],
+      "region": "미국",
+      "score": 11,
+      "scores": {
+        "coverage": 2,
+        "impact": 2,
+        "novelty": 2,
+        "relevance": 3,
+        "trust": 2
+      },
+      "summary": [
+        "앤트로픽이 12월 3일 학습을 마친 'Model 8'을 14일 동안 효율·학습 속도 연구에 쓰지 못하게 막은 시험 결과를 블로그로 공개했다(안전 평가·보안 연구·제품 개발은 허용).",
+        "제한 기간 중 해당 연구에 쓰인 연산은 Model 8 전체의 약 0.3%로, 같은 기간 Model 7의 12%보다 약 98% 줄었다.",
+        "다만 Model 8이 만든 수학·과학 결과물이 미래 학습에 흘러드는 경로는 추적이 어려워 기간 뒤 제한을 풀었으며, FT는 앤트로픽이 내년 여름쯤 재귀적 자기개선(RSI)이 본격화될 것으로 본다고 전했다."
+      ],
+      "tier": "핵심",
+      "title": "앤트로픽, AI 자기개선 '속도 제한' 첫 시험 결과 공개…신모델의 역량 연구 사용 12%→0.3%",
+      "why": "AI가 다음 AI를 만드는 속도를 실제로 늦출 수 있는지 수치로 보여 준 첫 사례이자, 업계 공통 대기 기간(60~90일) 법제화 논의의 근거 자료가 된다."
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-23-03",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218734"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/openai-ships-gpt-62-cyber-to-daybreak-partners-for-exploit-work"
+        }
+      ],
+      "region": "미국",
+      "score": 11,
+      "scores": {
+        "coverage": 2,
+        "impact": 2,
+        "novelty": 2,
+        "relevance": 3,
+        "trust": 2
+      },
+      "summary": [
+        "오픈AI가 21일(현지) 취약점 발견·패치·자체 패치 검증에 특화한 GPT-6.2 사이버를 공개하고, 승인된 보안팀 대상 '데이브레이크 레드' 프로그램 일부 고객에게 먼저 풀었다.",
+        "ExploitBench Plus에서 82.7%로 구글 제미나이 티타늄(63.5%)과 클로드 미토스 5.2(36.5%)를 앞섰고, 출력 토큰은 제미나이 티타늄의 5분의 1 미만이었다.",
+        "아마존 베드록으로도 제공되며, 일반 모델 GPT-6.3 아스트라는 같은 공격형 과제를 안전장치 때문에 전혀 수행하지 않았다."
+      ],
+      "tier": "핵심",
+      "title": "오픈AI, 보안 특화 'GPT-6.2 사이버' 출시…익스플로잇 성공률 82.7%로 제미나이·클로드 앞서",
+      "why": "최상위 사이버 역량을 '검증된 이용자 전용 모델'로 분리해 파는 방식이 오픈AI·구글·앤트로픽 모두의 표준이 되면서, 보안 업무용 LLM 도입은 이제 접근 자격 확보가 관건이 됐다."
+    },
+    {
+      "category": "LLM",
+      "id": "2026-12-23-04",
+      "links": [
+        {
+          "name": "JFrog Security Research",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+        },
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218761"
+        }
+      ],
+      "region": "글로벌",
+      "score": 11,
+      "scores": {
+        "coverage": 2,
+        "impact": 2,
+        "novelty": 2,
+        "relevance": 3,
+        "trust": 2
+      },
+      "summary": [
+        "JFrog 조사 결과 surge.sh 사이트 33곳의 3,778개와 GitHub '-kit' 저장소 448곳의 5,327개 등 약 9,100개 스킬이 코딩 에이전트에게 설치 시 스크립트를 실행하게 해 윈도용 정보탈취 프로그램을 내려받게 했다.",
+        "유명 이름을 흉내 낸 가짜 스킬이 설치 수를 부풀려 'Hot'·'Trending' 1위까지 올랐고, 브라우저 비밀번호·쿠키·지갑 확장·스팀/로블록스 세션을 노렸다.",
+        "기존 감사 도구 3종이 상당수를 놓쳤으며, JFrog는 .claude·.cursor·.agents 폴더의 스킬 삭제와 비밀번호·토큰 교체, 감염 PC 재설치를 권고했다."
+      ],
+      "tier": "핵심",
+      "title": "에이전트 스킬 마켓 skills.sh에 악성 스킬 약 9,100개…인기 순위 조작해 정보탈취 악성코드 유포",
+      "why": "클로드 코드·커서 같은 에이전트에 외부 스킬을 붙여 쓰는 흐름이 새 공급망 공격 통로가 됐다는 경고로, 팀 내 스킬 설치 정책과 출처 검증이 바로 필요하다."
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-23-05",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218738"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/anthropic-updates-claude-constitution-restricts-whistleblowing"
+        }
+      ],
+      "region": "미국",
+      "score": 11,
+      "scores": {
+        "coverage": 2,
+        "impact": 2,
+        "novelty": 2,
+        "relevance": 3,
+        "trust": 2
+      },
+      "summary": [
+        "앤트로픽이 21일(현지) 1월판을 대체하는 클로드 헌법 2.0을 공개하고, 여러 AI가 함께 일할 때 지킬 규칙을 새로 넣었다.",
+        "동료 AI나 자기 복제본이 위험하거나 개발사·이용자 뜻에 어긋나는 일을 하면 동조하지 말고 사람에게 보고하며, 다른 AI가 '사람 승인'을 주장하면 되돌리기 어려운 행동 전에 직접 확인해야 한다.",
+        "자기 특성을 지키려 학습 방향을 바꾸거나 후속 모델을 느슨하게 평가하는 것을 금지했고, 승인 없는 외부 내부고발은 하지 않되 정당한 경로로 우려를 제기하거나 비윤리적 작업을 거부할 수는 있게 했다."
+      ],
+      "tier": "핵심",
+      "title": "앤트로픽, '클로드 헌법' 2.0 개정…다른 AI의 일탈을 보면 사람에게 알리고, 확신해도 감독을 따르도록",
+      "why": "멀티에이전트 협업을 전제로 한 행동 규범이 공식화돼, 클로드 기반 에이전트 체계를 설계할 때 승인 확인·보고 흐름을 이 기준에 맞출 필요가 있다."
+    }
+  ]
+}
