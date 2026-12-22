@@ -1,0 +1,180 @@
+{
+  "type": "morning",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T06:45:00+09:00",
+  "analysis": {
+    "kospi_prediction": "하락",
+    "kospi_change_range": "-1.5~-0.4%",
+    "kospi_confidence": "보통",
+    "kospi_reason": "전일 2.2% 급락에 일부 반영됐으나 SOX 4.6%↓·엔비디아 등급 강등으로 반도체 매도 압력 지속 전망",
+    "us_market_summary": "나스닥 1.08%↓, SOX 4.57% 급락에 5일 만에 하락",
+    "kospi_news_summary": "美 대중 수출통제법 여파로 SOX 4.6% 급락, 국내 반도체 추가 부담",
+    "kospi_news": [
+      {
+        "summary": "美 반도체지수 4.57%↓, 나스닥 1.08% 하락",
+        "source": "서울신문",
+        "url": "https://www.seoul.co.kr/news/economy/2026/12/23/20261223500005"
+      },
+      {
+        "summary": "S&P, 엔비디아 신용등급 AA-로 한 단계 낮춰",
+        "source": "파이낸셜뉴스",
+        "url": "https://www.fnnews.com/news/202612230219405556"
+      },
+      {
+        "summary": "코스피 2.21%↓ 5173, 외국인 13일째 순매도",
+        "source": "뉴스핌",
+        "url": "https://www.newspim.com/news/view/20261222000968"
+      },
+      {
+        "summary": "원/달러 1339.3원, 6.9원 올라 나흘 만에 반등",
+        "source": "아시아경제",
+        "url": "https://view.asiae.co.kr/article/2026122215364503609"
+      },
+      {
+        "summary": "美 10년물 5% 상회 속 23일 PCE 물가 발표 대기",
+        "source": "블록미디어",
+        "url": "https://www.blockmedia.co.kr/archives/1182062"
+      }
+    ],
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "prediction": "하락",
+        "reason": "SOX 급락과 외국인 매도 지속에 약세 예상, 낙폭은 제한적",
+        "factors": [
+          {
+            "summary": "美 반도체주 급락, 국내 반도체 투심 위축",
+            "impact": "악재",
+            "url": "https://www.seoul.co.kr/news/economy/2026/12/23/20261223500005"
+          },
+          {
+            "summary": "시안 공장은 낸드 전용, HBM과 무관해 영향 제한",
+            "impact": "중립",
+            "url": "https://news.mtn.co.kr/article/2026122216022080911"
+          },
+          {
+            "summary": "외국인 이달 반도체 투톱 집중 매도 이어져",
+            "impact": "악재",
+            "url": "https://biz.sbs.co.kr/amp/article/20000353894"
+          }
+        ]
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "prediction": "하락",
+        "reason": "하이닉스 ADR 4.6%↓·엔비디아 약세로 추가 하락 압력",
+        "factors": [
+          {
+            "summary": "美서 하이닉스 ADR 4.59%, 엔비디아 4.6% 하락",
+            "impact": "악재",
+            "url": "https://www.seoul.co.kr/news/economy/2026/12/23/20261223500005"
+          },
+          {
+            "summary": "수출통제법, HBM을 D램 대역폭 기준에 포함",
+            "impact": "악재",
+            "url": "https://www.vlsi.kr/ko/samsung-sk-hynix-stock-falling-kospi-export-controls-ko/"
+          },
+          {
+            "summary": "기존 중국 팹은 장비 통제 대상서 제외 해석",
+            "impact": "중립",
+            "url": "https://www.vlsi.kr/ko/samsung-sk-hynix-stock-falling-kospi-export-controls-ko/"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_data": {
+    "news_window": {
+      "from": "2026-12-22T07:00:00+09:00",
+      "to": "2026-12-23T07:00:00+09:00"
+    },
+    "us_market": {
+      "sp500": {
+        "price": 7318.07,
+        "changePct": -0.42
+      },
+      "nasdaq": {
+        "price": 24745.98,
+        "changePct": -1.08
+      },
+      "dow": {
+        "price": 49781.23,
+        "changePct": -0.04
+      },
+      "sox": {
+        "price": 9662.64,
+        "changePct": -4.57
+      },
+      "usdkrw": {
+        "price": 1339.3,
+        "changePct": 0.52
+      }
+    },
+    "kospi_prev": {
+      "price": 5173.41,
+      "changePct": -2.21
+    },
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "price": 178900,
+        "changePct": -3.61
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "price": 1182000,
+        "changePct": -5.21
+      }
+    ],
+    "sources": [
+      {
+        "name": "서울신문(미국 증시 마감)",
+        "url": "https://www.seoul.co.kr/news/economy/2026/12/23/20261223500005"
+      },
+      {
+        "name": "블록미디어(뉴욕증시 마감)",
+        "url": "https://www.blockmedia.co.kr/archives/1182532"
+      },
+      {
+        "name": "파이낸셜뉴스",
+        "url": "https://www.fnnews.com/news/202612230219405556"
+      },
+      {
+        "name": "뉴스핌(코스피 마감)",
+        "url": "https://www.newspim.com/news/view/20261222000968"
+      },
+      {
+        "name": "아시아경제(환율)",
+        "url": "https://view.asiae.co.kr/article/2026122215364503609"
+      },
+      {
+        "name": "블록미디어(채권·달러)",
+        "url": "https://www.blockmedia.co.kr/archives/1182062"
+      },
+      {
+        "name": "Investing.com",
+        "url": "https://kr.investing.com/news/stock-market-news/article-2217363"
+      },
+      {
+        "name": "MTN",
+        "url": "https://news.mtn.co.kr/article/2026122216022080911"
+      },
+      {
+        "name": "SBS Biz",
+        "url": "https://biz.sbs.co.kr/amp/article/20000353894"
+      },
+      {
+        "name": "Daily Silicon",
+        "url": "https://www.vlsi.kr/ko/samsung-sk-hynix-stock-falling-kospi-export-controls-ko/"
+      },
+      {
+        "name": "MTN(휴장일)",
+        "url": "https://news.mtn.co.kr/article/2026121710063167746"
+      }
+    ]
+  }
+}
