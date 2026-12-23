@@ -1,0 +1,74 @@
+{
+  "type": "afternoon",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T16:00:00+09:00",
+  "analysis": {
+    "kospi_predicted": "하락",
+    "kospi_actual": "상승",
+    "kospi_change_text": "▲0.97%",
+    "kospi_match": "빗나감",
+    "kospi_miss_reason": "전일 2.2% 급락에 수출통제 악재가 이미 반영됐고 中 기존 공장 예외 해석이 안도감을 줌. 기관 9596억원 순매수와 삼성전자 반등이 지수를 끌어올려 하락 예측이 빗나감",
+    "watchlist_accuracy": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "predicted": "하락",
+        "actual": "상승",
+        "change_text": "▲1.06%",
+        "match": "빗나감",
+        "reason": "전일 급락 뒤 저가매수와 기관 매수로 반등"
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "predicted": "하락",
+        "actual": "하락",
+        "change_text": "▼0.42%",
+        "match": "적중",
+        "reason": "장 초반 2%대 반등했으나 외국인 매도로 약세 마감"
+      }
+    ],
+    "overall_accuracy": "1/3",
+    "accuracy": "부분적중",
+    "market_analysis": "美 반도체 급락에도 2% 갭상승 출발, 외국인이 장중 매도로 돌아서며 상승폭을 줄여 0.97% 상승 마감. 기관 약 9600억원 순매수·개인 매도, 삼성 계열 강세, 코스닥은 0.50%↓",
+    "lessons": "전일 급락으로 악재가 선반영된 날은 반발매수 가능성을 높게 보고 기관 수급을 함께 따질 것"
+  },
+  "raw_data": {
+    "kospi": {
+      "price": 5223.44,
+      "changePct": 0.97
+    },
+    "kosdaq": {
+      "price": 740.53,
+      "changePct": -0.5
+    },
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "price": 180800,
+        "changePct": 1.06
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "price": 1177000,
+        "changePct": -0.42
+      }
+    ],
+    "sources": [
+      {
+        "name": "위키트리(코스피 마감)",
+        "url": "https://www.wikitree.co.kr/articles/1185813"
+      },
+      {
+        "name": "이데일리(장중 시황)",
+        "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03824486645681472"
+      },
+      {
+        "name": "뉴스핌(개장 시황)",
+        "url": "https://www.newspim.com/news/view/20261223000271"
+      }
+    ]
+  }
+}
