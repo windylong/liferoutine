@@ -177,74 +177,74 @@
   },
   "afternoon": {
     "type": "afternoon",
-    "date": "2026-12-23",
-    "generated_at": "2026-12-23T16:00:00+09:00",
+    "date": "2026-12-24",
+    "generated_at": "2026-12-24T15:57:54+09:00",
     "analysis": {
-      "kospi_predicted": "하락",
+      "kospi_predicted": "상승",
       "kospi_actual": "상승",
-      "kospi_change_text": "▲0.97%",
-      "kospi_match": "빗나감",
-      "kospi_miss_reason": "전일 2.2% 급락에 수출통제 악재가 이미 반영됐고 中 기존 공장 예외 해석이 안도감을 줌. 기관 9596억원 순매수와 삼성전자 반등이 지수를 끌어올려 하락 예측이 빗나감",
+      "kospi_change_text": "▲0.44%",
+      "kospi_match": "적중",
+      "kospi_miss_reason": "美 반도체 반등과 칩법 완화 기대로 1.34% 갭상승 출발해 방향은 맞음. 다만 외국인 매도와 연휴 앞 차익실현에 상승폭이 0.44%로 줄어 예상 범위 하단에 그침",
       "watchlist_accuracy": [
         {
           "code": "005930",
           "name": "삼성전자",
-          "predicted": "하락",
+          "predicted": "상승",
           "actual": "상승",
-          "change_text": "▲1.06%",
-          "match": "빗나감",
-          "reason": "전일 급락 뒤 저가매수와 기관 매수로 반등"
+          "change_text": "▲1.60%",
+          "match": "적중",
+          "reason": "美 반도체 반등 효과가 이어지며 강세 유지"
         },
         {
           "code": "000660",
           "name": "SK하이닉스",
-          "predicted": "하락",
-          "actual": "하락",
-          "change_text": "▼0.42%",
-          "match": "적중",
-          "reason": "장 초반 2%대 반등했으나 외국인 매도로 약세 마감"
+          "predicted": "상승",
+          "actual": "보합",
+          "change_text": "▲0.08%",
+          "match": "빗나감",
+          "reason": "장 초반 올랐으나 외국인 매도에 상승분 대부분 반납"
         }
       ],
-      "overall_accuracy": "1/3",
-      "accuracy": "부분적중",
-      "market_analysis": "美 반도체 급락에도 2% 갭상승 출발, 외국인이 장중 매도로 돌아서며 상승폭을 줄여 0.97% 상승 마감. 기관 약 9600억원 순매수·개인 매도, 삼성 계열 강세, 코스닥은 0.50%↓",
-      "lessons": "전일 급락으로 악재가 선반영된 날은 반발매수 가능성을 높게 보고 기관 수급을 함께 따질 것"
+      "overall_accuracy": "2/3",
+      "accuracy": "적중",
+      "market_analysis": "미·중 무역휴전 연장에 1%대 상승 출발했으나 외국인 순매도로 폭을 줄여 0.44% 강보합 마감. 기관이 1조원대 순매수, 현대차·IT서비스·통신 강세, 코스닥 0.45%↓",
+      "lessons": "외국인 매도가 이어지는 연휴 직전 장은 갭상승 후 상승폭 반납 가능성을 반영할 것"
     },
     "raw_data": {
       "kospi": {
-        "price": 5223.44,
-        "changePct": 0.97
+        "price": 5246.43,
+        "changePct": 0.44
       },
       "kosdaq": {
-        "price": 740.53,
-        "changePct": -0.5
+        "price": 737.23,
+        "changePct": -0.45
       },
       "watchlist": [
         {
           "code": "005930",
           "name": "삼성전자",
-          "price": 180800,
-          "changePct": 1.06
+          "price": 183700,
+          "changePct": 1.6
         },
         {
           "code": "000660",
           "name": "SK하이닉스",
-          "price": 1177000,
-          "changePct": -0.42
+          "price": 1178000,
+          "changePct": 0.08
         }
       ],
       "sources": [
         {
-          "name": "위키트리(코스피 마감)",
-          "url": "https://www.wikitree.co.kr/articles/1185813"
+          "name": "파이낸셜뉴스(코스피·코스닥 마감·종목·수급)",
+          "url": "https://www.fnnews.com/news/202612241538094057"
         },
         {
-          "name": "이데일리(장중 시황)",
-          "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03824486645681472"
+          "name": "서플(마감 시황·수급·환율)",
+          "url": "https://supple.kr/news/cmy17c7981s5oqe25ukbaottm"
         },
         {
-          "name": "뉴스핌(개장 시황)",
-          "url": "https://www.newspim.com/news/view/20261223000271"
+          "name": "이데일리(장중 수급·현대차그룹 강세)",
+          "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03758886645681800"
         }
       ]
     }
