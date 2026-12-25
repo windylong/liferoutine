@@ -11,76 +11,12 @@
   },
   "afternoon": {
     "type": "afternoon",
-    "date": "2026-12-24",
-    "generated_at": "2026-12-24T15:57:54+09:00",
+    "date": "2026-12-25",
+    "generated_at": "2026-12-25T15:51:43+09:00",
     "analysis": {
-      "kospi_predicted": "상승",
-      "kospi_actual": "상승",
-      "kospi_change_text": "▲0.44%",
-      "kospi_match": "적중",
-      "kospi_miss_reason": "美 반도체 반등과 칩법 완화 기대로 1.34% 갭상승 출발해 방향은 맞음. 다만 외국인 매도와 연휴 앞 차익실현에 상승폭이 0.44%로 줄어 예상 범위 하단에 그침",
-      "watchlist_accuracy": [
-        {
-          "code": "005930",
-          "name": "삼성전자",
-          "predicted": "상승",
-          "actual": "상승",
-          "change_text": "▲1.60%",
-          "match": "적중",
-          "reason": "美 반도체 반등 효과가 이어지며 강세 유지"
-        },
-        {
-          "code": "000660",
-          "name": "SK하이닉스",
-          "predicted": "상승",
-          "actual": "보합",
-          "change_text": "▲0.08%",
-          "match": "빗나감",
-          "reason": "장 초반 올랐으나 외국인 매도에 상승분 대부분 반납"
-        }
-      ],
-      "overall_accuracy": "2/3",
-      "accuracy": "적중",
-      "market_analysis": "미·중 무역휴전 연장에 1%대 상승 출발했으나 외국인 순매도로 폭을 줄여 0.44% 강보합 마감. 기관이 1조원대 순매수, 현대차·IT서비스·통신 강세, 코스닥 0.45%↓",
-      "lessons": "외국인 매도가 이어지는 연휴 직전 장은 갭상승 후 상승폭 반납 가능성을 반영할 것"
+      "market_closed": true,
+      "closed_reason": "성탄절"
     },
-    "raw_data": {
-      "kospi": {
-        "price": 5246.43,
-        "changePct": 0.44
-      },
-      "kosdaq": {
-        "price": 737.23,
-        "changePct": -0.45
-      },
-      "watchlist": [
-        {
-          "code": "005930",
-          "name": "삼성전자",
-          "price": 183700,
-          "changePct": 1.6
-        },
-        {
-          "code": "000660",
-          "name": "SK하이닉스",
-          "price": 1178000,
-          "changePct": 0.08
-        }
-      ],
-      "sources": [
-        {
-          "name": "파이낸셜뉴스(코스피·코스닥 마감·종목·수급)",
-          "url": "https://www.fnnews.com/news/202612241538094057"
-        },
-        {
-          "name": "서플(마감 시황·수급·환율)",
-          "url": "https://supple.kr/news/cmy17c7981s5oqe25ukbaottm"
-        },
-        {
-          "name": "이데일리(장중 수급·현대차그룹 강세)",
-          "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03758886645681800"
-        }
-      ]
-    }
+    "raw_data": {}
   }
 }

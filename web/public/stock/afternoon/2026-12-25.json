@@ -1,0 +1,10 @@
+{
+  "type": "afternoon",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:51:43+09:00",
+  "analysis": {
+    "market_closed": true,
+    "closed_reason": "성탄절"
+  },
+  "raw_data": {}
+}
