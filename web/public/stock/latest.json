@@ -1,13 +1,175 @@
 {
   "morning": {
     "type": "morning",
-    "date": "2026-12-25",
-    "generated_at": "2026-12-25T06:21:15+09:00",
+    "date": "2026-12-28",
+    "generated_at": "2026-12-28T06:22:13+09:00",
     "analysis": {
-      "market_closed": true,
-      "closed_reason": "성탄절"
+      "kospi_prediction": "보합",
+      "kospi_change_range": "-0.5~+0.3%",
+      "kospi_confidence": "낮음",
+      "kospi_reason": "美 지수 최고치·HBM4E 소식은 우호적이나 SOX 0.9%↓·칩법 서명 방침과 대주주 양도세 매물이 상쇄",
+      "us_market_summary": "무역휴전 연장에 다우·S&P 최고치, 반도체만 약세",
+      "kospi_news_summary": "트럼프 칩 수출통제법 서명 방침에 반도체 부담, 오늘 배당 매수 마감",
+      "kospi_news": [
+        {
+          "summary": "미중 휴전 연장에 다우 0.86%↑, S&P 최고치",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/world/2026/12/25/2026122503454784105"
+        },
+        {
+          "summary": "트럼프, 대중 칩 수출통제법 서명 방침…中 반발",
+          "source": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2665345"
+        },
+        {
+          "summary": "오늘 배당 매수 마감·대주주 판정, 29일 배당락",
+          "source": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2665252"
+        },
+        {
+          "summary": "31일 FOMC 의사록 공개, 추가 긴축 경계 지속",
+          "source": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2665252"
+        },
+        {
+          "summary": "하이닉스 HBM4E 양산·삼성 12단 퀄 통과",
+          "source": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026122716420334822"
+        }
+      ],
+      "watchlist": [
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "prediction": "상승",
+          "reason": "HBM4E 퀄 통과와 고배당 매수 마감일 수요가 칩법 부담 상쇄",
+          "factors": [
+            {
+              "summary": "HBM4E 12단 고객사 품질검증 완료",
+              "impact": "호재",
+              "url": "https://view.asiae.co.kr/article/2026122716420334822"
+            },
+            {
+              "summary": "오늘이 배당 받을 마지막 매수일, 배당 대폭 확대 전망",
+              "impact": "호재",
+              "url": "https://www.fnnews.com/news/202612271332307657"
+            },
+            {
+              "summary": "美 대중 칩 수출통제법 서명 방침에 업종 부담",
+              "impact": "악재",
+              "url": "https://www.etoday.co.kr/news/view/2665345"
+            }
+          ]
+        },
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "prediction": "하락",
+          "reason": "ADR 2.4% 약세·칩법 서명 방침 부담, 양산 호재로 낙폭 제한",
+          "factors": [
+            {
+              "summary": "HBM4E 8단 양산 개시, 일정 앞당겨",
+              "impact": "호재",
+              "url": "https://view.asiae.co.kr/article/2026122716420334822"
+            },
+            {
+              "summary": "칩법 서명 방침 후 하이닉스 ADR 2.4% 하락",
+              "impact": "악재",
+              "url": "https://www.etoday.co.kr/news/view/2665345"
+            },
+            {
+              "summary": "내년 HBM 점유율 46→37% 하락 전망",
+              "impact": "악재",
+              "url": "https://view.asiae.co.kr/article/2026122716420334822"
+            }
+          ]
+        }
+      ]
     },
-    "raw_data": {}
+    "raw_data": {
+      "news_window": {
+        "from": "2026-12-24T15:30:00+09:00",
+        "to": "2026-12-28T07:00:00+09:00"
+      },
+      "us_market": {
+        "sp500": {
+          "price": 7430.93,
+          "changePct": 0.71
+        },
+        "nasdaq": {
+          "price": 25187.15,
+          "changePct": 0.63
+        },
+        "dow": {
+          "price": 50539.15,
+          "changePct": 0.86
+        },
+        "sox": {
+          "price": null,
+          "changePct": -0.9
+        },
+        "usdkrw": {
+          "price": 1335.4,
+          "changePct": -0.26
+        }
+      },
+      "kospi_prev": {
+        "price": 5246.43,
+        "changePct": 0.44
+      },
+      "watchlist": [
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "price": 183700,
+          "changePct": 1.6
+        },
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "price": 1178000,
+          "changePct": 0.08
+        }
+      ],
+      "sources": [
+        {
+          "name": "머니투데이(뉴욕증시 마감·SOX)",
+          "url": "https://www.mt.co.kr/world/2026/12/25/2026122503454784105"
+        },
+        {
+          "name": "La Nacion/AP(美 3대 지수 종가)",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/"
+        },
+        {
+          "name": "뉴시스(원·달러 마감)",
+          "url": "https://newsis.com/view/NISX20261224_0003923369"
+        },
+        {
+          "name": "파이낸셜뉴스(코스피 마감·종목)",
+          "url": "https://www.fnnews.com/news/202612241538094057"
+        },
+        {
+          "name": "전기신문(삼성전자 종가)",
+          "url": "https://news.jkn.co.kr/post/1193142"
+        },
+        {
+          "name": "이투데이(칩법 서명·하이닉스 ADR)",
+          "url": "https://www.etoday.co.kr/news/view/2665345"
+        },
+        {
+          "name": "이투데이(주간 증시 전망)",
+          "url": "https://www.etoday.co.kr/news/view/2665252"
+        },
+        {
+          "name": "아시아경제(HBM4E)",
+          "url": "https://view.asiae.co.kr/article/2026122716420334822"
+        },
+        {
+          "name": "파이낸셜뉴스(삼성 배당)",
+          "url": "https://www.fnnews.com/news/202612271332307657"
+        }
+      ]
+    }
   },
   "afternoon": {
     "type": "afternoon",
