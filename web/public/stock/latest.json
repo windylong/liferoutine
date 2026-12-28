@@ -173,12 +173,80 @@
   },
   "afternoon": {
     "type": "afternoon",
-    "date": "2026-12-25",
-    "generated_at": "2026-12-25T15:51:43+09:00",
+    "date": "2026-12-28",
+    "generated_at": "2026-12-28T16:05:00+09:00",
     "analysis": {
-      "market_closed": true,
-      "closed_reason": "성탄절"
+      "kospi_predicted": "보합",
+      "kospi_actual": "하락",
+      "kospi_change_text": "▼2.05%",
+      "kospi_match": "빗나감",
+      "kospi_miss_reason": "칩 수출통제법 자동 발효 우려로 반도체 대형주가 급락하고 배당 막차·대주주 절세 매도로 개인이 2조원대를 팔아 낙폭이 예상 범위를 크게 넘음",
+      "watchlist_accuracy": [
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "predicted": "상승",
+          "actual": "하락",
+          "change_text": "▼2.72%",
+          "match": "빗나감",
+          "reason": "배당 막차 수요보다 칩법·반도체 약세 부담이 더 컸음"
+        },
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "predicted": "하락",
+          "actual": "하락",
+          "change_text": "▼3.74%",
+          "match": "적중",
+          "reason": "ADR 약세·칩법 부담 반영은 맞았으나 낙폭은 과소평가"
+        }
+      ],
+      "overall_accuracy": "1/3",
+      "accuracy": "부분적중",
+      "market_analysis": "약세 출발 후 오전 5,234까지 회복했으나 오후 반도체·현대차 낙폭이 커져 5,139 마감. 개인 2.2조 순매도, 기관 1.7조·외국인 0.55조 순매수. 코스닥은 강보합",
+      "lessons": "연말 대주주 매도일엔 개인 매물 압력과 반도체 규제 악재의 동반 영향을 더 크게 볼 것"
     },
-    "raw_data": {}
+    "raw_data": {
+      "kospi": {
+        "price": 5139.09,
+        "changePct": -2.05
+      },
+      "kosdaq": {
+        "price": 737.7,
+        "changePct": 0.06
+      },
+      "watchlist": [
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "price": 178700,
+          "changePct": -2.72
+        },
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "price": 1134000,
+          "changePct": -3.74
+        }
+      ],
+      "sources": [
+        {
+          "name": "EBN(코스피·코스닥 마감·수급·종목)",
+          "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1735314"
+        },
+        {
+          "name": "국제뉴스(마감·칩법·배당 수급)",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3794504"
+        },
+        {
+          "name": "한강타임즈(지수 마감)",
+          "url": "https://www.hg-times.com/news/articleView.html?idxno=308204"
+        },
+        {
+          "name": "이투데이(장초반 수급)",
+          "url": "https://www.etoday.co.kr/news/view/2665653"
+        }
+      ]
+    }
   }
 }
