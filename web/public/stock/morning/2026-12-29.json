@@ -1,0 +1,172 @@
+{
+  "type": "morning",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T06:35:00+09:00",
+  "analysis": {
+    "kospi_prediction": "하락",
+    "kospi_change_range": "-0.7~-1.6%",
+    "kospi_confidence": "보통",
+    "kospi_reason": "이론 배당락 약 1.15%(삼성전자 비중 91%)에 美 칩주 약세·수출통제법 발효 부담이 겹침",
+    "us_market_summary": "칩 수출통제법 발효·쿠바 공습에 3대 지수 소폭 하락",
+    "kospi_news_summary": "29일 배당락에 코스피 이론 낙폭 약 1.15%, 대부분 삼성전자 몫",
+    "kospi_news": [
+      {
+        "summary": "배당락일, 코스피 이론 하락폭 약 1.15%",
+        "source": "톱스타뉴스(대신증권 인용)",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311768"
+      },
+      {
+        "summary": "대신證, 배당락 낙폭 60p 안팎 추산·5138 지지선",
+        "source": "이투데이",
+        "url": "https://www.etoday.co.kr/news/view/2665581"
+      },
+      {
+        "summary": "트럼프, 칩 수출통제법 서명 없이 발효 용인",
+        "source": "이슈온",
+        "url": "https://www.issueon.co.kr/news/articleView.html?idxno=14657"
+      },
+      {
+        "summary": "전일 코스피 2.05% 급락, 개인 2.1조 순매도",
+        "source": "비즈니스코리아",
+        "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284789"
+      },
+      {
+        "summary": "뉴욕증시, 칩 규제·쿠바 공습에 나스닥 0.38%↓",
+        "source": "블록미디어",
+        "url": "https://www.blockmedia.co.kr/archives/1184423"
+      }
+    ],
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "prediction": "하락",
+        "reason": "주당 배당 반영으로 3%대 이론 배당락, 칩 규제 부담 지속",
+        "factors": [
+          {
+            "summary": "오늘 배당락, 이론가 약 3.5% 하락 효과",
+            "impact": "악재",
+            "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311768"
+          },
+          {
+            "summary": "1월 8일 4분기 실적 발표가 반등 분수령",
+            "impact": "중립",
+            "url": "https://www.etoday.co.kr/news/view/2665581"
+          },
+          {
+            "summary": "시안 공장 장비 반입 승인 31일 만료 앞둬",
+            "impact": "악재",
+            "url": "https://www.g-enews.com/article/World/2026/12/202612261723476575fbbec65dfb_1"
+          }
+        ]
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "prediction": "하락",
+        "reason": "마이크론 등 美 메모리주 약세와 실적 전망 하향이 부담",
+        "factors": [
+          {
+            "summary": "美 칩 수출통제법 새해 발효로 투자심리 위축",
+            "impact": "악재",
+            "url": "https://www.issueon.co.kr/news/articleView.html?idxno=14657"
+          },
+          {
+            "summary": "하나證, 내년 영업익 전망 약 16조원 하향",
+            "impact": "악재",
+            "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311793"
+          },
+          {
+            "summary": "D램·HBM 2029년까지 사실상 완판",
+            "impact": "호재",
+            "url": "https://www.g-enews.com/article/World/2026/12/202612261723476575fbbec65dfb_1"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_data": {
+    "news_window": {
+      "from": "2026-12-28T07:00:00+09:00",
+      "to": "2026-12-29T07:00:00+09:00"
+    },
+    "us_market": {
+      "sp500": {
+        "price": 7418.97,
+        "changePct": -0.16
+      },
+      "nasdaq": {
+        "price": 25090.6,
+        "changePct": -0.38
+      },
+      "dow": {
+        "price": 50481.9,
+        "changePct": -0.11
+      },
+      "sox": {
+        "price": null,
+        "changePct": null
+      },
+      "usdkrw": {
+        "price": 1335.8,
+        "changePct": 0.13
+      }
+    },
+    "kospi_prev": {
+      "price": 5139.09,
+      "changePct": -2.05
+    },
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "price": 178700,
+        "changePct": -2.72
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "price": 1134000,
+        "changePct": -3.74
+      }
+    ],
+    "sources": [
+      {
+        "name": "블록미디어(뉴욕증시 마감)",
+        "url": "https://www.blockmedia.co.kr/archives/1184423"
+      },
+      {
+        "name": "TheStreet(장중 SOX·금리·마이크론)",
+        "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+      },
+      {
+        "name": "비즈니스코리아(코스피·환율·종목 마감)",
+        "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284789"
+      },
+      {
+        "name": "톱스타뉴스(배당락 추정)",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311768"
+      },
+      {
+        "name": "이투데이(대신증권 전망)",
+        "url": "https://www.etoday.co.kr/news/view/2665581"
+      },
+      {
+        "name": "이슈온(칩 수출통제법)",
+        "url": "https://www.issueon.co.kr/news/articleView.html?idxno=14657"
+      },
+      {
+        "name": "톱스타뉴스(하이닉스 전망 하향)",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311793"
+      },
+      {
+        "name": "글로벌이코노믹(중국 공장 승인 만료)",
+        "url": "https://www.g-enews.com/article/World/2026/12/202612261723476575fbbec65dfb_1"
+      },
+      {
+        "name": "MTN(증시 폐장 일정)",
+        "url": "https://news.mtn.co.kr/article/2026121710063167746"
+      }
+    ]
+  }
+}
