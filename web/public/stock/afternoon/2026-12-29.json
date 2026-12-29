@@ -1,0 +1,78 @@
+{
+  "type": "afternoon",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T16:10:00+09:00",
+  "analysis": {
+    "kospi_predicted": "하락",
+    "kospi_actual": "상승",
+    "kospi_change_text": "▲1.93%",
+    "kospi_match": "빗나감",
+    "kospi_miss_reason": "배당락 부담을 크게 봤으나 SOX 상승 전환·금리 하락과 전일 급락 뒤 저가매수, 대주주 절세 매도 해소가 겹쳐 반도체 중심으로 반등",
+    "watchlist_accuracy": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "predicted": "하락",
+        "actual": "상승",
+        "change_text": "▲1.34%",
+        "match": "빗나감",
+        "reason": "배당락 이론 낙폭을 반도체 반등 매수가 상쇄"
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "predicted": "하락",
+        "actual": "상승",
+        "change_text": "▲2.03%",
+        "match": "빗나감",
+        "reason": "美 반도체지수 반등·HBM4E 양산 소식이 우세"
+      }
+    ],
+    "overall_accuracy": "0/3",
+    "accuracy": "빗나감",
+    "market_analysis": "배당락에도 1%대 상승 출발 후 반도체 대형주가 반등을 이끌어 5,238 마감. 개인이 순매수하고 외국인·기관은 순매도. 코스닥은 바이오·2차전지 강세로 3%대 급등",
+    "lessons": "전일 급락 뒤 배당락일엔 기술적 반등과 매도 압력 해소를 더 반영하고 美 칩주 장중 흐름도 확인"
+  },
+  "raw_data": {
+    "kospi": {
+      "price": 5238.44,
+      "changePct": 1.93
+    },
+    "kosdaq": {
+      "price": 761.73,
+      "changePct": 3.26
+    },
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "price": 181100,
+        "changePct": 1.34
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "price": 1157000,
+        "changePct": 2.03
+      }
+    ],
+    "sources": [
+      {
+        "name": "스마트비즈(장 마감 지수·수급)",
+        "url": "https://www.smartbizn.com/news/articleView.html?idxno=163781"
+      },
+      {
+        "name": "위키트리(코스피 마감·종목 종가)",
+        "url": "https://www.wikitree.co.kr/articles/1187394"
+      },
+      {
+        "name": "한국경제(장 초반 반등 배경·환율)",
+        "url": "https://www.hankyung.com/article/2026122975406"
+      },
+      {
+        "name": "파이낸셜뉴스(오후 시황)",
+        "url": "https://www.fnnews.com/news/202612291425430076"
+      }
+    ]
+  }
+}
