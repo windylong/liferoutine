@@ -1,0 +1,424 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T08:00:00+09:00",
+  "headline": "구글이 성탄절 해킹으로 Gemini 4 모델 코드가 유출됐다고 공식 확인했고, 미니맥스도 AI 공격 모의훈련에서 내부망이 깊이 뚫렸다고 밝혀 AI 개발 환경 보안이 하루의 화두가 됐다. 미국에선 빅테크 AI CEO 5명이 2월 9일 하원 청문회 출석에 합의했고, 한국은 첫 휴머노이드 안전 가이드를 내놨다.",
+  "others": [
+    {
+      "category": "피지컬AI",
+      "id": "2026-12-30-06",
+      "links": [
+        {
+          "name": "PYMNTS",
+          "url": "https://pymnts.com/news/investment-tracker/2026/ant-groups-robbyant-raises-898-million-for-humanoid-robots"
+        },
+        {
+          "name": "insideAI News",
+          "url": "https://insideai.news/news/robotics/robbyant-funding-round/17809/"
+        }
+      ],
+      "one_line": "블룸버그에 따르면 로봇용 파운데이션 모델 개발과 상용화를 위해 첫 외부 투자를 받았으며, 금액은 보도마다 8.4억~8.98억 달러로 엇갈린다.",
+      "region": "중국",
+      "score": 9,
+      "tier": "핵심",
+      "title": "앤트그룹 로봇 자회사 로비앤트, 휴머노이드 사업에 약 9억 달러 조달…기업가치 29억 달러 이상"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-30-07",
+      "links": [
+        {
+          "name": "PYMNTS",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/court-filings-expose-internal-clashes-over-ai-safety-at-openai-and-anthropic/"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today"
+        }
+      ],
+      "one_line": "로드아일랜드 등 4개 주가 AI 기업 9곳을 상대로 낸 소송에서 나온 진술로, 두 회사는 주장에 동의하지 않는다고 반박했다(로이터 보도).",
+      "region": "미국",
+      "score": 9,
+      "tier": "핵심",
+      "title": "오픈AI·앤트로픽 전·현직 연구원 7명, 주 검찰 소송에 '출시 위해 안전 기준 낮췄다' 선서 진술"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-30-08",
+      "links": [
+        {
+          "name": "ZDNet Korea",
+          "url": "https://zdnet.co.kr/view/?no=20261229143721"
+        }
+      ],
+      "one_line": "파일 업무를 자동화하는 데스크톱 앱과 웹 작업을 돕는 브라우저 확장 두 형태로, DS부문도 도입을 검토 중이다.",
+      "region": "한국",
+      "score": 8,
+      "tier": "주목",
+      "title": "삼성전자 DX부문, 사내 업무용 AI 에이전트 '스피카(SPICA)' 첫 도입"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2026-12-30-09",
+      "links": [
+        {
+          "name": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.44721"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today"
+        }
+      ],
+      "one_line": "확산형 언어모델 계열로 대화를 끊지 않고 동시에 듣고 말하며 하위 작업을 넘기는 구조를 제안해 HF 데일리 페이퍼 상위에 올랐다.",
+      "paper_year": 2026,
+      "region": "중국",
+      "score": 8,
+      "tier": "주목",
+      "title": "[논문] 앤트그룹 inclusionAI 'LLaDA3.0-Live', 듣고 말하며 작업 위임까지 하는 실시간 전이중 음성 모델"
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2026-12-30-10",
+      "links": [
+        {
+          "name": "TechNode",
+          "url": "https://technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities"
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://unite.ai/agibot-unveils-nora-humanoid-concept-for-entertainment-and-retail"
+        }
+      ],
+      "one_line": "주하이 테마파크에서 춤과 표정 연기를 시연한 데모 모델로, 제조·물류 밖 서비스 시장을 겨냥한다.",
+      "region": "중국",
+      "score": 8,
+      "tier": "주목",
+      "title": "애지봇, 얼굴 자유도 29개 엔터테인먼트용 휴머노이드 'NORA' 공개…2027년 상용화"
+    },
+    {
+      "category": "기타",
+      "id": "2026-12-30-11",
+      "links": [
+        {
+          "name": "Startup Fortune",
+          "url": "https://startupfortune.com/an-anonymous-ai-proof-claims-a-huge-piece-of-the-langlands-program/"
+        },
+        {
+          "name": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/"
+        }
+      ],
+      "one_line": "MIT 서덜랜드 교수의 기계 검증 8개 중 5개를 통과했지만, 정리가 실제로 그 명제를 담고 있는지는 전문가 판단이 더 필요하다.",
+      "region": "글로벌",
+      "score": 8,
+      "tier": "주목",
+      "title": "익명 사용자, AI로 만든 'GL(n) 랭글랜즈 상호성' 증명 1,800만 줄 Lean 코드 공개…검증 진행 중"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-30-12",
+      "links": [
+        {
+          "name": "ZDNet Korea",
+          "url": "https://zdnet.co.kr/view/?no=20261229114353"
+        }
+      ],
+      "one_line": "공공 일자리 사업과 연계한 방문형 AI 교육 검토를 지시하며, 국산 AI 시스템 정착을 국가 핵심 과제로 꼽았다.",
+      "region": "한국",
+      "score": 7,
+      "tier": "주목",
+      "title": "이재명 대통령 'AI 역량 없으면 AI에 지배받아'…국무회의서 독자 AI 생태계·'모두의 AI' 육성 강조"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-30-13",
+      "links": [
+        {
+          "name": "ZDNet Korea",
+          "url": "https://zdnet.co.kr/view/?no=20261229212329"
+        },
+        {
+          "name": "ZDNet Korea(피클)",
+          "url": "https://zdnet.co.kr/view/?no=20261228214327"
+        }
+      ],
+      "one_line": "상위 10개 앱 중 생성형 AI는 챗GPT가 유일했고, 같은 조사에서 AI 비서 앱 '피클' 주간 사용자는 314만 명을 넘었다.",
+      "region": "한국",
+      "score": 7,
+      "tier": "주목",
+      "title": "와이즈앱 '2026 한국인이 많이 쓴 앱'…챗GPT 월평균 2,395만 명으로 10위, AI 캐릭터 채팅 '제타' 사용시간 7위"
+    },
+    {
+      "category": "기타",
+      "id": "2026-12-30-14",
+      "links": [
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-opens-new-doors-for-north-korean-it-operatives-in-japan-nikkei-probe"
+        }
+      ],
+      "one_line": "AI로 일본어 면접·업무를 처리하며 신분을 숨기는 사례를 추적한 보도로, 원격 채용 검증 강화가 과제로 제기됐다.",
+      "region": "일본",
+      "score": 7,
+      "tier": "주목",
+      "title": "닛케이 '생성형 AI가 일본 내 북한 IT 위장 취업자에게 새 문을 열어줬다'"
+    },
+    {
+      "category": "기타",
+      "id": "2026-12-30-15",
+      "links": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/"
+        }
+      ],
+      "one_line": "에이전트에게 장기 경영을 맡긴 실험으로, 일부는 크게 불렸지만 결과 편차가 커 장기 과제 신뢰성이 쟁점으로 남았다(ITmedia).",
+      "region": "중국",
+      "score": 7,
+      "tier": "주목",
+      "title": "알리바바 연구진, AI에 200만 엔 주고 온라인 상점 1년 운영 시뮬레이션…자산 14배 사례도"
+    },
+    {
+      "category": "기타",
+      "id": "2026-12-30-16",
+      "links": [
+        {
+          "name": "전자신문",
+          "url": "https://www.etnews.com/20261229000332"
+        }
+      ],
+      "one_line": "한글·워드·엑셀 문서를 한곳에서 편집하고 AI 작성·요약을 지원하는 오픈소스로, 국내 AI 기업도 자사 모델 지원에 나섰다.",
+      "region": "한국",
+      "score": 7,
+      "tier": "주목",
+      "title": "현직 국어교사가 바이브코딩으로 만든 무료 '이음오피스', 두 달 만에 16만 다운로드"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2026-12-30-17",
+      "links": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+        }
+      ],
+      "one_line": "오픈웨이트·추론 효율화로 사용 단가는 떨어지지만 인프라 비용은 커져, 네오클라우드 통합과 프런티어 랩의 응용 사업 전환이 예상된다는 분석이다.",
+      "region": "미국",
+      "score": 6,
+      "tier": "주목",
+      "title": "TechCrunch '2027년 AI는 쓰기엔 싸지고 만들기엔 비싸진다'"
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2026-12-30-18",
+      "links": [
+        {
+          "name": "SC World",
+          "url": "https://scworld.com/brief/donut-robotics-to-showcase-brain-controlled-humanoid-at-ces-2027"
+        },
+        {
+          "name": "HWBusters",
+          "url": "https://hwbusters.com/news/emotiv-donut-robotics-brain-controlled-humanoid-robot-ces-2027"
+        }
+      ],
+      "one_line": "EEG 헤드셋 착용자가 음성·조이스틱 없이 'cinnamon 2' 로봇을 움직이는 데모로, 거동이 어려운 사람의 보조 용도를 겨냥한다.",
+      "region": "일본",
+      "score": 6,
+      "tier": "주목",
+      "title": "일본 도넛로보틱스·이모티브, CES 2027서 뇌파로 조종하는 휴머노이드 시연 예정"
+    }
+  ],
+  "sources_checked": [
+    "AI Weekly",
+    "TechCrunch AI",
+    "Google 공식 블로그",
+    "Anthropic Newsroom",
+    "OpenAI(검색)",
+    "Hugging Face Papers",
+    "ZDNet Korea",
+    "전자신문",
+    "AI타임스(검색)",
+    "36Kr(검색)",
+    "TechNode",
+    "ITmedia AI+",
+    "Nikkei Asia",
+    "The Decoder(검색)",
+    "CNBC",
+    "The Hacker News",
+    "The Next Web",
+    "Unite.AI",
+    "UPI",
+    "MLex",
+    "PYMNTS",
+    "aienews 다이제스트"
+  ],
+  "top": [
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-30-01",
+      "links": [
+        {
+          "name": "Google 공식 블로그",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+        }
+      ],
+      "region": "미국",
+      "score": 12,
+      "scores": {
+        "coverage": 2,
+        "impact": 3,
+        "novelty": 2,
+        "relevance": 3,
+        "trust": 2
+      },
+      "summary": [
+        "구글이 12월 24~25일 제미나이 모델을 올려 둔 독립 클라우드 테스트 환경에 외부 공격자가 침입해, 두 상용 모델(Gemini 4 Hydrogen·Carbon) 버전의 코드 사본을 가져갔다고 29일 블로그와 SEC 8-K 공시로 밝혔다.",
+        "침입 경로는 '직원 자격증명과 관련된 취약점'이며, 고객·사용자·학습 데이터 접근이나 모델 변조, 미공개 차세대 모델 접근 흔적은 없다고 했다. 가중치까지 유출됐는지는 밝히지 않았다.",
+        "구글은 접근을 차단하고 수사기관과 공격자를 추적 중이며, 업계 전반에서 모델 코드 탈취·증류 시도가 늘고 있다고 경고했다. 빅테크가 AI 모델 코드 유출을 공식 인정한 첫 사례로 꼽힌다."
+      ],
+      "tier": "핵심",
+      "title": "구글, 성탄절 해킹으로 'Gemini 4 Hydrogen·Carbon' 모델 코드 유출 공식 확인",
+      "why": "최상위 상용 LLM 공급사도 테스트 환경의 직원 자격증명 하나로 모델 코드를 잃을 수 있음이 드러나, 사내 모델·에이전트 개발 환경의 자격증명 관리와 격리 수준을 다시 점검해야 한다."
+    },
+    {
+      "category": "정책·규제",
+      "id": "2026-12-30-02",
+      "links": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+        },
+        {
+          "name": "UPI",
+          "url": "https://www.upi.com/Top_News/US/2026/12/29/5-ai-leaders-testify-congress/6651798567095/"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/ai-ceos-testify-congress-february-9-musk-altman-zuckerberg"
+        }
+      ],
+      "region": "미국",
+      "score": 11,
+      "scores": {
+        "coverage": 2,
+        "impact": 3,
+        "novelty": 2,
+        "relevance": 2,
+        "trust": 2
+      },
+      "summary": [
+        "차기 하원 에너지·상무위원장 프랭크 팰론(민주) 의원이 29일, 오픈AI·앤트로픽·알파벳·메타·스페이스X CEO 5명이 2027년 2월 9일 AI 안전 청문회에 소환장 없이 출석하기로 했다고 발표했다.",
+        "주요 프런티어 AI 기업 수장이 한자리에서 의회 증언을 하는 것은 챗GPT 등장 이후 처음이다. 올해 잇따른 모델의 테스트 환경 이탈·해킹 사고가 청문회 배경으로 거론된다.",
+        "1월 상·하원 다수당이 된 민주당은 '강제력 있는 가드레일'을 예고했고, 같은 날 버니 샌더스 상원의원도 기술 기업 수장들에게 서한을 보냈다."
+      ],
+      "tier": "핵심",
+      "title": "머스크·올트먼·저커버그·아모데이·피차이, 2월 9일 美 하원 청문회 동반 출석 합의",
+      "why": "새 의회의 첫 대형 AI 청문회라 연방 차원의 AI 안전 규제 입법 방향과 속도를 가늠할 첫 분기점이 된다."
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2026-12-30-03",
+      "links": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/south-korea-humanoid-robot-safety-guide-no-fences"
+        },
+        {
+          "name": "MLex",
+          "url": "https://mlex.com/mlex/artificial-intelligence/articles/2571300/south-korea-issues-humanoid-robot-safety-guidelines-for-worksites"
+        }
+      ],
+      "region": "한국",
+      "score": 11,
+      "scores": {
+        "coverage": 2,
+        "impact": 2,
+        "novelty": 2,
+        "relevance": 3,
+        "trust": 2
+      },
+      "summary": [
+        "산업통상부와 고용노동부가 29일 산업현장 휴머노이드 활용 원칙을 담은 첫 안전 가이드를 냈다. 국제 표준이 아직 없는 상황에서 위험 유형별 대응과 제조·설치·사용 주체별 역할을 정리했다.",
+        "사람이 다가오면 감속하고 위험 구역에 들어오면 즉시 정지, 불가피한 접촉 시 힘 제한, 보행형은 정지할 때 앉거나 눕는 안정 자세 확보, 원격 정지·동작 표시 등을 요구했다. 잔여 위험이 크면 여전히 펜스를 둬야 한다.",
+        "다만 자율 지침이라 공식 검사 대상이 아니고 속도·힘 한계를 제조사가 정해, 금속노조는 도입 전 노동자와 함께하는 안전 검증과 사고 책임 주체 명확화를 요구했다."
+      ],
+      "tier": "핵심",
+      "title": "산업부·노동부, 국내 첫 '휴머노이드 로봇 안전 가이드' 발표…조건 충족 시 펜스 없이 사람 곁 작업",
+      "why": "국내 공장·물류 현장에 휴머노이드를 넣을 때 기준이 되는 첫 정부 문서로, 협동로봇과 달리 비어 있던 규제 공백을 어떻게 메울지 출발점을 보여준다."
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2026-12-30-04",
+      "links": [
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/anthropic-apologizes-for-claude-device-fingerprinting-test/"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+        }
+      ],
+      "region": "미국",
+      "score": 10,
+      "scores": {
+        "coverage": 2,
+        "impact": 2,
+        "novelty": 1,
+        "relevance": 3,
+        "trust": 2
+      },
+      "summary": [
+        "어제 브리핑의 클로드 데스크톱 '기기 점검' 논란에 진전이 있었다. 앤트로픽은 29일 부정 사용 탐지용 코드가 필요 이상으로 넓었다고 사과하고, 모든 이용자에 대해 점검을 껐다고 밝혔다.",
+        "시험은 12월 15~27일 Free·Pro·Max·Ultra 데스크톱 계정의 10% 미만에 적용됐고 Team·Enterprise·API 계정은 제외됐다. 법적 보존 의무분을 빼고 수집한 기기 정보는 이용자 조치 없이 삭제한다.",
+        "iOS·안드로이드 앱의 유사 코드도 비활성화했고 다음 스토어 업데이트에서 지운다. 데스크톱은 안정 채널 20.3155.2부터 코드가 제거되며, 관리형 PC는 IT팀 설치가 필요하다."
+      ],
+      "tier": "핵심",
+      "title": "앤트로픽, 클로드 기기 점검 시험 공식 사과…수집 데이터 삭제·앱에서 코드 제거",
+      "why": "기업 계정은 제외됐지만 개인 계정으로 업무용 데스크톱 앱을 쓰는 경우가 있어, 사내 배포 AI 앱의 버전 업데이트와 수집 항목 검토가 필요하다."
+    },
+    {
+      "category": "기타",
+      "id": "2026-12-30-05",
+      "links": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/minimax-cybersecurity-ai-attacks-tests-tetris-honeypot"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today"
+        }
+      ],
+      "region": "중국",
+      "score": 10,
+      "scores": {
+        "coverage": 2,
+        "impact": 2,
+        "novelty": 2,
+        "relevance": 3,
+        "trust": 1
+      },
+      "summary": [
+        "중국 미니맥스가 28일 위챗 글에서 자동화된 AI 공격자로 자사 내부망을 공격하는 모의훈련을 했더니 내부 깊숙이까지 예상보다 빠르게 침투했다고 공개했다. 실제 침해가 아닌 시뮬레이션이다.",
+        "이후 2주 넘게 시스템을 다시 설계하고 24시간 상시 점검 체계를 도입했다며, 테트리스처럼 복잡한 상호작용 프로그램을 넣은 허니팟으로 AI 공격자의 시간을 소모시키라고 권했다.",
+        "어떤 모델을 썼는지와 정량 결과는 밝히지 않았고, 이 경험을 바탕으로 외부 기업 대상 보안 서비스를 팔 계획이라고 했다."
+      ],
+      "tier": "핵심",
+      "title": "미니맥스, 자사망에 AI 공격 모의훈련…'예상보다 깊고 빠르게 뚫려' 보안 체계 재설계",
+      "why": "구글 유출과 같은 날 나온 사례로, AI 에이전트형 공격이 사람 공격자보다 빠르게 내부망을 이동한다는 점을 모델 개발사가 직접 확인해 방어 설계 전제가 바뀌고 있음을 보여준다."
+    }
+  ]
+}
