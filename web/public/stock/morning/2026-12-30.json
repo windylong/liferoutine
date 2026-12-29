@@ -1,0 +1,176 @@
+{
+  "type": "morning",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T06:50:00+09:00",
+  "analysis": {
+    "kospi_prediction": "하락",
+    "kospi_change_range": "-0.4~-1.2%",
+    "kospi_confidence": "보통",
+    "kospi_reason": "전일 1.9% 반등 뒤 마이크론 4.5% 급락·美 금리 5%대 상승, 폐장일 외국인 매도 부담",
+    "us_market_summary": "금리 상승·AI 우려에 3대 지수 이틀째 하락, 칩주 약세",
+    "kospi_news_summary": "뉴욕증시 이틀째 하락, 마이크론 4.5%↓…코스피 오늘 올해 폐장",
+    "kospi_news": [
+      {
+        "summary": "뉴욕증시 이틀째 하락, 나스닥 0.61%↓",
+        "source": "이데일리",
+        "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01981126645683768"
+      },
+      {
+        "summary": "美 10년물 금리 9거래일 연속 올라 5.07%",
+        "source": "이데일리",
+        "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01981126645683768"
+      },
+      {
+        "summary": "코스피 1.93% 반등 5238, 개인 홀로 순매수",
+        "source": "비즈니스코리아",
+        "url": "https://businesskorea.co.kr/news/articleView.html?idxno=284896"
+      },
+      {
+        "summary": "원/달러 5.5원 내린 1330.3원에 주간 마감",
+        "source": "아시아경제",
+        "url": "https://view.asiae.co.kr/article/2026122915471981640"
+      },
+      {
+        "summary": "오늘 폐장, 연준 의사록 31일 새벽 공개",
+        "source": "더페어",
+        "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98963"
+      }
+    ],
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "prediction": "하락",
+        "reason": "美 메모리·칩주 약세와 외국인 매도 지속이 부담",
+        "factors": [
+          {
+            "summary": "마이크론 4.5%·엔비디아 1.2% 하락 마감",
+            "impact": "악재",
+            "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01981126645683768"
+          },
+          {
+            "summary": "iM證, 판가 가정 낮춰 장기 실적 추정 하향",
+            "impact": "악재",
+            "url": "https://www.newsspace.kr/news/article.html?no=17883"
+          },
+          {
+            "summary": "전일 외국인 3665억 순매도에도 1.3% 상승",
+            "impact": "중립",
+            "url": "https://businesskorea.co.kr/news/articleView.html?idxno=284896"
+          }
+        ]
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "prediction": "하락",
+        "reason": "마이크론 급락·D램 가격 상승폭 둔화 전망 반영 예상",
+        "factors": [
+          {
+            "summary": "마이크론 4.54% 급락, 메모리 투자심리 위축",
+            "impact": "악재",
+            "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01981126645683768"
+          },
+          {
+            "summary": "트렌드포스, 1분기 D램 계약가 상승 3~8%로 둔화",
+            "impact": "악재",
+            "url": "https://gurufocus.com/news/9274409/trendforce-sees-memory-price-gains-slowing-to-38-micron-stock-falls"
+          },
+          {
+            "summary": "하나證, 다운사이클 이미 주가에 반영 평가",
+            "impact": "호재",
+            "url": "https://www.newsspace.kr/news/article.html?no=17883"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_data": {
+    "news_window": {
+      "from": "2026-12-29T07:00:00+09:00",
+      "to": "2026-12-30T07:00:00+09:00"
+    },
+    "us_market": {
+      "sp500": {
+        "price": 7393.4,
+        "changePct": -0.34
+      },
+      "nasdaq": {
+        "price": 24936.33,
+        "changePct": -0.61
+      },
+      "dow": {
+        "price": 50455.94,
+        "changePct": -0.05
+      },
+      "sox": {
+        "price": null,
+        "changePct": null
+      },
+      "usdkrw": {
+        "price": 1330.3,
+        "changePct": -0.41
+      }
+    },
+    "kospi_prev": {
+      "price": 5238.44,
+      "changePct": 1.93
+    },
+    "watchlist": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "price": 181100,
+        "changePct": 1.34
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "price": 1157000,
+        "changePct": 2.03
+      }
+    ],
+    "sources": [
+      {
+        "name": "이데일리(뉴욕증시 종가·국채금리·종목)",
+        "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01981126645683768"
+      },
+      {
+        "name": "블루밍비트(뉴욕증시 마감 교차확인)",
+        "url": "https://bloomingbit.io/feed/news/127629"
+      },
+      {
+        "name": "TheStreet(SOX 장중 -1.5%, 종가 미확인)",
+        "url": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+      },
+      {
+        "name": "아시아경제(원/달러 주간 마감)",
+        "url": "https://view.asiae.co.kr/article/2026122915471981640"
+      },
+      {
+        "name": "비즈니스코리아(코스피 마감·수급)",
+        "url": "https://businesskorea.co.kr/news/articleView.html?idxno=284896"
+      },
+      {
+        "name": "위키트리(관심 종목 종가)",
+        "url": "https://www.wikitree.co.kr/articles/1187394"
+      },
+      {
+        "name": "뉴스스페이스(증권사 리포트)",
+        "url": "https://www.newsspace.kr/news/article.html?no=17883"
+      },
+      {
+        "name": "GuruFocus(트렌드포스 D램 전망)",
+        "url": "https://gurufocus.com/news/9274409/trendforce-sees-memory-price-gains-slowing-to-38-micron-stock-falls"
+      },
+      {
+        "name": "더페어(주간 일정)",
+        "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98963"
+      },
+      {
+        "name": "MTN(폐장·개장 일정)",
+        "url": "https://news.mtn.co.kr/article/2026121710063167746"
+      }
+    ]
+  }
+}
