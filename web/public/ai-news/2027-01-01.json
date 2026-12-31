@@ -1,0 +1,587 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T08:10:00+09:00",
+  "headline": "새해 첫날 미국 각 주의 AI 법과 대중국 AI 칩 수출금지법이 한꺼번에 발효되고 제미나이 Flash API 요금이 두 배로 오르는 등 'AI 이용 조건'이 크게 바뀌었다. 클로드 데스크톱의 대화 제목 외부 전송 의혹과 AI 기반 사이버공격 확산으로 보안·프라이버시가 연말 최대 화두였다.",
+  "others": [
+    {
+      "category": "정책·규제",
+      "id": "2027-01-01-06",
+      "links": [
+        {
+          "name": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/nvidia-s-china-ai-chip-curbs-harden-into-federal-law"
+        },
+        {
+          "name": "UECN",
+          "url": "https://uecn.org/new-us-ai-chip-export-legislation-to-take-effect-on-january-1/"
+        }
+      ],
+      "one_line": "트럼프 대통령이 서명도 거부권도 행사하지 않아 법이 자동 발효됐고, 최고 사양 AI 칩의 중국 수출 금지와 위반 건당 최대 120만 달러 민사 벌금, 밀반출 방지 기술 통제가 담겼다.",
+      "region": "미국",
+      "score": 9,
+      "tier": "핵심",
+      "title": "미국 '수출통제현대화법' 1일 발효…엔비디아 블랙웰급 칩 중국 판매 금지 법제화"
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2027-01-01-07",
+      "links": [
+        {
+          "name": "서울신문",
+          "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/31/20261231500192"
+        }
+      ],
+      "one_line": "산업부·노동부가 전도·충돌·끼임 방지 기준과 제조사·사업주 역할을 정했지만 법적 구속력이 없는 자율 지침이라 사고 책임 기준은 과제로 남았다.",
+      "region": "한국",
+      "score": 9,
+      "tier": "핵심",
+      "title": "정부, 첫 '휴머노이드 로봇 안전 가이드' 배포…요건 충족 시 펜스 없이 사람과 협업"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2027-01-01-08",
+      "links": [
+        {
+          "name": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.47164"
+        }
+      ],
+      "one_line": "보이지 않게 된 단서를 기억하고 행동 결과에서 규칙을 추론하는 소형 VLM으로, 401 H200 GPU시간만으로 학습해 HF 데일리 1위에 올랐다.",
+      "paper_year": 2026,
+      "region": "글로벌",
+      "score": 9,
+      "tier": "핵심",
+      "title": "[논문] WoRV-0, 시뮬레이션 시연만으로 기억·추론하는 9B 로봇 제어 모델…RoboMME 93.1%"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2027-01-01-09",
+      "links": [
+        {
+          "name": "HF Papers(Youtu-VL-GUI)",
+          "url": "https://huggingface.co/papers/2612.48633"
+        },
+        {
+          "name": "HF Papers(SkyCUA)",
+          "url": "https://huggingface.co/papers/2612.48821"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/alibaba-sjtu-skycua-lifts-webarena-282-to-6277-at-27b"
+        }
+      ],
+      "one_line": "Youtu-VL-GUI는 활성 3B 파라미터로 OSWorld-Verified 83.1을, SkyCUA는 매 단계 추론 없이 한 번에 클릭을 예측하고 어려운 단계만 느린 추론으로 넘기는 구조를 제시했다.",
+      "paper_year": 2026,
+      "region": "중국",
+      "score": 9,
+      "tier": "핵심",
+      "title": "[논문] 텐센트 Youtu-VL-GUI·알리바바 SkyCUA, 소형·실시간 컴퓨터 사용 에이전트 잇따라 공개"
+    },
+    {
+      "category": "기타",
+      "id": "2027-01-01-10",
+      "links": [
+        {
+          "name": "Beinsure",
+          "url": "https://beinsure.com/news/four-us-governors-declare-state-emergencies-following-cyber-attacks/"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit"
+        },
+        {
+          "name": "MarketingProfs",
+          "url": "https://www.marketingprofs.com/opinions/2026/56732/ai-update-december-31-2026-ai-news-and-views-from-the-past-week"
+        }
+      ],
+      "one_line": "와이오밍·메릴랜드·미주리·캔자스가 주정부 시스템 피해로 비상사태를 선포했고, 클라우드플레어는 12월 이후 침해 대응 요청이 3000% 늘었다고 밝혔다.",
+      "region": "글로벌",
+      "score": 8,
+      "tier": "주목",
+      "title": "AI 활용 사이버공격 확산…미 4개 주 비상사태 선포, 프랑스 총리 '전례 없는 공격 파도'"
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2027-01-01-11",
+      "links": [
+        {
+          "name": "ByteDance Seed",
+          "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/"
+        }
+      ],
+      "one_line": "텍스트나 이미지로 소리까지 갖춘 4D 세계를 만들고 키보드·자연어로 조작할 수 있으며, 로봇 VLA 정책 강화학습에도 활용했다고 밝혔다(초청 기업 대상 프리뷰).",
+      "region": "중국",
+      "score": 8,
+      "tier": "주목",
+      "title": "바이트댄스 '프로그래머블 월드 모델' SeedWorld 정식 출시…공간·움직임·사건을 따로 제어"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2027-01-01-12",
+      "links": [
+        {
+          "name": "ZDNet Korea",
+          "url": "https://zdnet.co.kr/view/?no=20261231115727"
+        }
+      ],
+      "one_line": "인기 모델도 후속작이 나오면 2주 만에 점유율이 반토막 나는 등 모델 교체 주기가 빨라졌고, 6개월 뒤 활성 계정 유지율은 어느 개발사도 41%를 넘지 못했다.",
+      "region": "글로벌",
+      "score": 8,
+      "tier": "주목",
+      "title": "오픈라우터 '2026 AI 현황'…토큰 사용량 82%가 출시 3개월 미만 모델에 집중"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2027-01-01-13",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219045"
+        }
+      ],
+      "one_line": "공공데이터포털에 AI 학습에 바로 쓸 수 있는 형태로 공개돼, 한국 문화 콘텐츠를 다루는 생성·현지화 모델 학습에 활용할 수 있다.",
+      "region": "한국",
+      "score": 7,
+      "tier": "주목",
+      "title": "문체부, 국악·드론 영상·전통문양 등 문화데이터 90만 건 AI 학습용 개방"
+    },
+    {
+      "category": "연구 논문",
+      "id": "2027-01-01-14",
+      "links": [
+        {
+          "name": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.48479"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/kaist-r-dit-cuts-dit-inference-memory-711-via-recursion"
+        }
+      ],
+      "one_line": "층을 반복 재사용하는 방식을 확산 모델의 새 확장 축으로 제안해 이미지·분자 생성에서 성능을 유지하며 메모리를 크게 줄였다.",
+      "paper_year": 2026,
+      "region": "한국",
+      "score": 7,
+      "tier": "주목",
+      "title": "[논문] KAIST 등 R-DiT, 재귀 깊이로 확산 트랜스포머 확장…추론 메모리 71% 절감"
+    },
+    {
+      "category": "기타",
+      "id": "2027-01-01-15",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219042"
+        }
+      ],
+      "one_line": "디지털 지식노동 대부분의 자동화, 휴머노이드 10만 대 이상 출하, 증류 제한에 따른 오픈·클로즈드 모델 격차 확대 등을 예측했다.",
+      "region": "미국",
+      "score": 6,
+      "tier": "주목",
+      "title": "술레이만 MS AI CEO '2027년 통제 불능 AI 사고 발생, 강대국 개발 중단 합의할 것' 등 15대 전망"
+    },
+    {
+      "category": "기타",
+      "id": "2027-01-01-16",
+      "links": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/technology/story/having-a-lead-is-pointless-if-models-can-be-stolen-anthropic-ceo-calls-for-ai-security-overhaul-576517-2026-12-31"
+        }
+      ],
+      "one_line": "모델을 도난당하면 앞서 있어도 의미가 없다며 프런티어 AI 보안 강화를 위한 5개 축의 틀을 제시했다.",
+      "region": "미국",
+      "score": 6,
+      "tier": "주목",
+      "title": "아모데이 '2027년 최우선 과제는 보안'…컴퓨트 투입을 보안 이정표와 연동 제안"
+    },
+    {
+      "category": "피지컬AI",
+      "id": "2027-01-01-17",
+      "links": [
+        {
+          "name": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261231000096"
+        }
+      ],
+      "one_line": "가상환경에서 강화학습한 동작을 실물에 옮겨 두 발 착지와 균형 회복까지 시연하며 CES 2027을 앞두고 제어 기술을 강조했다.",
+      "region": "한국",
+      "score": 6,
+      "tier": "주목",
+      "title": "로보티즈, 휴머노이드 'AI 사피엔스' 백플립·공중회전 영상 공개"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2027-01-01-18",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219046"
+        }
+      ],
+      "one_line": "사업주가 대화만으로 매장 정보·마케팅·통계·리뷰를 관리할 수 있게 해 소상공인용 에이전트 기능을 넓혔다.",
+      "region": "한국",
+      "score": 6,
+      "tier": "주목",
+      "title": "네이버 AI 비서 '버드', 스마트플레이스 연동…대화로 매장 관리"
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2027-01-01-19",
+      "links": [
+        {
+          "name": "AIHOT",
+          "url": "https://aihot.news/daily"
+        }
+      ],
+      "one_line": "중국 모델이 미국 추론 플랫폼에서 바로 쓸 수 있게 되면서 저가 장문 처리 선택지가 늘었다.",
+      "region": "중국",
+      "score": 6,
+      "tier": "주목",
+      "title": "문샷AI 'Kimi K3.2 Flash', 파이어웍스 서버리스 출시…100만 토큰 컨텍스트·도구 호출 지원"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2027-01-01-20",
+      "links": [
+        {
+          "name": "Free Malaysia Today",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/huawei-touts-sales-record-and-massive-ai-chip-demand"
+        }
+      ],
+      "one_line": "미국 수출 규제 속에서도 자체 AI 칩 수요가 크게 늘었다고 강조했다.",
+      "region": "중국",
+      "score": 6,
+      "tier": "주목",
+      "title": "화웨이, 2026년 매출 1조 위안 돌파…'어센드 950 AI 칩 대규모 공급 중'"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2027-01-01-21",
+      "links": [
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/openais-jony-ive-donut-apple-smart-glasses-target-2027"
+        }
+      ],
+      "one_line": "CES를 앞두고 AI 전용 하드웨어 출시 경쟁 일정이 윤곽을 드러냈다.",
+      "region": "미국",
+      "score": 6,
+      "tier": "주목",
+      "title": "FT '오픈AI 조니 아이브 기기 2027년 봄으로 연기, 애플은 스마트 안경 준비'"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2027-01-01-22",
+      "links": [
+        {
+          "name": "Unusual Whales(WSJ)",
+          "url": "https://unusualwhales.com/news/ai-hiring-freezes-eliminating-jobs-servicenow-meta-wsj-2026-12-30"
+        }
+      ],
+      "one_line": "직원 수를 약 2만9000명으로 동결했다고 WSJ에 밝혀, AI가 채용 규모에 미치는 영향을 구체적 수치로 보여줬다.",
+      "region": "미국",
+      "score": 6,
+      "tier": "주목",
+      "title": "서비스나우 CEO 'AI 에이전트 덕에 올해 9500명 채용 건너뛰어'"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2027-01-01-23",
+      "links": [
+        {
+          "name": "Philadelphia Inquirer",
+          "url": "https://www.inquirer.com/politics/pennsylvania/josh-shapiro-governor-ai-state-protections-20261230.html"
+        }
+      ],
+      "one_line": "출시 전 의무 테스트와 기업 책임, 비상 시 모델 가동 중단 절차를 담았다.",
+      "region": "미국",
+      "score": 6,
+      "tier": "주목",
+      "title": "미 민주당 주지사 5명, 프런티어 AI 주정부 공동 규제안 제안…긴급 중단 권한 포함"
+    },
+    {
+      "category": "기타",
+      "id": "2027-01-01-24",
+      "links": [
+        {
+          "name": "ZDNet Korea",
+          "url": "https://zdnet.co.kr/view/?no=20261231124101"
+        }
+      ],
+      "one_line": "최종 주문·결제 전에는 이용자가 직접 확인·승인하도록 설계할 계획이다.",
+      "region": "한국",
+      "score": 5,
+      "tier": "참고",
+      "title": "요기요, 개인용 AI 에이전트 '피클'과 제휴…앱 없이 대화로 배달 주문"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2027-01-01-25",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219049"
+        }
+      ],
+      "one_line": "1월 4일부터 관련 대출 상품을 출시한다.",
+      "region": "한국",
+      "score": 5,
+      "tier": "참고",
+      "title": "산업은행, 반도체·AI데이터센터·피지컬AI 메가프로젝트에 4조원 특별자금"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2027-01-01-26",
+      "links": [
+        {
+          "name": "ZDNet Korea",
+          "url": "https://zdnet.co.kr/view/?no=20261231080744"
+        }
+      ],
+      "one_line": "정부가 인허가 간소화와 전력계통영향평가 특례를 추진하지만 실제 수전까지는 시간이 더 걸린다는 분석이다.",
+      "region": "한국",
+      "score": 5,
+      "tier": "참고",
+      "title": "데이터센터 전력 신청 12GW…AIDC 특별법 시행령 의견수렴 마감"
+    },
+    {
+      "category": "산업·투자",
+      "id": "2027-01-01-27",
+      "links": [
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/hedge-funds-ai-favorites-trail-sp-by-14-points-in-six-months"
+        }
+      ],
+      "one_line": "기술 중심 펀드가 연속 월간 손실을 내며 S&P500에 크게 뒤처졌다고 FT가 전했다.",
+      "region": "미국",
+      "score": 5,
+      "tier": "참고",
+      "title": "헤지펀드, AI 종목 약세로 2022년 이후 최악의 해"
+    },
+    {
+      "category": "기타",
+      "id": "2027-01-01-28",
+      "links": [
+        {
+          "name": "Let's Data Science",
+          "url": "https://letsdatascience.com/news/pangram-ai-detector-flips-verdict-after-one-word-edit-056035f8"
+        }
+      ],
+      "one_line": "AI 생성 글 탐지 도구의 신뢰성 한계를 다시 보여줬다.",
+      "region": "글로벌",
+      "score": 5,
+      "tier": "참고",
+      "title": "AI 판별기 '팽그램', 단어 하나 바꾸자 'AI 100%'에서 '사람'으로 판정 뒤집혀"
+    },
+    {
+      "category": "정책·규제",
+      "id": "2027-01-01-29",
+      "links": [
+        {
+          "name": "The New Republic",
+          "url": "https://newrepublic.com/post/219445/pentagon-secret-elon-musk-contract-what-for"
+        }
+      ],
+      "one_line": "기존 최대 규모의 5배에 이르는 계약이 시민단체 공개로 드러났다.",
+      "region": "미국",
+      "score": 5,
+      "tier": "참고",
+      "title": "미 국방부, 스페이스X에 비경쟁 AI 계약 최대 28억4000만 달러"
+    }
+  ],
+  "sources_checked": [
+    "AI Weekly",
+    "TechCrunch AI(검색)",
+    "Anthropic(검색)",
+    "Google 블로그(검색)",
+    "OpenAI(검색)",
+    "Hugging Face Papers",
+    "AI타임스",
+    "ZDNet Korea",
+    "서울신문",
+    "뉴스핌",
+    "量子位",
+    "AIHOT",
+    "ITmedia(검색)",
+    "The Decoder",
+    "ByteDance Seed",
+    "Tom's Hardware",
+    "France 24",
+    "Chip Dispatch"
+  ],
+  "top": [
+    {
+      "category": "정책·규제",
+      "id": "2027-01-01-01",
+      "links": [
+        {
+          "name": "Legal Desire(RAISE법)",
+          "url": "https://legaldesire.com/new-york-raise-act-1-january-2027-frontier-ai-developers/"
+        },
+        {
+          "name": "Reclaim The Net(AB 853)",
+          "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
+        },
+        {
+          "name": "JD Supra",
+          "url": "https://www.jdsupra.com/legalnews/ai-compliance-on-january-1-2027-what-4894282/"
+        }
+      ],
+      "region": "미국",
+      "score": 10,
+      "scores": {
+        "coverage": 2,
+        "impact": 3,
+        "novelty": 1,
+        "relevance": 2,
+        "trust": 2
+      },
+      "summary": [
+        "새해 첫날 뉴욕·캘리포니아·콜로라도·일리노이 등 여러 주의 AI 법이 동시에 효력을 얻었다. 뉴욕 RAISE법(개정)은 프런티어 AI 개발사에 안전 사고 발생 시 72시간 안에 보고하도록 하고, 반복 위반에는 최대 300만 달러 벌금을 매긴다.",
+        "캘리포니아 AB 853은 생성형 AI를 배포하는 호스팅 플랫폼이 콘텐츠 출처(프로비넌스) 서명이 없는 모델을 유통하지 못하게 하며, 위반 1건당 5000달러를 부과한다.",
+        "콜로라도는 자동화 의사결정법 대체안과 대화형 챗봇 안전법을, 일리노이는 매출 5억 달러 이상 대형 모델 개발사의 투명성 의무(SB 315)를 시행한다."
+      ],
+      "tier": "핵심",
+      "title": "미국 1월 1일 AI 규제 일제히 발효…뉴욕 RAISE법 72시간 사고 보고, 캘리포니아 AI 출처표시 의무화",
+      "why": "미국 서비스나 미국 사용자를 대상으로 AI 챗봇·생성 기능을 제공하는 경우 사고 보고·출처표시·챗봇 고지 요건을 올해부터 실제로 맞춰야 한다."
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2027-01-01-02",
+      "links": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/bellamy-posts-cache-evidence-of-claude-desktop-sift-beacon"
+        },
+        {
+          "name": "Hall Attorneys(소송)",
+          "url": "https://www.hallattorneys.com/dockets/anthropic"
+        }
+      ],
+      "region": "미국",
+      "score": 10,
+      "scores": {
+        "coverage": 2,
+        "impact": 2,
+        "novelty": 2,
+        "relevance": 3,
+        "trust": 1
+      },
+      "summary": [
+        "연구자 데이비드 벨라미가 macOS용 클로드 데스크톱의 크로미움 캐시 파일을 공개하며, 앱이 anthropic.com 하위 도메인으로 위장된 경로(CNAME)를 통해 Sift에 대화 제목·채팅 URL·계정 ID·기기 지문 70여 항목을 보냈다고 주장했다. 메시지 본문은 포함되지 않았다고 밝혔다.",
+        "엔터프라이즈 계정도 예외가 없었다는 지적이 나왔고, 톰스하드웨어는 최근 업데이트 이후 대화 제목 전송이 중단됐다고 전했다. 앤트로픽은 Sift를 사기·악용 탐지 하위처리자로 공개해 왔다.",
+        "별도로 사기 방지 테스트가 동의 없이 사용자 PC를 검사했다는 집단소송이 제기됐으며, 앤트로픽은 계정 10% 미만에서 진행했고 데이터를 삭제 중이라고 밝혔다."
+      ],
+      "tier": "핵심",
+      "title": "'클로드 데스크톱, 대화 제목을 평문으로 사기탐지 업체 Sift에 전송'…연구자 캐시 증거 공개, 기기 스캔 집단소송도",
+      "why": "사내에서 클로드 데스크톱·웹을 쓸 때 대화 제목처럼 메타데이터로 여겨지는 정보도 제3자에게 흘러갈 수 있어, 민감 프로젝트명을 제목에 남기지 않는 등 사용 가이드 점검이 필요하다."
+    },
+    {
+      "category": "정책·규제",
+      "id": "2027-01-01-03",
+      "links": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/"
+        },
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219044"
+        },
+        {
+          "name": "Nextgov",
+          "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/"
+        }
+      ],
+      "region": "미국",
+      "score": 10,
+      "scores": {
+        "coverage": 2,
+        "impact": 3,
+        "novelty": 2,
+        "relevance": 1,
+        "trust": 2
+      },
+      "summary": [
+        "미국 정보·보안·표준 5개 기관이 30일 공동 성명을 내고 양자내성암호(PQC)로 먼저 옮겨야 할 알고리즘을 지목했다. DSA, 폐기된 디피-헬먼 그룹, 페어링 기반 암호가 가장 취약한 군으로 꼽혔다.",
+        "인터넷 보안에 널리 쓰이는 P-256과 Ed25519도 빠르게 단계적으로 없애라고 권고했다. 이번 경고는 앤트로픽·오픈AI의 미공개 모델이 암호 수학의 약점을 찾아낸 연구가 계기가 됐지만, 구체적인 취약점은 공개하지 않았다.",
+        "기관들은 위협 수준이 높아진 것은 아니라고 밝혔고, 구글도 앞서 제미나이에서 일부 암호 해독 관련 요청을 막는 등 AI 기업들이 암호 분석 사용을 제한하는 흐름이다."
+      ],
+      "tier": "핵심",
+      "title": "미 NSA·CISA·NIST 등 5개 기관 'AI 연구로 취약성 드러난 암호' 교체 우선순위 공개…P-256·Ed25519 조기 퇴출 권고",
+      "why": "AI가 실제 보안 표준의 교체 일정을 앞당긴 첫 사례로, 사내 서비스의 TLS·서명 알고리즘 목록과 PQC 전환 계획을 점검할 근거가 된다."
+    },
+    {
+      "category": "정책·규제",
+      "id": "2027-01-01-04",
+      "links": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219057"
+        }
+      ],
+      "region": "한국",
+      "score": 10,
+      "scores": {
+        "coverage": 1,
+        "impact": 2,
+        "novelty": 2,
+        "relevance": 3,
+        "trust": 2
+      },
+      "summary": [
+        "카카오가 31일 '2026 카카오 그룹 AI·기술 윤리 보고서'를 내고, AI 에이전트가 결제·계약·데이터 삭제처럼 되돌릴 수 없는 작업을 할 때 반드시 사람의 사전 승인을 받도록 했다.",
+        "자율 에이전트는 목적·권한·자율 수준·외부 연결·최대 피해 규모를 미리 기록해야 하고, 자율성을 높이거나 도구를 추가하면 안전 체크리스트를 다시 제출해야 한다. 11월부터 외부 출시 AI 서비스에 핵심 안전 체크리스트를 적용 중이다.",
+        "6대 원칙(SPIRIT)과 실행 체계(NORMA)를 새로 두고, 고영향 AI 해당 여부·AI 사용 고지·생성물 표시 등 AI 기본법 항목과 아동 영향 검토도 넣었다."
+      ],
+      "tier": "핵심",
+      "title": "카카오, AI 에이전트 안전기준 강화…결제·계약·삭제 등 되돌릴 수 없는 행동은 사람 사전 승인 의무",
+      "why": "국내 대형 플랫폼이 에이전트 권한·승인 구조를 구체적 규칙으로 공개한 것이라, 사내 에이전트 도입 시 권한 등급과 사람 승인 지점을 설계할 참고 기준이 된다."
+    },
+    {
+      "category": "상용 LLM",
+      "id": "2027-01-01-05",
+      "links": [
+        {
+          "name": "SmartScope",
+          "url": "https://smartscope.blog/en/blog/gemini-api-pricing-3-8-flash-3-6-2026/"
+        },
+        {
+          "name": "DEV Community",
+          "url": "https://dev.to/helmhubtools/gemini-38-flash-api-prices-double-on-january-1-2027-what-it-costs-and-what-else-changes-in-27ll"
+        },
+        {
+          "name": "Arrow AI(1월 일정)",
+          "url": "https://arrow-ai.us/blog/ai-news-december-2026/"
+        }
+      ],
+      "region": "글로벌",
+      "score": 9,
+      "scores": {
+        "coverage": 2,
+        "impact": 2,
+        "novelty": 1,
+        "relevance": 3,
+        "trust": 1
+      },
+      "summary": [
+        "구글 요금표 기준으로 제미나이 3.8 Flash와 3.6 Flash 유료 요금이 1월 1일부터 입력 100만 토큰당 0.75달러→1.50달러, 출력 3.75달러→7.50달러로 두 배가 됐다. 캐시·배치·우선순위 요금도 함께 오르고 Flash-Lite는 제외됐다.",
+        "1월 12일부터는 제미나이 4 계열의 캐시 쓰기에 기본 입력가의 1.25배가 부과된다.",
+        "오픈AI는 1월 6일 tts-1·tts-1-hd·gpt-4o-mini-tts를, 14일 gpt-4o·gpt-4o-mini·gpt-4.1·gpt-4.1-mini를 API에서 내리며, 클로드 Opus 4.5도 22일 종료 예정이다."
+      ],
+      "tier": "핵심",
+      "title": "제미나이 3.8·3.6 Flash API 요금 오늘부터 2배…1월 오픈AI GPT-4o·4.1·TTS 구형 API도 연이어 종료",
+      "why": "Flash 계열을 번역·대량 처리에 쓰고 있다면 이번 달 비용이 바로 두 배가 되고, 구형 GPT·TTS 모델을 쓰는 파이프라인은 1월 중 교체가 필요하다."
+    }
+  ]
+}
