@@ -1,0 +1,10 @@
+{
+  "type": "afternoon",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T15:55:00+09:00",
+  "analysis": {
+    "market_closed": true,
+    "closed_reason": "신정"
+  },
+  "raw_data": {}
+}

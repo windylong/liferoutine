@@ -11,11 +11,11 @@
   },
   "afternoon": {
     "type": "afternoon",
-    "date": "2026-12-31",
-    "generated_at": "2026-12-31T16:00:00+09:00",
+    "date": "2027-01-01",
+    "generated_at": "2027-01-01T15:55:00+09:00",
     "analysis": {
       "market_closed": true,
-      "closed_reason": "연말 휴장"
+      "closed_reason": "신정"
     },
     "raw_data": {}
   }
